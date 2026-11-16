@@ -1,0 +1,224 @@
+================================================================================
+ANALISE DE METODOLOGIA: SEU PROJETO vs GHOSTBUSTER ORIGINAL
+================================================================================
+Projeto: Detecao de Textos Gerados por IA em Portugues
+Data: 13/11/2026
+Base de comparacao: GhostBuster original (repositorio ghostbuster-master)
+
+--------------------------------------------------------------------------------
+RESUMO EXECUTIVO
+--------------------------------------------------------------------------------
+SEU PROJETO SEGUE A MESMA METODOLOGIA CORE DO GHOSTBUSTER ORIGINAL.
+
+As alteracoes realizadas sao essencialmente ADAPTACOES LINGUISTICAS
+(ingles -> portugues) e MELHORIAS DE ENGENHARIA (remocao de dependencia
+OpenAI na inferencia, seguranca contra divisao por zero, validacao de
+numero de features). A arquitetura de pipeline, o processo de feature
+engineering, a selecao de características e o classificador sao mantidos
+fiéis ao original.
+
+Veredito: METODOLOGIA PRESERVADA. Possui as mesmas etapas e logica
+fundamental do GhostBuster, adaptado para o idioma portugues.
+
+--------------------------------------------------------------------------------
+ESTRUTURA DE ARQUIVOS - COMPARACAO
+--------------------------------------------------------------------------------
+GhostBuster Original          | Seu Projeto                 | Status
+----------------------------- | --------------------------- | ------
+generate.py                   | generate.py                 | Igual estrutura
+llama.py                      | llama.py                    | Igual estrutura
+train.py                      | train.py                    | Igual estrutura
+run.py                        | run.py                      | Igual estrutura
+classify.py                   | classify.py                 | Igual estrutura
+utils/featurize.py            | utils/featurize.py          | Igual estrutura
+utils/symbolic.py             | utils/symbolic.py           | Igual estrutura
+utils/load.py                 | utils/load.py               | Igual estrutura
+utils/n_gram.py               | utils/n_gram.py             | Igual estrutura
+utils/write_logprobs.py       | utils/write_logprobs.py     | Igual estrutura
+utils/score.py                | utils/score.py              | Igual estrutura
+setup.py                      | setup.py                    | Igual estrutura
+requirements.txt              | requirements.txt            | Igual estrutura
+
+--------------------------------------------------------------------------------
+PIPELINE ESTRUTURAL (FLUXO DE DADOS)
+--------------------------------------------------------------------------------
+Etapa               | GhostBuster Original         | Seu Projeto             | Alinhado?
+--------------------|------------------------------|-------------------------|---------
+1. Geração de dados | generate.py via OpenAI API   | generate.py (dados ext) | Sim (parcial)
+2. Feature eng.     | llama.py                     | llama.py                | Sim
+3. Treinamento      | train.py                     | train.py                | Sim
+4. Validacao        | run.py (multi-dominio)       | run.py (in-domain)      | Sim (simplificado)
+5. Inferencia       | classify.py (OpenAI API)     | classify.py (local)     | Sim (melhorado)
+
+O pipeline gera -> llama -> train -> run -> classify esta intacto.
+
+--------------------------------------------------------------------------------
+COMPONENTE 1: GENERATE.PY (CRIACAO DO DATASET)
+--------------------------------------------------------------------------------
+Aspecto                    | GhostBuster Original        | Seu Projeto
+---------------------------|-----------------------------|-------------------------
+Textos humanos             | data/wp/human, reuter, essay| data/textos/human (ext) |
+Textos sinteticos          | Gerados via OpenAI GPT-3.5  | Externos (pasta IA)     |
+Prompts                    | 5 tipos (gpt, prompt1,2...) | 5 tipos (ai_padrao...)  |
+Data augmentation          | Char + sent/para perturb.   | Mesmo                   |
+Modelo de parafrase        | Pegasus (ingles)            | PTT5 (portugues)        |
+WordNet                    | Ingles                      | Portugues (lang='por')  |
+Dependencia OpenAI         | Sim (geracao interna)       | Sim (so para geracao)   |
+Dominios                   | 3 (wp, reuter, essay)       | 1 (unificado)           |
+
+Analise: Seu projeto removeu a geracao interna de textos via OpenAI,
+deixando isso para fontes externas. A estrutura de geracao de prompts,
+perturbacoes e logprobs esta mantida.
+
+--------------------------------------------------------------------------------
+COMPONENTE 2: LLAMA.PY (FEATURE ENGINEERING SIMBOLICO)
+--------------------------------------------------------------------------------
+Aspecto                    | GhostBuster Original        | Seu Projeto
+---------------------------|-----------------------------|-------------------------
+Modelos base para logprob  | davinci, ada, llama-2       | LLaMA-3, Sabiá          |
+Vetores                    | davinci, ada, trigram, unigram | llama3, sabia, trigram, unigram |
+Corpus n-gram              | Brown (NLTK, ingles)        | MacMorpho (NLTK, portugues) |
+Tokenizer n-gram           | tiktoken (davinci/GPT-2)    | BERTimbau (neuralmind)  |
+Padding token              | 50256                       | 0                       |
+Melhores features hardcoded| 10 features (llama-logprobs)| 10 features (llama3-logprobs) |
+Rotulagem                  | "ai" no caminho             | label_from_path()       |
+Backtracking               | max_depth=2                 | max_depth=3             |
+
+Analise: A logica de geracao de features simbolicas (combinacoes
+vetoriais + escalares) e IDENTICA. Apenas os modelos base e o corpus
+n-gram foram trocados para portugues. O max_depth=3 no seu projeto
+aumenta o espaco de busca de features.
+
+--------------------------------------------------------------------------------
+COMPONENTE 3: TRAIN.PY (TREINAMENTO DO MODELO)
+--------------------------------------------------------------------------------
+Aspecto                    | GhostBuster Original        | Seu Projeto
+---------------------------|-----------------------------|-------------------------
+Classificador base         | LogisticRegression          | LogisticRegression      |
+Calibracao                 | CalibratedClassifierCV cv=5 | CalibratedClassifierCV cv=5 |
+Normalizacao               | (X-mu)/sigma                | (X-mu)/sigma            |
+Tokenizer                  | tiktoken (davinci)          | BERTimbau               |
+Salvamento                 | model/model, mu, sigma, fea | Mesmo                   |
+Condicao de salvamento     | Apenas --train_on_all_data  | Sempre (apos treino)    |
+Codigo global fora main()  | Sim (carregamento global)   | Nao (tudo dentro main)  |
+Dados externos             | Nao (pastas fixas)          | Sim (--human_dir, --ia_dir) |
+
+Analise: Seu projeto corrigiu um problema do original (codigo global
+fora do main que falhava se arquivos nao existissem) e tornou o
+salvamento do modelo mais robusto (sempre salva, nao apenas com a
+flag). A estrutura de treino e classificacao e identica.
+
+--------------------------------------------------------------------------------
+COMPONENTE 4: RUN.PY (VALIDACAO)
+--------------------------------------------------------------------------------
+Aspecto                    | GhostBuster Original        | Seu Projeto
+---------------------------|-----------------------------|-------------------------
+Avaliacoes                 | In-domain, out-domain       | In-domain simplificado  |
+Baseline                   | RoBERTa (roberta-base)      | Nao inclui baseline     |
+GridSearch                 | Sim (hiperparametros)       | Nao                     |
+Analise perturbacoes       | Sim (perturb.csv, png)      | Nao (so gera em generate) |
+Analise tamanho documento  | Sim (document_size.png)     | Nao                     |
+ECE (Erro Calibracao)      | Sim                         | Nao                     |
+Rotulagem                  | "ai"/"human" no caminho     | label_from_path()       |
+Pastas padrao              | data/wp/*, data/reuter/*    | data/textos/human, IA   |
+
+Analise: O run.py do original e mais completo para artigos cientificos
+(multi-dominio, RoBERTa, GridSearch, graficos). Seu projeto focou na
+validacao in-domain simples, o que e suficiente para uso pratico.
+
+--------------------------------------------------------------------------------
+COMPONENTE 5: CLASSIFY.PY (INFERENCIA)
+--------------------------------------------------------------------------------
+Aspecto                    | GhostBuster Original        | Seu Projeto
+---------------------------|-----------------------------|-------------------------
+Dependencia OpenAI         | SIM (ada + davinci API)     | NAO (100% local)        |
+Modelos logprobs           | ada, davinci (API)          | LLaMA-3, Sabiá (locais) |
+Tokenizer                  | tiktoken (davinci)          | BERTimbau               |
+Trigram                    | Treinado dinamicamente      | Carregado .pkl estatico |
+Protecao sigma=0           | Nao                         | SIM                     |
+Validacao nro features     | Nao                         | SIM                     |
+Tratamento erros           | Nao                         | try/except com saida    |
+
+Analise: Seu projeto e SUPERIOR aqui - removeu totalmente a dependencia
+da OpenAI na inferencia, tornando-a 100% local e offline. Adicionou
+protecoes de seguranca ausentes no original.
+
+--------------------------------------------------------------------------------
+COMPONENTE 6: UTILITARIOS (utils/)
+--------------------------------------------------------------------------------
+Arquivo                    | GhostBuster Original        | Seu Projeto
+---------------------------|-----------------------------|-------------------------
+featurize.py               | get_logprobs retorna np.exp | get_logprobs retorna -log(p) bruto |
+                           | get_token_len BPE 'Ġ'       | get_token_len WordPiece '##' |
+symbolic.py                | from utils.featurize import * | Importacoes explicitas |
+                           | vetores: davinci, ada       | vetores: llama3, sabia |
+load.py                    | Sem rotulagem automatica    | label_from_path()       |
+n_gram.py                  | Vocab 50257 (GPT-2)         | Vocab 29794 (BERTimbau) |
+write_logprobs.py          | OpenAI Completion API       | Modelos locais (torch)  |
+score.py                   | random_split (torch)        | StratifiedKFold (sklearn)|
+
+Analise: Mudancas necessarias para adaptar ao portugues e remover
+dependencias pesadas/proprietarias. A logica central e a mesma.
+
+--------------------------------------------------------------------------------
+METODOLOGIA CORE - O QUE FOI PRESERVADO (IDENTICO AO ORIGINAL)
+--------------------------------------------------------------------------------
+1. EXTRACAO DE LOG-PROBABILIDADES: Múltiplos modelos de linguagem
+   geram -log(p) por token. Arquivo no formato "token valor\n".
+
+2. CARACTERISTICAS MANUAIS (t_featurize_logprobs): Mesmas 8 features:
+   - Contagem de outliers (logprob > 3)
+   - Media top-25 e bottom-25 dos outliers
+   - Media top-25 e bottom-25 dos diffs entre modelos
+   - Media top-25 e bottom-25 dos tamanhos de token
+
+3. FEATURES SIMBOLICAS (BACKTRACKING): Força bruta recursiva gerando
+   combinacoes de operacoes vetoriais (v-add, v-sub, v-mul, v-div,
+   v->, v-<) e reducoes escalares (s-max, s-min, s-avg, s-avg-top-25,
+   s-len, s-var, s-l2) sobre os vetores de log-probabilidades.
+
+4. SELECAO GULOSA DE FEATURES: Forward selection iterativo avaliando
+   ganho preditivo com validacao cruzada k-fold. Para quando nao melhora.
+
+5. CLASSIFICADOR: Regressao Logistica com CalibratedClassifierCV
+   (calibracao de probabilidades, cv=5).
+
+6. NORMALIZACAO GLOBAL: (X - mu) / sigma, com mu e sigma salvos para
+   reuso na inferencia.
+
+7. INFERENCIA: Mesmo fluxo - extrair features -> normalizar com
+   mu/sigma do treino -> predict_proba do modelo salvo.
+
+--------------------------------------------------------------------------------
+DIFERENCAS TECNICAS PRINCIPAIS (ADAPTACOES PARA PORTUGUES)
+--------------------------------------------------------------------------------
+1. Tokenizer: BERTimbau (neuralmind/bert-base-portuguese-cased)
+   substitui tiktoken/GPT-2.
+
+2. Modelos de linguagem: LLaMA-3 + Sabiá substituem davinci + ada +
+   Llama-2.
+
+3. Corpus n-gram: MacMorpho (portugues do Brasil) substitui Brown
+   (ingles).
+
+4. WordNet: Configurado com lang='por' para sinonimos em portugues.
+
+5. Modelo de parafrase: PTT5 (Unicamp) substitui Pegasus (ingles).
+
+6. Classificacao: 100% local (sem OpenAI na inferencia).
+
+--------------------------------------------------------------------------------
+VEEDITO FINAL
+--------------------------------------------------------------------------------
+SEU PROJETO IMPLEMENTA A MESMA METODOLOGIA DO GHOSTBUSTER ORIGINAL.
+
+É uma adaptação fiel para o idioma português com melhorias de
+engenharia (inferência local, proteções de segurança, código mais
+robusto). Pode ser usado como base para detecao de textos gerados
+por IA em português seguindo o mesmo framework científico do
+GhostBuster original.
+
+Recomendacao para aproximacao academica completa:
+- Adicionar ao run.py avaliacao out-of-domain (se tiver multiplos dominios)
+- Adicionar baseline RoBERTa/BERTimbau puro para comparacao
+- Adicionar analise de robustez a perturbacoes (ja geradas em generate.py)

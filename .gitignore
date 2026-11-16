@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+data/human/*
+data/IA/*
+text/brwac.vert
+ghostbuster.egg-info/
+INSTRUCOES_COLAB.txt

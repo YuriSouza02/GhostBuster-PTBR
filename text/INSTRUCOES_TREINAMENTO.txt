@@ -1,0 +1,212 @@
+================================================================================
+INSTRUCOES PARA TREINAMENTO DO MODELO DE DETECAO DE TEXTOS GERADOS POR IA
+================================================================================
+Projeto: Detecao de Textos Gerados por IA (Portugues)
+Objetivo: Gerar trigram_model_pt.pkl no Google Colab (mais leve/rapido)
+          e gerar os demais artefatos (model, mu, sigma, features.txt)
+          nativamente no seu PC local (para nao sobrecarregar o Colab
+          com o treino completo de Regressao Logistica).
+
+--------------------------------------------------------------------------------
+FLUXO RESUMIDO
+--------------------------------------------------------------------------------
+1. No Colab: gerar APENAS o arquivo model/trigram_model_pt.pkl (Passo 7).
+2. Baixar o trigram_model_pt.pkl e colocar na pasta model/ do seu PC.
+3. No seu PC: rodar train.py localmente para gerar
+   model/model, model/mu, model/sigma e model/features.txt.
+4. Usar localmente com python classify.py --file seu_texto.txt.
+
+--------------------------------------------------------------------------------
+PASSO 1 - PREPARAR ARQUIVOS NO SEU PC (ANTES DE SUBIR)
+--------------------------------------------------------------------------------
+Certifique-se de que a raiz do projeto esta assim:
+
+c:\Users\Usuario\Documents\GitHub\Trabalho_Multidiciplinar\
+├── train.py
+├── run.py
+├── classify.py
+├── llama.py
+├── setup.py
+├── requirements.txt
+├── utils/
+│   ├── __init__.py
+│   ├── featurize.py
+│   ├── symbolic.py
+│   ├── load.py
+│   ├── n_gram.py
+│   ├── write_logprobs.py
+│   └── score.py
+├── data/
+│   └── textos/
+│       ├── human/     (seus textos humanos ja prontos)
+│       └── IA/        (seus textos gerados por IA ja prontos)
+└── model/               (pasta criada automaticamente no PC)
+
+Obrigatorio: as pastas data/textos/human e data/textos/IA devem existir
+e conter os arquivos .txt de treino.
+
+------------------------------------------------------------------------------
+PASSO 2 - CRIAR NOTEBOOK NO GOOGLE COLAB
+------------------------------------------------------------------------------
+1. Acesse https://colab.research.google.com/
+2. Crie um novo notebook ("Novo bloco de notas")
+3. Altere o runtime para GPU (opcional, mas recomendado):
+   Editar -> Configuracoes do bloco de notas -> Acelerador de hardware: GPU
+
+------------------------------------------------------------------------------
+PASSO 3 - SUBIR OS ARQUIVOS PARA O COLAB
+------------------------------------------------------------------------------
+Opcao A (Upload direto):
+   - No painel de arquivos (icone de pasta, esquerda), clique em
+     "Upload to session storage" e selecione:
+       * Todos os arquivos .py da raiz
+       * A pasta utils/ inteira
+   - Nao e necessario subir a pasta data/ (veja Passo 4)
+
+Opcao B (Google Drive - recomendado se for treinar mais de uma vez):
+   - Mova a pasta do projeto para o Google Drive no seu PC
+   - No Colab, rode:
+       from google.colab import drive
+       drive.mount('/content/drive')
+   - Acesse via: /content/drive/MyDrive/caminho/para/seu/projeto/
+
+------------------------------------------------------------------------------
+PASSO 4 - SUBIR OS DADOS (TEXTO HUMANO E IA)
+------------------------------------------------------------------------------
+Como a pasta data/ pode ser grande, voce tem duas opcoes:
+
+Opcao A - Fazer upload da pasta data/ inteira no painel de arquivos do Colab.
+
+Opcao B - No seu PC, compacte a pasta data/textos em um .zip, suba para o
+          Colab e extraia:
+       !unzip data.zip -d /content/
+
+------------------------------------------------------------------------------
+PASSO 5 - INSTALAR DEPENDENCIAS
+------------------------------------------------------------------------------
+Cole esta celula no Colab e execute:
+
+!pip install -q transformers scikit-learn numpy torch dill nltk datasets tabulate tqdm tenacity
+!python -c "import nltk; nltk.download('punkt'); nltk.download('wordnet'); nltk.download('omw-1.4'); nltk.download('mac_morpho')"
+
+------------------------------------------------------------------------------
+PASSO 6 - VERIFICAR ESTRUTURA E DADOS
+------------------------------------------------------------------------------
+Cole esta celula no Colab e execute:
+
+import os
+print("Arquivos .py:", [f for f in os.listdir('.') if f.endswith('.py')])
+print("Pasta utils:", os.listdir('utils') if os.path.exists('utils') else 'NAO ENCONTRADA')
+print("Pasta data:", os.listdir('data') if os.path.exists('data') else 'NAO ENCONTRADA')
+
+
+------------------------------------------------------------------------------
+PASSO 7 - GERAR APENAS O trigram_model_pt.pkl NO COLAB (MAIS LEVE E RAPIDO)
+------------------------------------------------------------------------------
+Se voce so precisa do arquivo trigram_model_pt.pkl para usar localmente depois,
+execute este codigo no Colab:
+
+import os
+import pickle
+from utils.n_gram import TrigramBackoff
+from transformers import AutoTokenizer
+from nltk.corpus import mac_morpho
+from tqdm import tqdm
+import nltk
+
+nltk.download('mac_morpho')
+
+tokenizer_model = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased")
+
+def tokenize_text(text):
+    return tokenizer_model.encode(text, add_special_tokens=False)
+
+print("Carregando corpus MacMorpho...")
+sentences = mac_morpho.sents()
+
+print("Tokenizando corpus...")
+tokenized_corpus = []
+for sentence in tqdm(sentences):
+    tokens = tokenize_text(" ".join(sentence))
+    tokenized_corpus += tokens
+
+print(f"Total de tokens: {len(tokenized_corpus)}")
+
+print("Treinando modelo TrigramBackoff com Kneser-Ney...")
+trigram = TrigramBackoff(tokenized_corpus)
+
+os.makedirs("model", exist_ok=True)
+with open("model/trigram_model_pt.pkl", "wb") as f:
+    pickle.dump(trigram, f)
+
+print("OK: trigram_model_pt.pkl salvo em model/")
+
+------------------------------------------------------------------------------
+PASSO 8 - BAIXAR O trigram_model_pt.pkl E COLOCAR NO PC
+------------------------------------------------------------------------------
+Depois baixe o arquivo:
+
+from google.colab import files
+files.download("model/trigram_model_pt.pkl")
+
+No seu PC, coloque o arquivo baixado em:
+
+  model\trigram_model_pt.pkl
+
+
+------------------------------------------------------------------------------
+PASSO 9 - GERAR OS DEMAIS ARTEFATOS LOCALMENTE NO SEU PC
+------------------------------------------------------------------------------
+Apenas o trigram_model_pt.pkl foi gerado no Colab. Agora, no seu PC local,
+gere o restante dos arquivos necessarios (model, mu, sigma e features.txt)
+rodando o treinamento completo com train.py:
+
+Abra o prompt de comando (ou PowerShell) na raiz do projeto:
+
+  cd "c:\Users\Usuario\Documents\GitHub\Trabalho_Multidiciplinar"
+
+E execute:
+
+  python train.py --human_dir data/textos/human --ia_dir data/textos/IA --train_on_all_data --seed 0
+
+O que esse comando faz:
+  - Carrega o trigram_model_pt.pkl ja baixado da pasta model/
+  - Extrai e normaliza as features (padrao + simbolicas de log-probabilidade)
+  - Treina o classificador de Regressao Logistica calibrada
+  - Salva em model/:
+       * model/model          (modelo treinado)
+       * model/mu             (media da normalizacao)
+       * model/sigma          (desvio padrao da normalizacao)
+       * model/features.txt   (lista de features usadas)
+
+Observacoes:
+  - Se quiser executar selecao de características simbólicas, adicione a flag
+    --perform_feature_selection.
+  - Se preferir nao treinar em todos os dados (manter split treino/teste),
+    omita a flag --train_on_all_data.
+  - A extracao de logprobs dos modelos LLaMA-3 e Sabiá pode exigir
+    autenticacao no Hugging Face (HF_TOKEN) e consome memoria RAM.
+
+------------------------------------------------------------------------------
+PASSO 10 - USAR LOCALMENTE NO SEU PC
+------------------------------------------------------------------------------
+Com todos os arquivos em model/:
+
+  model/
+    ├── trigram_model_pt.pkl   (baixado do Colab)
+    ├── model                  (gerado localmente pelo train.py)
+    ├── mu                     (gerado localmente pelo train.py)
+    ├── sigma                  (gerado localmente pelo train.py)
+    └── features.txt           (gerado localmente pelo train.py)
+
+Entao rode localmente:
+
+  python classify.py --file seu_texto.txt
+
+O classify.py vai carregar os arquivos de model/ e classificar se o texto
+foi escrito por humano ou por IA.
+
+================================================================================
+FIM DAS INSTRUCOES
+================================================================================
+

@@ -1,0 +1,13 @@
+tqdm
+scikit-learn
+numpy
+tenacity
+openai==0.28.1
+torch
+flask
+tabulate
+dill
+nltk
+datasets
+transformers
+matplotlib
