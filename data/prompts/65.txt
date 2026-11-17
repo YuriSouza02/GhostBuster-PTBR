@@ -1,0 +1,1 @@
+Elabore um programa que resolva, de forma integrada, os dez exercícios de introdução à computação e algoritmos apresentados, abrangendo leituras de valores, cálculos aritméticos, operações de divisão, condições lógicas e geração de resultados conforme os critérios especificados.
