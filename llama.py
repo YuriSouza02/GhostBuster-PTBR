@@ -84,6 +84,7 @@ def main():
 
     generate_dataset_fn = get_generate_dataset(*textos_dataset)
     labels = generate_dataset_fn(label_from_path)
+    labels = np.asarray(labels, dtype=np.int64)
 
     indeterminados = sum(1 for l in labels if l == -1)
     if indeterminados > 0:

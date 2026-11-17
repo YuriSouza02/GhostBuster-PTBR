@@ -96,7 +96,7 @@ def main():
         generate_symbolic_data(
             generate_dataset_fn,
             max_depth=3,
-            output_file="symbolic_data_ai",
+            output_file="results/symbolic_data_ai",
             verbose=True,
         )
 
@@ -107,7 +107,7 @@ def main():
         generate_symbolic_data(
             generate_dataset_fn,
             max_depth=4,
-            output_file="symbolic_data_ai_four",
+            output_file="results/symbolic_data_ai_four",
             verbose=True,
         )
 
@@ -119,6 +119,7 @@ def main():
 
     # Rótulos: arquivo explícito ou inferência por caminho
     labels = labels_from_path_or_file(all_files, args.labels_file)
+    labels = np.asarray(labels, dtype=np.int64)  # Garante indexação numpy compatível
 
     indeterminados = sum(1 for l in labels if l == -1)
     if indeterminados > 0:
@@ -139,7 +140,7 @@ def main():
     print(f"Rótulos Positivos (IA): {sum(labels[indices])}, Rótulos Totais: {len(indices)}")
 
     if args.perform_feature_selection:
-        exp_to_data = pickle.load(open("symbolic_data_ai", "rb"))
+        exp_to_data = joblib.load("results/symbolic_data_ai")
         best_features = select_features(
             exp_to_data, labels, verbose=True, to_normalize=True, indices=train
         )
@@ -150,7 +151,7 @@ def main():
                 f.write(feat + "\n")
 
     if args.perform_feature_selection_two:
-        old_exp_to_data = pickle.load(open("symbolic_data_ai", "rb"))
+        old_exp_to_data = joblib.load("results/symbolic_data_ai")
 
         exp_to_data = {}
         for key in old_exp_to_data:
@@ -167,7 +168,7 @@ def main():
                 f.write(feat + "\n")
 
     if args.perform_feature_selection_one:
-        old_exp_to_data = pickle.load(open("symbolic_data_ai", "rb"))
+        old_exp_to_data = joblib.load("results/symbolic_data_ai")
 
         exp_to_data = {}
         for key in old_exp_to_data:
@@ -184,7 +185,7 @@ def main():
                 f.write(feat + "\n")
 
     if args.perform_feature_selection_four:
-        exp_to_data = pickle.load(open("symbolic_data_ai_four", "rb"))
+        exp_to_data = joblib.load("results/symbolic_data_ai_four")
 
         best_features = select_features(
             exp_to_data, labels, verbose=True, to_normalize=True, indices=train
@@ -196,7 +197,7 @@ def main():
                 f.write(feat + "\n")
 
     if args.perform_feature_selection_no_llama:
-        old_exp_to_data = pickle.load(open("symbolic_data_ai", "rb"))
+        old_exp_to_data = joblib.load("results/symbolic_data_ai")
 
         exp_to_data = {}
         for key in old_exp_to_data:
@@ -213,7 +214,7 @@ def main():
                 f.write(feat + "\n")
 
     if args.perform_feature_selection_only_sabia:
-        old_exp_to_data = joblib.load("symbolic_data_ai")
+        old_exp_to_data = joblib.load("results/symbolic_data_ai")
 
         exp_to_data = {}
         for key in old_exp_to_data:
