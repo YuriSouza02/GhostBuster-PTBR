@@ -1,40 +1,30 @@
 """
-Modificações:
-1. Vetores base 'davinci-logprobs' e 'ada-logprobs' substituídos por 'llama3-logprobs' e 'sabia-logprobs'.
-2. Remoção do tiktoken. A tokenização agora usa o HuggingFace Transformers (BERTimbau).
-3. O corpus de treino dos N-Gramas foi alterado do 'brown' (Inglês) para o 'mac_morpho' (Português do Brasil).
-4. Traduções de prints e docstrings.
-5. Substituída importação wildcard 'from utils.featurize import *' por importações explícitas das funções utilizadas, evitando poluição de namespace e dependências implícitas.
-6. Alinhamento automático de vetores de logprobs com tamanhos diferentes (tokenizadores distintos: LLaMA-3, Sabiá e BERTimbau) antes das operações vetoriais.
-7. Carregamento automático de 'model/trigram_model_pt.pkl' quando disponível, evitando retreinar o n-grama do zero.
+Geração de características simbólicas e vetores de log-probabilidade para o GhostBuster-PTBR.
+
+Este módulo define as operações vetoriais (v-add, v-sub, v-mul, v-div, v->, v-<) e
+escalares (s-max, s-min, s-avg, s-avg-top-25, s-len, s-var, s-l2) usadas na força bruta
+de combinações simbólicas de features, além de funções para carregar logprobs dos modelos
+de linguagem e gerar o espaço simbólico completo por backtracking.
 """
 
+import hashlib
 import os
-from nltk.util import ngrams
-from nltk.tokenize import word_tokenize
+from pathlib import Path
 
-import tqdm
+import joblib
+from collections import Counter, defaultdict
+
 import numpy as np
-import dill as pickle
-
-# Importação para usar o tokenizador do projeto
-from transformers import AutoTokenizer
+import tqdm
 
 from utils.featurize import (
     get_logprobs,
     get_tokens,
-    get_token_len,
     score_ngram,
-    normalize,
-    t_featurize,
-    t_featurize_logprobs,
-    select_features,
     convert_file_to_logprob_file,
+    t_featurize,
 )
-from utils.n_gram import *
-
-from collections import Counter, defaultdict
-from sklearn.linear_model import LogisticRegression
+from utils.n_gram import NGramModel, DiscountBackoffModel, KneserNeyBaseModel, TrigramBackoff
 
 
 def _align_vectors(a, b):
@@ -76,7 +66,6 @@ scalar_functions = {
 
 vectors = ["llama3-logprobs", "sabia-logprobs", "trigram-logprobs", "unigram-logprobs"]
 
-# Prepara as combinações de vetores
 vec_combinations = defaultdict(list)
 for vec1 in range(len(vectors)):
     for vec2 in range(vec1):
@@ -142,7 +131,6 @@ def train_trigram(verbose=True, return_tokenizer=False):
     """
     tokenizer = _get_bertimbau_tokenizer()
 
-    # Usamos o corpus mac_morpho (PT-BR) para treinar o modelo n-grama
     import nltk
     try:
         from nltk.corpus import mac_morpho
@@ -275,8 +263,7 @@ def generate_symbolic_data(
             lambda file: calc_features(file, exp)
         ).reshape(-1, 1)
 
-    with open(output_file, "wb") as f:
-        pickle.dump(exp_to_data, f)
+    joblib.dump(exp_to_data, output_file)
 
 
 def get_exp_featurize(best_features, vector_map):

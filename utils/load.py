@@ -7,11 +7,14 @@ Modificações:
 5. Adição da função label_from_path(file_path) que extrai o rótulo (0 = humano, 1 = IA, -1 = indeterminado) a partir do caminho do arquivo, suportando nomes de pasta 'human', 'ia', 'ai' e 'IA' (case-insensitive).
 """
 
-from dataclasses import dataclass
-import tqdm
-import numpy as np
+import csv
+import json
 import os
 import re
+from dataclasses import dataclass
+
+import numpy as np
+import tqdm
 
 
 # Diretórios internos que não contêm os textos principais e devem ser ignorados na varredura
@@ -138,3 +141,72 @@ def get_generate_dataset(*datasets: Dataset):
         return np.array(data)
 
     return generate_dataset
+
+
+def load_labels_from_file(labels_path: str) -> dict:
+    """
+    Carrega rótulos de um arquivo CSV ou JSON contendo mapeamento de caminho do arquivo para rótulo.
+    CSV esperado: duas colunas (file_path,label) com cabeçalho.
+    JSON esperado: dicionário {file_path: label}.
+    Retorna um dicionário {file_path: int_label}.
+    """
+    if not os.path.exists(labels_path):
+        raise FileNotFoundError(f"Arquivo de rótulos não encontrado: {labels_path}")
+
+    labels = {}
+    ext = os.path.splitext(labels_path)[1].lower()
+
+    if ext == ".json":
+        with open(labels_path, "r", encoding="utf-8") as f:
+            raw = json.load(f)
+        for file_path, label in raw.items():
+            labels[file_path] = int(label)
+    elif ext == ".csv":
+        with open(labels_path, "r", encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                labels[row["file_path"]] = int(row["label"])
+    else:
+        raise ValueError(
+            f"Formato de rótulos não suportado: {ext}. Use .csv ou .json."
+        )
+
+    return labels
+
+
+def save_labels_to_file(labels_path: str, labels_dict: dict):
+    """
+    Salva um dicionário {file_path: int_label} em arquivo CSV ou JSON.
+    O formato é inferido pela extensão do caminho (.csv ou .json).
+    """
+    ext = os.path.splitext(labels_path)[1].lower()
+    os.makedirs(os.path.dirname(os.path.abspath(labels_path)), exist_ok=True)
+
+    if ext == ".json":
+        with open(labels_path, "w", encoding="utf-8") as f:
+            json.dump(labels_dict, f, ensure_ascii=False, indent=2)
+    elif ext == ".csv":
+        with open(labels_path, "w", encoding="utf-8", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow(["file_path", "label"])
+            for file_path, label in labels_dict.items():
+                writer.writerow([file_path, label])
+    else:
+        raise ValueError(
+            f"Formato de rótulos não suportado: {ext}. Use .csv ou .json."
+        )
+
+
+def labels_from_path_or_file(
+    files: list, labels_file: str = None, fallback_fn=label_from_path
+) -> list:
+    """
+    Retorna a lista de rótulos para os arquivos fornecidos.
+    Se labels_file for fornecido, carrega os rótulos desse arquivo (CSV/JSON).
+    Caso contrário, usa a função de fallback (label_from_path) para inferir
+    os rótulos a partir do caminho dos arquivos.
+    """
+    if labels_file:
+        labels_map = load_labels_from_file(labels_file)
+        return [labels_map.get(f, -1) for f in files]
+    return [fallback_fn(f) for f in files]

@@ -18,7 +18,7 @@ import os
 import argparse
 import sys
 import numpy as np
-import dill as pickle
+import joblib
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
@@ -28,22 +28,36 @@ from utils.featurize import (
     convert_file_to_logprob_file,
     get_logprobs,
     get_tokens,
+    verify_logprob_freshness,
+    save_logprob_freshness,
 )
 from utils.symbolic import get_words, vec_functions, scalar_functions
 from utils.write_logprobs import write_logprobs
 
-# Tokenizador BERTimbau usado APENAS para trigramas/score_ngram
-bert_tokenizer = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased")
+_bert_tokenizer = None
 
-# Modelos locais opcionais para gerar logprobs na hora da inferência
 _llama3_model = None
 _sabia_model = None
 _llama3_tokenizer = None
 _sabia_tokenizer = None
 
+
+def _get_bert_tokenizer():
+    """
+    Carrega o tokenizador BERTimbau de forma preguiçosa (lazy loading) apenas na
+    primeira utilização, evitando download desnecessário na importação do módulo
+    quando o usuário não pretende usar trigramas/score_ngram.
+    """
+    global _bert_tokenizer
+    if _bert_tokenizer is None:
+        _bert_tokenizer = AutoTokenizer.from_pretrained(
+            "neuralmind/bert-base-portuguese-cased"
+        )
+    return _bert_tokenizer
+
+
 if os.path.exists("model/trigram_model_pt.pkl"):
-    with open("model/trigram_model_pt.pkl", "rb") as _f:
-        trigram_model = pickle.load(_f)
+    trigram_model = joblib.load("model/trigram_model_pt.pkl")
 else:
     trigram_model = None
 
@@ -77,10 +91,19 @@ def _ensure_logprobs(file_path, allow_local_llm=False):
         return
 
     if not allow_local_llm:
-        raise FileNotFoundError(
-            f"Arquivos de logprobs não encontrados: {missing_logprobs}. "
-            "Gere os logprobs no Colab (ou passe --allow_local_llm se tiver GPU local com LLaMA-3/Sabiá)."
+        print(
+            f"\nAVISO: Arquivos de logprobs não encontrados: {missing_logprobs}"
         )
+        print(
+            "Para gerá-los localmente, será necessário baixar os modelos LLaMA-3 (8B) e Sabiá (7b)"
+            " do HuggingFace, o que pode consumir vários GB de banda e disco."
+        )
+        confirm = input("Deseja prosseguir com o download e geração local? (s/N): ").strip().lower()
+        if confirm not in ("s", "sim", "y", "yes"):
+            print("Execução cancelada pelo usuário.")
+            sys.exit(1)
+        # Habilita o modo local após confirmação explícita
+        allow_local_llm = True
 
     with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
         doc = f.read().strip()
@@ -93,6 +116,7 @@ def _ensure_logprobs(file_path, allow_local_llm=False):
         if _llama3_model is not None and _llama3_tokenizer is not None:
             print("Gerando logprobs LLaMA-3 para o texto de entrada...")
             write_logprobs(doc, llama3_file, _llama3_model, _llama3_tokenizer)
+            save_logprob_freshness(llama3_file, doc, "llama3")
 
     if not os.path.exists(sabia_file):
         if _sabia_model is None:
@@ -102,6 +126,7 @@ def _ensure_logprobs(file_path, allow_local_llm=False):
         if _sabia_model is not None and _sabia_tokenizer is not None:
             print("Gerando logprobs Sabiá para o texto de entrada...")
             write_logprobs(doc, sabia_file, _sabia_model, _sabia_tokenizer)
+            save_logprob_freshness(sabia_file, doc, "sabia")
 
 
 def load_best_features():
@@ -127,7 +152,6 @@ def load_best_features():
                 if features:
                     return features
 
-    # Fallback: mesma lista usada por llama.py durante o treinamento
     return [
         "trigram-logprobs v-add unigram-logprobs v-> llama3-logprobs s-var",
         "trigram-logprobs v-div unigram-logprobs v-div trigram-logprobs s-avg-top-25",
@@ -170,7 +194,6 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
     if not os.path.exists(file_path):
         raise FileNotFoundError(f"Arquivo de entrada não encontrado: {file_path}")
 
-    # Verifica se os arquivos do modelo treinado existem
     required_model_files = ["model/model", "model/mu", "model/sigma"]
     missing = [f for f in required_model_files if not os.path.exists(f)]
     if missing:
@@ -181,19 +204,16 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
 
     best_features = load_best_features()
 
-    with open("model/model", "rb") as f:
-        model = pickle.load(f)
-    with open("model/mu", "rb") as f:
-        mu = pickle.load(f)
-    with open("model/sigma", "rb") as f:
-        sigma = pickle.load(f)
+    model = joblib.load("model/model")
+    mu = joblib.load("model/mu")
+    sigma = joblib.load("model/sigma")
 
-    # Garante que os logprobs existam
     _ensure_logprobs(file_path, allow_local_llm=allow_local_llm)
 
     with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
         raw_doc = f.read().strip()
 
+    bert_tokenizer = _get_bert_tokenizer()
     encode_fn = lambda text: bert_tokenizer.encode(text, add_special_tokens=False)
     token_ids = encode_fn(raw_doc)[:max_tokens]
     doc = bert_tokenizer.decode(token_ids).strip()
@@ -212,6 +232,12 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
     sabia_logprobs_file = convert_file_to_logprob_file(file_path, "sabia")
 
     if os.path.exists(llama3_logprobs_file):
+        # V9: Verifica se o logprob está atualizado (freshness check)
+        if not verify_logprob_freshness(llama3_logprobs_file, raw_doc, "llama3"):
+            print(
+                f"Aviso: logprobs do LLaMA-3 podem estar desatualizados para {file_path}. "
+                "Recomenda-se regenerar os logprobs."
+            )
         llama3 = get_logprobs(llama3_logprobs_file)[:max_tokens]
         tokens = get_tokens(llama3_logprobs_file)[:2048]
     else:
@@ -219,6 +245,11 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
         tokens = bert_tokenizer.convert_ids_to_tokens(token_ids)
 
     if os.path.exists(sabia_logprobs_file):
+        if not verify_logprob_freshness(sabia_logprobs_file, raw_doc, "sabia"):
+            print(
+                f"Aviso: logprobs do Sabiá podem estar desatualizados para {file_path}. "
+                "Recomenda-se regenerar os logprobs."
+            )
         sabia = get_logprobs(sabia_logprobs_file)[:max_tokens]
     else:
         sabia = np.zeros(len(token_ids))
@@ -236,11 +267,9 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
 
     combined_features = np.array(t_features + exp_features)
 
-    # Proteção contra divisão por zero: sigma com zeros vira 1
     sigma_safe = np.where(sigma == 0, 1.0, sigma)
     data = (combined_features - mu) / sigma_safe
 
-    # Verifica que o número de features corresponde ao esperado pelo modelo
     expected_n_features = model.coef_.shape[1] if hasattr(model, "coef_") else len(data)
     if data.shape[0] != expected_n_features:
         raise ValueError(

@@ -1,22 +1,15 @@
 """
-Modificações:
-1. Unificação dos datasets.
-2. Atualização da lógica de rotulação utilizando modelos avançados focados no português (LLaMA-3 e Sabiá).
-3. Substituição do tokenizador padrão pelo 'AutoTokenizer' focado no português (BERTimbau).
-4. Correção do carregamento global de arquivos ("best_features" e "trigram_model") movendo-os para dentro da execução segura.
-5. Suporte a textos humanos e sintéticos fornecidos externamente via argumentos --human_dir, --ia_dir e --ai_dir (padrão: data/textos/human e data/textos/IA).
-6. Rotulagem agora utiliza label_from_path() de utils.load, suportando nomes de pasta 'human', 'ia', 'ai' e 'IA', com aviso para arquivos indeterminados.
-7. Remoção da dependência de geração interna de dados (OpenAI). Os textos devem já existir em disco.
-8. Salvamento do modelo, mu, sigma e features.txt agora ocorre sempre após o treinamento, independentemente da flag --train_on_all_data.
-9. Adição de verificação de existência dos diretórios de dados com avisos caso não sejam encontrados.
-10. run.py focado em validação; treinamento dedicado está em train.py.
+Orquestra o treinamento e validação do classificador de detecção de textos gerados por IA.
+
+Executa a extração de características, normalização, treinamento de Regressão Logística
+calibrada e avaliação com métricas de F1, acurácia e AUC sobre o conjunto de teste.
 """
 
 import os
 import argparse
 import math
 import numpy as np
-import dill as pickle
+import joblib
 from transformers import AutoTokenizer
 
 from sklearn.linear_model import LogisticRegression
@@ -32,41 +25,9 @@ from utils.load import (
     get_generate_dataset,
     Dataset,
     label_from_path,
+    labels_from_path_or_file,
 )
-
-
-def resolve_existing_dir(candidate, *fallbacks):
-    """Retorna o primeiro diretório existente entre o candidato e os fallbacks."""
-    if os.path.isdir(candidate):
-        return candidate
-    for fb in fallbacks:
-        if os.path.isdir(fb):
-            return fb
-    return candidate
-
-
-def get_featurized_data(generate_dataset_fn, best_features, tokenizer, trigram_model):
-    """
-    Extrai e concatena features de texto padrão com features simbólicas de log-probabilidade.
-    Utiliza as distribuições de probabilidade geradas por modelos de linguagem otimizados
-    para o português (llama3 e sabia) e também as probabilidades de modelos n-gram (trigramas e unigramas).
-    """
-    t_data = generate_dataset_fn(t_featurize)
-
-    llama3, sabia, trigram, unigram = get_all_logprobs(
-        generate_dataset_fn, trigram=trigram_model, tokenizer=tokenizer
-    )
-
-    vector_map = {
-        "llama3-logprobs": lambda file: llama3[file],
-        "sabia-logprobs": lambda file: sabia[file],
-        "trigram-logprobs": lambda file: trigram[file],
-        "unigram-logprobs": lambda file: unigram[file],
-    }
-    exp_featurize = get_exp_featurize(best_features, vector_map)
-    exp_data = generate_dataset_fn(exp_featurize)
-
-    return np.concatenate([t_data, exp_data], axis=1)
+from train import resolve_existing_dir, get_featurized_data
 
 
 def main():
@@ -102,11 +63,16 @@ def main():
     )
     parser.add_argument("--ai_dir", type=str, default=None, help="Alias para --ia_dir (compatibilidade com pasta 'ai').")
 
-    parser.add_argument("--train_on_all_data", action="store_true")
+    parser.add_argument(
+        "--labels_file",
+        type=str,
+        default=None,
+        help="Caminho para arquivo CSV/JSON com rótulos explícitos (file_path,label). "
+             "Se omitido, os rótulos são inferidos pelo caminho do arquivo.",
+    )
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
 
-    # Resolve os diretórios de dados
     human_dir = resolve_existing_dir(args.human_dir, "data/human")
     raw_ia = args.ai_dir if args.ai_dir else args.ia_dir
     ia_dir = resolve_existing_dir(raw_ia, "data/IA")
@@ -115,7 +81,6 @@ def main():
 
     result_table = [["F1", "Accuracy", "AUC"]]
 
-    # Verifica se os diretórios existem
     if not os.path.isdir(human_dir):
         print(f"Aviso: diretório de humanos não encontrado: {human_dir}")
     if not os.path.isdir(ia_dir):
@@ -136,7 +101,7 @@ def main():
         )
 
         t_data = generate_dataset_fn(t_featurize)
-        pickle.dump(t_data, open("t_data", "wb"))
+        joblib.dump(t_data, "t_data")
 
     if args.generate_symbolic_data_four:
         generate_symbolic_data(
@@ -147,12 +112,14 @@ def main():
         )
 
         t_data = generate_dataset_fn(t_featurize)
-        pickle.dump(t_data, open("t_data", "wb"))
+        joblib.dump(t_data, "t_data")
 
-    # Rotulagem: 0 = humano, 1 = IA, baseada no caminho do arquivo
-    labels = generate_dataset_fn(label_from_path)
+    # Obtém a lista de arquivos para rotulagem
+    all_files = generate_dataset_fn(lambda f: f, verbose=False)
 
-    # Verifica se há rótulos indeterminados
+    # Rótulos: arquivo explícito ou inferência por caminho
+    labels = labels_from_path_or_file(all_files, args.labels_file)
+
     indeterminados = sum(1 for l in labels if l == -1)
     if indeterminados > 0:
         print(
@@ -246,7 +213,7 @@ def main():
                 f.write(feat + "\n")
 
     if args.perform_feature_selection_only_sabia:
-        old_exp_to_data = pickle.load(open("symbolic_data_ai", "rb"))
+        old_exp_to_data = joblib.load("symbolic_data_ai")
 
         exp_to_data = {}
         for key in old_exp_to_data:
@@ -288,7 +255,7 @@ def main():
     tokenizer = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased").encode
     
     if os.path.exists("model/trigram_model_pt.pkl"):
-        trigram_model = pickle.load(open("model/trigram_model_pt.pkl", "rb"), pickle.HIGHEST_PROTOCOL)
+        trigram_model = joblib.load("model/trigram_model_pt.pkl")
     else:
         trigram_model = None
 
@@ -302,22 +269,17 @@ def main():
     base = LogisticRegression()
     model = CalibratedClassifierCV(base, cv=5)
 
-    # Treina o modelo (em todos os dados ou apenas no split de treino)
-    if args.train_on_all_data:
-        model.fit(data, labels)
-        print("Modelo treinado em todos os dados.")
-    else:
-        model.fit(data[train], labels[train])
-        print("Modelo treinado apenas no split de treino.")
+    # Treinamento sempre no split de treino (sem --train_on_all_data)
+    model.fit(data[train], labels[train])
+    print("Modelo treinado no split de treino.")
 
-    # Sempre salva o modelo, mu, sigma e features para uso pelo classify.py
     os.makedirs("model", exist_ok=True)
     with open("model/features.txt", "w", encoding="utf-8") as f:
         for feat in best_features:
             f.write(feat + "\n")
-    pickle.dump(model, open("model/model", "wb"))
-    pickle.dump(mu, open("model/mu", "wb"))
-    pickle.dump(sigma, open("model/sigma", "wb"))
+    joblib.dump(model, "model/model")
+    joblib.dump(mu, "model/mu")
+    joblib.dump(sigma, "model/sigma")
 
     print("Modelo salvo em model/")
 

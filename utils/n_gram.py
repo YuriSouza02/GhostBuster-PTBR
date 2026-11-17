@@ -21,7 +21,6 @@ class NGramModel:
     def __init__(self, train_text, n=2, alpha=3e-3, vocab_size=None):
         self.n = n
         if vocab_size is None:
-            # Assume o tokenizador do BERTimbau (neuralmind/bert-base-portuguese-cased)
             self.vocab_size = 29794
 
         self.smoothing = alpha
@@ -115,7 +114,6 @@ class TrigramBackoff:
     def __init__(self, train_text, delta=0.9):
         self._is_empty = len(train_text) == 0
         if self._is_empty:
-            # Modelo vazio: não há dados de treino. Retornará probabilidade uniforme.
             self.vocab_size = 29794
             self.base = None
             self.bigram = None

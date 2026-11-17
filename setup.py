@@ -29,7 +29,6 @@ def read_requirements():
     with open(REQUIREMENTS_PATH, "r", encoding="utf-8") as f:
         for line in f:
             line = line.strip()
-            # Ignora linhas vazias, comentários e flags específicas do pip (ex.: -r, --extra-index-url)
             if not line or line.startswith("#") or line.startswith("-"):
                 continue
             requirements.append(line)
