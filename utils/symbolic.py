@@ -5,8 +5,11 @@ Modificações:
 3. O corpus de treino dos N-Gramas foi alterado do 'brown' (Inglês) para o 'mac_morpho' (Português do Brasil).
 4. Traduções de prints e docstrings.
 5. Substituída importação wildcard 'from utils.featurize import *' por importações explícitas das funções utilizadas, evitando poluição de namespace e dependências implícitas.
+6. Alinhamento automático de vetores de logprobs com tamanhos diferentes (tokenizadores distintos: LLaMA-3, Sabiá e BERTimbau) antes das operações vetoriais.
+7. Carregamento automático de 'model/trigram_model_pt.pkl' quando disponível, evitando retreinar o n-grama do zero.
 """
 
+import os
 from nltk.util import ngrams
 from nltk.tokenize import word_tokenize
 
@@ -34,26 +37,41 @@ from collections import Counter, defaultdict
 from sklearn.linear_model import LogisticRegression
 
 
+def _align_vectors(a, b):
+    """
+    Alinha dois vetores de logprobs truncando-os pelo menor comprimento comum,
+    pois cada modelo (LLaMA-3, Sabiá, BERTimbau) usa um tokenizador diferente.
+    """
+    a = np.asarray(a, dtype=np.float64)
+    b = np.asarray(b, dtype=np.float64)
+    if a.size == 0 or b.size == 0:
+        return np.zeros(1, dtype=np.float64), np.zeros(1, dtype=np.float64)
+    min_len = min(len(a), len(b))
+    return a[:min_len], b[:min_len]
+
+
+def _v_div(a, b):
+    x, y = _align_vectors(a, b)
+    return np.divide(x, y, out=np.zeros_like(x), where=(y != 0), casting="unsafe")
+
+
 vec_functions = {
-    "v-add": lambda a, b: a + b,
-    "v-sub": lambda a, b: a - b,
-    "v-mul": lambda a, b: a * b,
-    "v-div": lambda a, b: np.divide(
-        a, b, out=np.zeros_like(a), where=(b != 0), casting="unsafe"
-    ),
-    "v->": lambda a, b: a > b,
-    "v-<": lambda a, b: a < b,
+    "v-add": lambda a, b: np.add(*_align_vectors(a, b)),
+    "v-sub": lambda a, b: np.subtract(*_align_vectors(a, b)),
+    "v-mul": lambda a, b: np.multiply(*_align_vectors(a, b)),
+    "v-div": _v_div,
+    "v->": lambda a, b: np.greater(*_align_vectors(a, b)).astype(float),
+    "v-<": lambda a, b: np.less(*_align_vectors(a, b)).astype(float),
 }
 
 scalar_functions = {
-    "s-max": max,
-    "s-min": min,
-    "s-avg": lambda x: sum(x) / len(x),
-    "s-avg-top-25": lambda x: sum(sorted(x, reverse=True)[:25])
-    / len(sorted(x, reverse=True)[:25]),
-    "s-len": len,
-    "s-var": np.var,
-    "s-l2": np.linalg.norm,
+    "s-max": lambda x: float(np.max(x)) if len(x) > 0 else 0.0,
+    "s-min": lambda x: float(np.min(x)) if len(x) > 0 else 0.0,
+    "s-avg": lambda x: float(np.mean(x)) if len(x) > 0 else 0.0,
+    "s-avg-top-25": lambda x: float(np.mean(np.sort(x)[::-1][:25])) if len(x) > 0 else 0.0,
+    "s-len": lambda x: float(len(x)),
+    "s-var": lambda x: float(np.var(x)) if len(x) > 0 else 0.0,
+    "s-l2": lambda x: float(np.linalg.norm(x)) if len(x) > 0 else 0.0,
 }
 
 vectors = ["llama3-logprobs", "sabia-logprobs", "trigram-logprobs", "unigram-logprobs"]
@@ -113,15 +131,16 @@ def backtrack_functions(
     return ret
 
 
+def _get_bertimbau_tokenizer():
+    tokenizer_model = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased")
+    return lambda text: tokenizer_model.encode(text, add_special_tokens=False)
+
+
 def train_trigram(verbose=True, return_tokenizer=False):
     """
     Treina e retorna um modelo trigrama utilizando o corpus MacMorpho em português.
     """
-    # Usamos o tokenizer do BERTimbau
-    tokenizer_model = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased")
-    
-    def tokenizer(text):
-        return tokenizer_model.encode(text, add_special_tokens=False)
+    tokenizer = _get_bertimbau_tokenizer()
 
     # Usamos o corpus mac_morpho (PT-BR) para treinar o modelo n-grama
     import nltk
@@ -131,7 +150,7 @@ def train_trigram(verbose=True, return_tokenizer=False):
     except LookupError:
         if verbose:
             print("Corpus 'mac_morpho' não encontrado. Baixando...")
-        nltk.download('mac_morpho')
+        nltk.download("mac_morpho")
         from nltk.corpus import mac_morpho
         sentences = mac_morpho.sents()
 
@@ -163,7 +182,18 @@ def get_all_logprobs(
     Extrai as logprobs do disco (Llama3 e Sabia) e as avaliações dos modelos estatísticos.
     """
     if trigram is None:
-        trigram, tokenizer = train_trigram(verbose=verbose, return_tokenizer=True)
+        trigram_path = "model/trigram_model_pt.pkl"
+        if os.path.exists(trigram_path):
+            if verbose:
+                print(f"Carregando modelo trigrama salvo de {trigram_path}...")
+            with open(trigram_path, "rb") as f:
+                trigram = pickle.load(f)
+            if tokenizer is None:
+                tokenizer = _get_bertimbau_tokenizer()
+        else:
+            trigram, tokenizer = train_trigram(verbose=verbose, return_tokenizer=True)
+    elif tokenizer is None:
+        tokenizer = _get_bertimbau_tokenizer()
 
     llama3_logprobs, sabia_logprobs = {}, {}
     trigram_logprobs, unigram_logprobs = {}, {}
@@ -178,9 +208,9 @@ def get_all_logprobs(
         if "logprobs" in file:
             continue
 
-        with open(file, "r", encoding="utf-8") as f:
+        with open(file, "r", encoding="utf-8", errors="ignore") as f:
             doc = preprocess(f.read())
-            
+
         llama3_logprobs[file] = get_logprobs(
             convert_file_to_logprob_file(file, "llama3")
         )[:num_tokens]
@@ -219,7 +249,7 @@ def generate_symbolic_data(
             "unigram-logprobs": lambda file: unigram_logprobs[file],
         }
 
-        all_funcs = backtrack_functions(max_depth=max_depth)
+    all_funcs = backtrack_functions(max_depth=max_depth)
 
     if verbose:
         print(f"\nTotal de Features Encontradas: {len(all_funcs)}.")
@@ -245,7 +275,8 @@ def generate_symbolic_data(
             lambda file: calc_features(file, exp)
         ).reshape(-1, 1)
 
-    pickle.dump(exp_to_data, open(output_file, "wb"))
+    with open(output_file, "wb") as f:
+        pickle.dump(exp_to_data, f)
 
 
 def get_exp_featurize(best_features, vector_map):

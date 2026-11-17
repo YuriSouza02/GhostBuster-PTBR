@@ -1,84 +1,78 @@
 """
 Modificações:
-1. Adicionada a leitura dinâmica do 'requirements.txt' para preencher as dependências (install_requires).
-2. Inclusão de metadados descritivos para contextualizar a versão nacionalizada do projeto.
-3. Adição de documentação e comentários em português.
-4. Adicionada a execução automática do 'utils/extrator.py' para converter arquivos .vert em .txt.
-5. Configurado comando padrão ('develop') para permitir executar 'python setup.py' sem argumentos.
+1. Leitura dinâmica do 'requirements.txt' (relativo ao diretório do setup.py) para preencher 'install_requires'.
+2. Instalação automática das dependências do 'requirements.txt' via pip durante 'install' e 'develop' (incluindo execução direta de 'python setup.py').
+3. Remoção completa da execução automática e do comando isolado do 'extrator.py' (não gera mais textos humanos).
+4. Mantido comando padrão ('develop') para permitir executar 'python setup.py' sem argumentos.
 """
 
 import os
 import sys
 import subprocess
-from setuptools import setup, find_packages, Command
+from setuptools import setup, find_packages
 from setuptools.command.install import install
 from setuptools.command.develop import develop
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+REQUIREMENTS_PATH = os.path.join(BASE_DIR, "requirements.txt")
 
 
 def read_requirements():
     """
-    Lê o arquivo requirements.txt para garantir que todas as dependências
-    sejam instaladas automaticamente com o pacote.
+    Lê o arquivo requirements.txt e retorna a lista de dependências válidas
+    para o parâmetro install_requires do setuptools.
     """
-    if os.path.exists("requirements.txt"):
-        with open("requirements.txt", "r", encoding="utf-8") as f:
-            return [
-                line.strip() for line in f if line.strip() and not line.startswith("#")
-            ]
-    return []
+    if not os.path.exists(REQUIREMENTS_PATH):
+        return []
+
+    requirements = []
+    with open(REQUIREMENTS_PATH, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            # Ignora linhas vazias, comentários e flags específicas do pip (ex.: -r, --extra-index-url)
+            if not line or line.startswith("#") or line.startswith("-"):
+                continue
+            requirements.append(line)
+    return requirements
 
 
-def executar_extrator():
+def instalar_requirements():
     """
-    Executa o script text/extrator.py utilizando o mesmo interpretador Python
-    para extrair os textos do arquivo .vert para .txt se o arquivo brwac.vert existir.
+    Instala explicitamente as dependências listadas em requirements.txt via pip.
+    Garante a instalação mesmo ao executar 'python setup.py' diretamente
+    e evita recursão caso requirements.txt referencie o próprio pacote.
     """
-    extrator_path = os.path.join("text", "extrator.py")
-    vert_path = os.path.join("text", "brwac.vert")
-    if not os.path.exists(extrator_path):
-        raise FileNotFoundError(f"Script não encontrado: {extrator_path}")
-
-    if not os.path.exists(vert_path):
-        print(f"Aviso: Arquivo de corpus '{vert_path}' não encontrado. Pulando extração automática.")
+    if os.environ.get("GHOSTBUSTER_INSTALLING_REQS") == "1":
         return
 
-    print(f"Executando {extrator_path} para extrair textos do arquivo .vert...")
-    subprocess.run([sys.executable, "extrator.py"], cwd="text", check=True)
-    print("Extração concluída com sucesso.")
+    if not os.path.exists(REQUIREMENTS_PATH):
+        print(f"Aviso: Arquivo '{REQUIREMENTS_PATH}' não encontrado. Pulando instalação de dependências.")
+        return
+
+    print(f"Instalando dependências de {REQUIREMENTS_PATH}...")
+    env = os.environ.copy()
+    env["GHOSTBUSTER_INSTALLING_REQS"] = "1"
+    subprocess.check_call(
+        [sys.executable, "-m", "pip", "install", "-r", REQUIREMENTS_PATH],
+        env=env,
+    )
+    print("Dependências instaladas com sucesso.")
 
 
 class PostInstallCommand(install):
-    """Executa a instalação padrão e roda o extrator em seguida."""
+    """Executa a instalação padrão e instala os pacotes de requirements.txt."""
 
     def run(self):
+        instalar_requirements()
         install.run(self)
-        executar_extrator()
 
 
 class PostDevelopCommand(develop):
-    """Executa a instalação em modo editável e roda o extrator em seguida."""
+    """Executa a instalação em modo editável e instala os pacotes de requirements.txt."""
 
     def run(self):
+        instalar_requirements()
         develop.run(self)
-        executar_extrator()
-
-
-class ExtrairCommand(Command):
-    """Comando isolado para rodar apenas a extração via setup.py."""
-
-    description = (
-        "Extrai os textos de um arquivo .vert para .txt usando utils/extrator.py"
-    )
-    user_options = []
-
-    def initialize_options(self):
-        pass
-
-    def finalize_options(self):
-        pass
-
-    def run(self):
-        executar_extrator()
 
 
 if len(sys.argv) == 1:
@@ -93,6 +87,5 @@ setup(
     cmdclass={
         "install": PostInstallCommand,
         "develop": PostDevelopCommand,
-        "extrair": ExtrairCommand,
     },
 )

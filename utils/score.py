@@ -29,7 +29,7 @@ def k_fold_score(X, labels, indices=None, k=8, precision=10):
     score_sum = 0
     # Treina e avalia o modelo em cada fold
     for train_idx, test_idx in skf.split(X_subset, labels_subset):
-        model = LogisticRegression(C=10, penalty="l2", max_iter=1000)
+        model = LogisticRegression(C=10, max_iter=1000)
         model.fit(X_subset[train_idx], labels_subset[train_idx])
 
         score_sum += model.score(X_subset[test_idx], labels_subset[test_idx])

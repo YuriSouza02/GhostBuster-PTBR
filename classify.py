@@ -5,14 +5,13 @@ Modificações:
 3. Atualização dos Modelos de Probabilidade (llama3 e sabia).
 4. Substituição do treinamento dinâmico pelo carregamento do arquivo estático.
 5. Unificação da lista de features com o treinamento (model/features.txt), com fallback para results/best_features_four.txt e lista padrão de 10 features alinhada com llama.py.
-6. Geração automática de logprobs ausentes usando modelos locais (LLaMA-3 e Sabiá) quando disponíveis.
+6. Carregamento opcional de modelos locais (LLaMA-3 e Sabiá) apenas via flag --allow_local_llm, evitando download/travamento acidental em CPU quando faltam logprobs.
 7. Proteção contra divisão por zero na normalização (sigma_safe).
 8. Verificação de existência dos arquivos do modelo (model/model, model/mu, model/sigma) com erro claro caso não estejam treinados.
 9. Validação de compatibilidade de número de features entre inferência e modelo treinado.
 10. Uso de data.reshape(1, -1) padrão sklearn em vez de reshape(-1, 1).T.
 11. Tratamento de exceções (FileNotFoundError, ValueError) com mensagens claras e sys.exit(1).
-12. CORREÇÃO CRÍTICA: Modelos Causal LM (LLaMA-3/Sabiá) usam SEUS PRÓPRIOS tokenizadores
-    para gerar logprobs, NÃO o BERTimbau. O BERTimbau é mantido apenas para trigramas.
+12. Correção de 'tokenizer.encode' para 'bert_tokenizer.encode' (com add_special_tokens=False) e extração de tokens como strings via get_tokens() para t_featurize_logprobs().
 """
 
 import os
@@ -24,11 +23,11 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
 from utils.featurize import (
-    normalize,
     t_featurize_logprobs,
     score_ngram,
     convert_file_to_logprob_file,
     get_logprobs,
+    get_tokens,
 )
 from utils.symbolic import get_words, vec_functions, scalar_functions
 from utils.write_logprobs import write_logprobs
@@ -43,7 +42,8 @@ _llama3_tokenizer = None
 _sabia_tokenizer = None
 
 if os.path.exists("model/trigram_model_pt.pkl"):
-    trigram_model = pickle.load(open("model/trigram_model_pt.pkl", "rb"), pickle.HIGHEST_PROTOCOL)
+    with open("model/trigram_model_pt.pkl", "rb") as _f:
+        trigram_model = pickle.load(_f)
 else:
     trigram_model = None
 
@@ -61,40 +61,47 @@ def _load_local_model_and_tokenizer(model_name):
         return None, None
 
 
-def _ensure_logprobs(file_path):
+def _ensure_logprobs(file_path, allow_local_llm=False):
     """
     Garante que os arquivos de logprobs existam para o arquivo dado.
-    Tenta gerá-los usando modelos locais se estiverem disponíveis.
-    Cada modelo usa SEU PRÓPRIO tokenizador nativo (não o BERTimbau).
+    Se faltarem e allow_local_llm=True, tenta gerá-los usando modelos locais.
+    Caso contrário, informa claramente onde os arquivos de logprobs devem estar.
     """
     global _llama3_model, _sabia_model, _llama3_tokenizer, _sabia_tokenizer
 
     llama3_file = convert_file_to_logprob_file(file_path, "llama3")
     sabia_file = convert_file_to_logprob_file(file_path, "sabia")
 
-    if not os.path.exists(llama3_file) or not os.path.exists(sabia_file):
-        with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
-            doc = f.read().strip()
+    missing_logprobs = [p for p in (llama3_file, sabia_file) if not os.path.exists(p)]
+    if not missing_logprobs:
+        return
 
-        device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    if not allow_local_llm:
+        raise FileNotFoundError(
+            f"Arquivos de logprobs não encontrados: {missing_logprobs}. "
+            "Gere os logprobs no Colab (ou passe --allow_local_llm se tiver GPU local com LLaMA-3/Sabiá)."
+        )
 
-        if not os.path.exists(llama3_file):
-            if _llama3_model is None:
-                _llama3_model, _llama3_tokenizer = _load_local_model_and_tokenizer(
-                    "meta-llama/Meta-Llama-3-8B"
-                )
-            if _llama3_model is not None and _llama3_tokenizer is not None:
-                print("Gerando logprobs LLaMA-3 para o texto de entrada...")
-                write_logprobs(doc, llama3_file, _llama3_model, _llama3_tokenizer)
+    with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
+        doc = f.read().strip()
 
-        if not os.path.exists(sabia_file):
-            if _sabia_model is None:
-                _sabia_model, _sabia_tokenizer = _load_local_model_and_tokenizer(
-                    "saber/sabia-7b"
-                )
-            if _sabia_model is not None and _sabia_tokenizer is not None:
-                print("Gerando logprobs Sabiá para o texto de entrada...")
-                write_logprobs(doc, sabia_file, _sabia_model, _sabia_tokenizer)
+    if not os.path.exists(llama3_file):
+        if _llama3_model is None:
+            _llama3_model, _llama3_tokenizer = _load_local_model_and_tokenizer(
+                "meta-llama/Meta-Llama-3-8B-Instruct"
+            )
+        if _llama3_model is not None and _llama3_tokenizer is not None:
+            print("Gerando logprobs LLaMA-3 para o texto de entrada...")
+            write_logprobs(doc, llama3_file, _llama3_model, _llama3_tokenizer)
+
+    if not os.path.exists(sabia_file):
+        if _sabia_model is None:
+            _sabia_model, _sabia_tokenizer = _load_local_model_and_tokenizer(
+                "maritaca-ai/sabia-7b"
+            )
+        if _sabia_model is not None and _sabia_tokenizer is not None:
+            print("Gerando logprobs Sabiá para o texto de entrada...")
+            write_logprobs(doc, sabia_file, _sabia_model, _sabia_tokenizer)
 
 
 def load_best_features():
@@ -156,55 +163,65 @@ def extract_symbolic_features(vector_map, best_features):
     return exp_features
 
 
-def predict_text(file_path, max_tokens=2047):
+def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
     """
     Lê um arquivo de texto em português, extrai as características estatísticas e simbólicas e retorna a probabilidade do texto ser gerado por IA.
     """
+    if not os.path.exists(file_path):
+        raise FileNotFoundError(f"Arquivo de entrada não encontrado: {file_path}")
+
     # Verifica se os arquivos do modelo treinado existem
     required_model_files = ["model/model", "model/mu", "model/sigma"]
     missing = [f for f in required_model_files if not os.path.exists(f)]
     if missing:
         raise FileNotFoundError(
             f"Arquivos do modelo treinado não encontrados: {missing}. "
-            "Execute primeiro o treinamento com: python run.py --train_on_all_data"
+            "Execute primeiro o treinamento com: python train.py --perform_feature_selection"
         )
 
     best_features = load_best_features()
 
-    model = pickle.load(open("model/model", "rb"))
-    mu = pickle.load(open("model/mu", "rb"))
-    sigma = pickle.load(open("model/sigma", "rb"))
+    with open("model/model", "rb") as f:
+        model = pickle.load(f)
+    with open("model/mu", "rb") as f:
+        mu = pickle.load(f)
+    with open("model/sigma", "rb") as f:
+        sigma = pickle.load(f)
 
-    # Garante que os logprobs existam (tenta gerar com modelos locais se faltarem)
-    _ensure_logprobs(file_path)
+    # Garante que os logprobs existam
+    _ensure_logprobs(file_path, allow_local_llm=allow_local_llm)
 
     with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
-        doc = f.read().strip()
-        tokens = bert_tokenizer.encode(doc)[:max_tokens]
-        doc = bert_tokenizer.decode(tokens).strip()
+        raw_doc = f.read().strip()
 
-    print(f"Entrada ({len(tokens)} tokens): {doc[:100]}...")
+    encode_fn = lambda text: bert_tokenizer.encode(text, add_special_tokens=False)
+    token_ids = encode_fn(raw_doc)[:max_tokens]
+    doc = bert_tokenizer.decode(token_ids).strip()
+
+    print(f"Entrada ({len(token_ids)} tokens): {doc[:100]}...")
 
     if trigram_model is not None:
-        trigram = np.array(score_ngram(doc, trigram_model, bert_tokenizer.encode, n=3))
+        trigram = np.array(score_ngram(raw_doc, trigram_model, encode_fn, n=3))[:max_tokens]
         base_model = getattr(trigram_model, "base", trigram_model)
-        unigram = np.array(score_ngram(doc, base_model, tokenizer.encode, n=1))
+        unigram = np.array(score_ngram(raw_doc, base_model, encode_fn, n=1))[:max_tokens]
     else:
-        trigram = np.zeros(len(tokens))
-        unigram = np.zeros(len(tokens))
+        trigram = np.zeros(len(token_ids))
+        unigram = np.zeros(len(token_ids))
 
     llama3_logprobs_file = convert_file_to_logprob_file(file_path, "llama3")
     sabia_logprobs_file = convert_file_to_logprob_file(file_path, "sabia")
 
     if os.path.exists(llama3_logprobs_file):
         llama3 = get_logprobs(llama3_logprobs_file)[:max_tokens]
+        tokens = get_tokens(llama3_logprobs_file)[:2048]
     else:
-        llama3 = np.zeros(len(tokens))
+        llama3 = np.zeros(len(token_ids))
+        tokens = bert_tokenizer.convert_ids_to_tokens(token_ids)
 
     if os.path.exists(sabia_logprobs_file):
         sabia = get_logprobs(sabia_logprobs_file)[:max_tokens]
     else:
-        sabia = np.zeros(len(tokens))
+        sabia = np.zeros(len(token_ids))
 
     t_features = t_featurize_logprobs(llama3, sabia, tokens)
 
@@ -243,10 +260,15 @@ def main():
     """
     parser = argparse.ArgumentParser()
     parser.add_argument("--file", type=str, default="input.txt")
+    parser.add_argument(
+        "--allow_local_llm",
+        action="store_true",
+        help="Permite carregar LLaMA-3 e Sabiá localmente caso os arquivos de logprobs não existam.",
+    )
     args = parser.parse_args()
 
     try:
-        prob_ai = predict_text(args.file)
+        prob_ai = predict_text(args.file, allow_local_llm=args.allow_local_llm)
     except FileNotFoundError as e:
         print(f"\nErro: {e}")
         sys.exit(1)
