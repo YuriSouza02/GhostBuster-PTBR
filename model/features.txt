@@ -1,1 +1,4 @@
-llama3-logprobs s-var
+trigram-logprobs v-div sabia-logprobs v-div trigram-logprobs s-avg-top-25
+unigram-logprobs v-< trigram-logprobs v-div sabia-logprobs s-avg
+sabia-logprobs v-div unigram-logprobs v-div sabia-logprobs s-avg
+sabia-logprobs v-div trigram-logprobs v-sub sabia-logprobs s-min

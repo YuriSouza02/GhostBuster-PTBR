@@ -2,8 +2,9 @@
 Extração e engenharia de características para o GhostBuster-PTBR.
 
 Fornece funções para ler arquivos de log-probabilidade, calcular estatísticas manuais
-de classificação (outliers, diferenças entre modelos, tamanhos de token), normalizar
-matrizes de dados e selecionar características simbólicas por validação cruzada.
+de classificação (outliers, tamanhos de token), normalizar matrizes de dados 
+e selecionar características simbólicas por validação cruzada.
+(Atualizado para uso exclusivo do modelo Sabiá)
 """
 
 import hashlib
@@ -113,16 +114,14 @@ def convert_file_to_logprob_file(file_name, model):
 
 def t_featurize_logprobs(llama3_logprobs, sabia_logprobs, tokens):
     """
-    Calcula oito características manuais de classificação a partir dos vetores de
-    log-probabilidade (contagem de outliers, médias de outliers, diferenças entre
-    modelos e tamanhos de token), capturando padrões de surpresa e fluência que diferenciam
-    textos humanos de gerados por IA.
+    Calcula as características manuais de classificação a partir do vetor de
+    log-probabilidade do Sabiá. (llama3_logprobs é mantido na assinatura 
+    apenas por retrocompatibilidade com o restante do código).
     """
-    llama3 = np.asarray(llama3_logprobs, dtype=np.float64)
     sabia = np.asarray(sabia_logprobs, dtype=np.float64)
 
-    # Outliers: tokens com -log(p) > 3 (p < ~0.05), improváveis segundo o modelo
-    outliers = llama3[llama3 > 3]
+    # Outliers: tokens com -log(p) > 3 (p < ~0.05), agora baseados apenas no Sabiá
+    outliers = sabia[sabia > 3]
     X = [float(len(outliers))]
 
     def _mean_top_bottom(values, n=25):
@@ -138,15 +137,10 @@ def t_featurize_logprobs(llama3_logprobs, sabia_logprobs, tokens):
     X.append(mean_out_top)
     X.append(mean_out_bot)
 
-    # Diferença entre modelos: alinha vetores truncando ao menor comprimento comum
-    min_len = min(len(llama3), len(sabia))
-    if min_len > 0:
-        diffs = np.sort(llama3[:min_len] - sabia[:min_len])[::-1]
-    else:
-        diffs = np.array([], dtype=np.float64)
-    mean_diff_top, mean_diff_bot = _mean_top_bottom(diffs)
-    X.append(mean_diff_top)
-    X.append(mean_diff_bot)
+    # Diferença entre modelos anulada (preenchida com 0.0 para não quebrar 
+    # o array de 7 features esperado pelo train.py)
+    X.append(0.0)
+    X.append(0.0)
 
     # Tamanho de token (WordPiece): quantos sub-tokens compõem cada palavra
     token_lens = np.asarray(get_token_len(tokens), dtype=np.float64)
@@ -159,16 +153,18 @@ def t_featurize_logprobs(llama3_logprobs, sabia_logprobs, tokens):
 
 def t_featurize(file, num_tokens=2048):
     """
-    Lê os arquivos extraídos no disco e constrói o vetor de características base padronizado para um documento.
+    Lê os arquivos extraídos no disco e constrói o vetor de características 
+    base padronizado para um documento, usando apenas os dados do Sabiá.
     """
-    llama3_file = convert_file_to_logprob_file(file, "llama3")
     sabia_file = convert_file_to_logprob_file(file, "sabia")
-
-    llama3_logprobs = get_logprobs(llama3_file)[:num_tokens]
+    
     sabia_logprobs = get_logprobs(sabia_file)[:num_tokens]
-    tokens = get_tokens(llama3_file)[:num_tokens]
+    tokens = get_tokens(sabia_file)[:num_tokens]
+    
+    # Preenche um array dummy de zeros para o LLaMA não quebrar a chamada da função
+    llama_dummy = np.zeros(len(tokens))
 
-    return t_featurize_logprobs(llama3_logprobs, sabia_logprobs, tokens)
+    return t_featurize_logprobs(llama_dummy, sabia_logprobs, tokens)
 
 
 def select_features(exp_to_data, labels, verbose=True, to_normalize=True, indices=None):

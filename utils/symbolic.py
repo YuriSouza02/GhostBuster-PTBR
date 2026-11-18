@@ -5,6 +5,7 @@ Este módulo define as operações vetoriais (v-add, v-sub, v-mul, v-div, v->, v
 escalares (s-max, s-min, s-avg, s-avg-top-25, s-len, s-var, s-l2) usadas na força bruta
 de combinações simbólicas de features, além de funções para carregar logprobs dos modelos
 de linguagem e gerar o espaço simbólico completo por backtracking.
+(Atualizado para uso exclusivo do Sabiá)
 """
 
 import hashlib
@@ -13,7 +14,6 @@ from pathlib import Path
 
 import joblib
 import pickle
-import torch
 from collections import Counter, defaultdict
 
 import numpy as np
@@ -27,13 +27,18 @@ from utils.featurize import (
     convert_file_to_logprob_file,
     t_featurize,
 )
-from utils.n_gram import NGramModel, DiscountBackoffModel, KneserNeyBaseModel, TrigramBackoff
+from utils.n_gram import (
+    NGramModel,
+    DiscountBackoffModel,
+    KneserNeyBaseModel,
+    TrigramBackoff,
+)
 
 
 def _align_vectors(a, b):
     """
     Alinha dois vetores de logprobs truncando-os pelo menor comprimento comum,
-    pois cada modelo (LLaMA-3, Sabiá, BERTimbau) usa um tokenizador diferente.
+    pois cada modelo (Sabiá, BERTimbau) usa um tokenizador diferente.
     """
     a = np.asarray(a, dtype=np.float64)
     b = np.asarray(b, dtype=np.float64)
@@ -61,13 +66,16 @@ scalar_functions = {
     "s-max": lambda x: float(np.max(x)) if len(x) > 0 else 0.0,
     "s-min": lambda x: float(np.min(x)) if len(x) > 0 else 0.0,
     "s-avg": lambda x: float(np.mean(x)) if len(x) > 0 else 0.0,
-    "s-avg-top-25": lambda x: float(np.mean(np.sort(x)[::-1][:25])) if len(x) > 0 else 0.0,
+    "s-avg-top-25": lambda x: (
+        float(np.mean(np.sort(x)[::-1][:25])) if len(x) > 0 else 0.0
+    ),
     "s-len": lambda x: float(len(x)),
     "s-var": lambda x: float(np.var(x)) if len(x) > 0 else 0.0,
     "s-l2": lambda x: float(np.linalg.norm(x)) if len(x) > 0 else 0.0,
 }
 
-vectors = ["llama3-logprobs", "sabia-logprobs", "trigram-logprobs", "unigram-logprobs"]
+# LLaMA-3 removido para que a força bruta não gere combinações inúteis com zeros
+vectors = ["sabia-logprobs", "trigram-logprobs", "unigram-logprobs"]
 
 vec_combinations = defaultdict(list)
 for vec1 in range(len(vectors)):
@@ -91,7 +99,6 @@ def get_words(exp):
 
 def backtrack_functions(
     vectors=(
-        "llama3-logprobs",
         "sabia-logprobs",
         "trigram-logprobs",
         "unigram-logprobs",
@@ -124,7 +131,9 @@ def backtrack_functions(
 
 
 def _get_bertimbau_tokenizer():
-    tokenizer_model = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased")
+    tokenizer_model = AutoTokenizer.from_pretrained(
+        "neuralmind/bert-base-portuguese-cased"
+    )
     return lambda text: tokenizer_model.encode(text, add_special_tokens=False)
 
 
@@ -135,14 +144,17 @@ def train_trigram(verbose=True, return_tokenizer=False):
     tokenizer = _get_bertimbau_tokenizer()
 
     import nltk
+
     try:
         from nltk.corpus import mac_morpho
+
         sentences = mac_morpho.sents()
     except LookupError:
         if verbose:
             print("Corpus 'mac_morpho' não encontrado. Baixando...")
         nltk.download("mac_morpho")
         from nltk.corpus import mac_morpho
+
         sentences = mac_morpho.sents()
 
     if verbose:
@@ -170,7 +182,8 @@ def get_all_logprobs(
     num_tokens=2047,
 ):
     """
-    Extrai as logprobs do disco (Llama3 e Sabia) e as avaliações dos modelos estatísticos.
+    Extrai as logprobs do disco (apenas Sabiá) e as avaliações dos modelos estatísticos.
+    Retorna zeros no lugar do LLaMA-3 para manter a assinatura da função intacta.
     """
     if trigram is None:
         trigram_path = "model/trigram_model_pt.pkl"
@@ -202,14 +215,16 @@ def get_all_logprobs(
         with open(file, "r", encoding="utf-8", errors="ignore") as f:
             doc = preprocess(f.read())
 
-        llama3_logprobs[file] = get_logprobs(
-            convert_file_to_logprob_file(file, "llama3")
-        )[:num_tokens]
-        sabia_logprobs[file] = get_logprobs(
-            convert_file_to_logprob_file(file, "sabia")
-        )[:num_tokens]
+        sabia_data = get_logprobs(convert_file_to_logprob_file(file, "sabia"))[
+            :num_tokens
+        ]
+
+        sabia_logprobs[file] = sabia_data
+        llama3_logprobs[file] = np.zeros(len(sabia_data), dtype=np.float64)
         trigram_logprobs[file] = score_ngram(doc, trigram, tokenizer, n=3)[:num_tokens]
-        unigram_logprobs[file] = score_ngram(doc, trigram.base, tokenizer, n=1)[:num_tokens]
+        unigram_logprobs[file] = score_ngram(doc, trigram.base, tokenizer, n=1)[
+            :num_tokens
+        ]
 
     return llama3_logprobs, sabia_logprobs, trigram_logprobs, unigram_logprobs
 
@@ -266,6 +281,9 @@ def generate_symbolic_data(
             lambda file: calc_features(file, exp)
         ).reshape(-1, 1)
 
+    out_dir = os.path.dirname(output_file)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
     joblib.dump(exp_to_data, output_file)
 
 
@@ -273,6 +291,7 @@ def get_exp_featurize(best_features, vector_map):
     """
     Cria a função final que aplicará apenas as melhores expressões matemáticas ao documento.
     """
+
     def calc_features(file, exp):
         exp_tokens = get_words(exp)
         curr = vector_map[exp_tokens[0]](file)

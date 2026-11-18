@@ -2,142 +2,191 @@
 Modificações:
 1. Remoção da API da OpenAI para rodar inferência puramente local.
 2. Tokenizador para Português BERTimbau (apenas para score_ngram / trigramas).
-3. Atualização dos Modelos de Probabilidade (llama3 e sabia).
+3. Adaptação para uso EXCLUSIVO do modelo Sabiá (LLaMA-3 removido para maior leveza).
 4. Substituição do treinamento dinâmico pelo carregamento do arquivo estático.
-5. Unificação da lista de features com o treinamento (model/features.txt), com fallback para results/best_features_four.txt e lista padrão de 10 features alinhada com llama.py.
-6. Carregamento opcional de modelos locais (LLaMA-3 e Sabiá) apenas via flag --allow_local_llm, evitando download/travamento acidental em CPU quando faltam logprobs.
+5. Unificação da lista de features com o treinamento (model/features.txt), com fallback para results/best_features_four.txt.
+6. Carregamento opcional do modelo local (Sabiá GGUF via llama-cpp-python) apenas via flag --allow_local_llm.
 7. Proteção contra divisão por zero na normalização (sigma_safe).
-8. Verificação de existência dos arquivos do modelo (model/model, model/mu, model/sigma) com erro claro caso não estejam treinados.
+8. Verificação de existência dos arquivos do modelo treinado.
 9. Validação de compatibilidade de número de features entre inferência e modelo treinado.
 10. Uso de data.reshape(1, -1) padrão sklearn em vez de reshape(-1, 1).T.
-11. Tratamento de exceções (FileNotFoundError, ValueError) com mensagens claras e sys.exit(1).
-12. Correção de 'tokenizer.encode' para 'bert_tokenizer.encode' (com add_special_tokens=False) e extração de tokens como strings via get_tokens() para t_featurize_logprobs().
+11. Otimização de VRAM e tempo: inferência via GGUF (llama-cpp-python), carregamento offline
+    prioritário do BERTimbau, regeneração automática de cache desatualizado e liberação imediata da GPU.
 """
 
-import os
 import argparse
+import gc
+import os
 import sys
-import numpy as np
 import joblib
-import torch
-from transformers import AutoTokenizer, AutoModelForCausalLM
+import numpy as np
+from transformers import AutoTokenizer
 
 from utils.featurize import (
-    t_featurize_logprobs,
-    score_ngram,
     convert_file_to_logprob_file,
     get_logprobs,
     get_tokens,
-    verify_logprob_freshness,
     save_logprob_freshness,
+    score_ngram,
+    t_featurize_logprobs,
+    verify_logprob_freshness,
 )
-from utils.symbolic import get_words, vec_functions, scalar_functions
+from utils.symbolic import get_words, scalar_functions, vec_functions
 from utils.write_logprobs import write_logprobs
 
 _bert_tokenizer = None
-
-_llama3_model = None
+_trigram_model = None
 _sabia_model = None
-_llama3_tokenizer = None
 _sabia_tokenizer = None
 
 
 def _get_bert_tokenizer():
     """
     Carrega o tokenizador BERTimbau de forma preguiçosa (lazy loading) apenas na
-    primeira utilização, evitando download desnecessário na importação do módulo
-    quando o usuário não pretende usar trigramas/score_ngram.
+    primeira utilização, evitando download desnecessário na importação do módulo.
     """
     global _bert_tokenizer
     if _bert_tokenizer is None:
-        _bert_tokenizer = AutoTokenizer.from_pretrained(
-            "neuralmind/bert-base-portuguese-cased"
-        )
+        try:
+            _bert_tokenizer = AutoTokenizer.from_pretrained(
+                "neuralmind/bert-base-portuguese-cased",
+                local_files_only=True,
+            )
+        except OSError:
+            _bert_tokenizer = AutoTokenizer.from_pretrained(
+                "neuralmind/bert-base-portuguese-cased"
+            )
     return _bert_tokenizer
 
 
-if os.path.exists("model/trigram_model_pt.pkl"):
-    trigram_model = joblib.load("model/trigram_model_pt.pkl")
-else:
-    trigram_model = None
+def _get_trigram_model():
+    """
+    Carrega o modelo de trigramas sob demanda apenas quando a inferência é iniciada.
+    """
+    global _trigram_model
+    if _trigram_model is None and os.path.exists("model/trigram_model_pt.pkl"):
+        _trigram_model = joblib.load("model/trigram_model_pt.pkl")
+    return _trigram_model
 
 
-def _load_local_model_and_tokenizer(model_name):
-    """Carrega um modelo Causal LM local (LLaMA-3 ou Sabiá) e SEU tokenizador nativo."""
+def _load_local_model_and_tokenizer(model_name=None, use_4bit=True):
+    """
+    Carrega o Sabiá-7B em formato GGUF via llama-cpp-python,
+    registrando as DLLs do CUDA 12 no PATH e no loader do Windows.
+    """
     try:
-        model = AutoModelForCausalLM.from_pretrained(model_name)
-        tokenizer = AutoTokenizer.from_pretrained(model_name)
-        model.to(torch.device("cuda" if torch.cuda.is_available() else "cpu"))
-        model.eval()
-        return model, tokenizer
+        if os.name == "nt":
+            import glob
+            import site
+            import sysconfig
+
+            search_roots = set(site.getsitepackages())
+            for key in ("purelib", "platlib"):
+                p = sysconfig.get_path(key)
+                if p:
+                    search_roots.add(p)
+
+            dll_dirs = []
+            for root in search_roots:
+                llama_lib = os.path.join(root, "llama_cpp", "lib")
+                if os.path.isdir(llama_lib):
+                    dll_dirs.append(llama_lib)
+                for nv_bin in glob.glob(os.path.join(root, "nvidia", "*", "bin")):
+                    if os.path.isdir(nv_bin):
+                        dll_dirs.append(nv_bin)
+
+            current_path = os.environ.get("PATH", "")
+            for d in dll_dirs:
+                os.add_dll_directory(d)
+                if d not in current_path:
+                    current_path = d + os.pathsep + current_path
+            os.environ["PATH"] = current_path
+
+        from llama_cpp import Llama
+
+        sabia_dir = os.path.join(os.getcwd(), "Sabia")
+        q4_path = os.path.join(sabia_dir, "sabia-7b.Q4_K_M.gguf")
+        q3_path = os.path.join(sabia_dir, "sabia-7b.Q3_K_M.gguf")
+
+        if os.path.exists(q4_path):
+            gguf_path = q4_path
+            gpu_layers = 24
+        elif os.path.exists(q3_path):
+            gguf_path = q3_path
+            gpu_layers = -1
+        else:
+            raise FileNotFoundError(
+                f"Nenhum arquivo .gguf (Q4_K_M ou Q3_K_M) encontrado em: {sabia_dir}"
+            )
+
+        llm = Llama(
+            model_path=gguf_path,
+            n_ctx=768,
+            n_batch=512,
+            n_gpu_layers=gpu_layers,
+            logits_all=True,
+            verbose=False,
+        )
+        return llm, llm
     except Exception as e:
-        print(f"Aviso: não foi possível carregar o modelo {model_name}: {e}")
+        print(f"Aviso: não foi possível carregar o modelo GGUF: {e}")
         return None, None
 
-
-def _ensure_logprobs(file_path, allow_local_llm=False):
+def _release_local_model():
     """
-    Garante que os arquivos de logprobs existam para o arquivo dado.
-    Se faltarem e allow_local_llm=True, tenta gerá-los usando modelos locais.
-    Caso contrário, informa claramente onde os arquivos de logprobs devem estar.
+    Libera o Sabiá GGUF da memória VRAM e RAM após a extração dos logprobs.
     """
-    global _llama3_model, _sabia_model, _llama3_tokenizer, _sabia_tokenizer
+    global _sabia_model, _sabia_tokenizer
+    _sabia_model = None
+    _sabia_tokenizer = None
+    gc.collect()
 
-    llama3_file = convert_file_to_logprob_file(file_path, "llama3")
-    sabia_file = convert_file_to_logprob_file(file_path, "sabia")
 
-    missing_logprobs = [p for p in (llama3_file, sabia_file) if not os.path.exists(p)]
-    if not missing_logprobs:
-        return
-
-    if not allow_local_llm:
-        print(
-            f"\nAVISO: Arquivos de logprobs não encontrados: {missing_logprobs}"
-        )
-        print(
-            "Para gerá-los localmente, será necessário baixar os modelos LLaMA-3 (8B) e Sabiá (7b)"
-            " do HuggingFace, o que pode consumir vários GB de banda e disco."
-        )
-        confirm = input("Deseja prosseguir com o download e geração local? (s/N): ").strip().lower()
-        if confirm not in ("s", "sim", "y", "yes"):
-            print("Execução cancelada pelo usuário.")
-            sys.exit(1)
-        # Habilita o modo local após confirmação explícita
-        allow_local_llm = True
+def _ensure_logprobs(file_path, allow_local_llm=False, max_tokens=768):
+    """
+    Garante que o arquivo de logprobs do Sabiá exista e esteja atualizado com o texto atual.
+    Se faltar ou estiver desatualizado e allow_local_llm=True, gera localmente.
+    """
+    global _sabia_model, _sabia_tokenizer
 
     with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
         doc = f.read().strip()
 
-    if not os.path.exists(llama3_file):
-        if _llama3_model is None:
-            _llama3_model, _llama3_tokenizer = _load_local_model_and_tokenizer(
-                "meta-llama/Meta-Llama-3-8B-Instruct"
-            )
-        if _llama3_model is not None and _llama3_tokenizer is not None:
-            print("Gerando logprobs LLaMA-3 para o texto de entrada...")
-            write_logprobs(doc, llama3_file, _llama3_model, _llama3_tokenizer)
-            save_logprob_freshness(llama3_file, doc, "llama3")
+    sabia_file = convert_file_to_logprob_file(file_path, "sabia")
 
-    if not os.path.exists(sabia_file):
-        if _sabia_model is None:
-            _sabia_model, _sabia_tokenizer = _load_local_model_and_tokenizer(
-                "maritaca-ai/sabia-7b"
+    if os.path.exists(sabia_file) and verify_logprob_freshness(sabia_file, doc, "sabia"):
+        return
+
+    if not allow_local_llm:
+        print(f"\nAVISO: Arquivo de logprobs ausente ou desatualizado: {sabia_file}")
+        print("Para gerá-lo localmente, será necessário carregar o modelo Sabiá (7B) local.")
+        confirm = input("Deseja prosseguir com a geração local? (s/N): ").strip().lower()
+        if confirm not in ("s", "sim", "y", "yes"):
+            print("Execução cancelada pelo usuário.")
+            sys.exit(1)
+
+    os.makedirs(os.path.dirname(sabia_file), exist_ok=True)
+
+    if _sabia_model is None:
+        _sabia_model, _sabia_tokenizer = _load_local_model_and_tokenizer(
+            "maritaca-ai/sabia-7b"
+        )
+
+    if _sabia_model is not None and _sabia_tokenizer is not None:
+        print("Gerando logprobs Sabiá para o texto de entrada...")
+        try:
+            write_logprobs(
+                doc, sabia_file, _sabia_model, _sabia_tokenizer, max_tokens=max_tokens
             )
-        if _sabia_model is not None and _sabia_tokenizer is not None:
-            print("Gerando logprobs Sabiá para o texto de entrada...")
+        except TypeError:
             write_logprobs(doc, sabia_file, _sabia_model, _sabia_tokenizer)
-            save_logprob_freshness(sabia_file, doc, "sabia")
+        save_logprob_freshness(sabia_file, doc, "sabia")
+        _release_local_model()
 
 
 def load_best_features():
     """
     Carrega a lista de características simbólicas selecionadas a partir do arquivo salvo no treinamento.
-    A ordem de prioridade é:
-    1. model/features.txt (salvo por run.py ou train.py)
-    2. results/best_features_four.txt (salvo por run.py --perform_feature_selection_four)
-    3. results/best_features.txt (salvo por train.py --perform_feature_selection)
-    4. results/best_features_three.txt
-    5. Fallback com as 10 features padrão usadas por llama.py
     """
     candidate_paths = [
         "model/features.txt",
@@ -153,22 +202,16 @@ def load_best_features():
                     return features
 
     return [
-        "trigram-logprobs v-add unigram-logprobs v-> llama3-logprobs s-var",
-        "trigram-logprobs v-div unigram-logprobs v-div trigram-logprobs s-avg-top-25",
-        "unigram-logprobs v-mul sabia-logprobs s-avg",
-        "trigram-logprobs v-mul unigram-logprobs v-div trigram-logprobs s-avg",
-        "trigram-logprobs v-< unigram-logprobs v-mul llama3-logprobs s-avg-top-25",
-        "trigram-logprobs v-mul unigram-logprobs v-sub sabia-logprobs s-min",
-        "trigram-logprobs v-mul unigram-logprobs s-avg",
-        "trigram-logprobs v-< unigram-logprobs v-sub llama3-logprobs s-avg",
-        "trigram-logprobs v-> unigram-logprobs v-add sabia-logprobs s-avg",
-        "trigram-logprobs v-div sabia-logprobs v-div trigram-logprobs s-min",
+        "sabia-logprobs v-div unigram-logprobs v-> trigram-logprobs s-avg",
+        "trigram-logprobs v-sub sabia-logprobs s-avg",
+        "trigram-logprobs v-div sabia-logprobs s-avg-top-25",
+        "sabia-logprobs v-div unigram-logprobs v-< trigram-logprobs s-avg",
     ]
 
 
 def extract_symbolic_features(vector_map, best_features):
     """
-    Calcula o vetor de características simbólicas para o documento a partir do mapeamento de distribuições dos modelos.
+    Calcula o vetor de características simbólicas para o documento a partir do mapeamento.
     """
     exp_features = []
     for exp in best_features:
@@ -187,9 +230,9 @@ def extract_symbolic_features(vector_map, best_features):
     return exp_features
 
 
-def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
+def predict_text(file_path, max_tokens=768, allow_local_llm=False):
     """
-    Lê um arquivo de texto em português, extrai as características estatísticas e simbólicas e retorna a probabilidade do texto ser gerado por IA.
+    Lê um arquivo de texto, extrai características via Sabiá e retorna probabilidade.
     """
     if not os.path.exists(file_path):
         raise FileNotFoundError(f"Arquivo de entrada não encontrado: {file_path}")
@@ -208,7 +251,7 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
     mu = joblib.load("model/mu")
     sigma = joblib.load("model/sigma")
 
-    _ensure_logprobs(file_path, allow_local_llm=allow_local_llm)
+    _ensure_logprobs(file_path, allow_local_llm=allow_local_llm, max_tokens=max_tokens)
 
     with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
         raw_doc = f.read().strip()
@@ -220,6 +263,7 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
 
     print(f"Entrada ({len(token_ids)} tokens): {doc[:100]}...")
 
+    trigram_model = _get_trigram_model()
     if trigram_model is not None:
         trigram = np.array(score_ngram(raw_doc, trigram_model, encode_fn, n=3))[:max_tokens]
         base_model = getattr(trigram_model, "base", trigram_model)
@@ -228,43 +272,26 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
         trigram = np.zeros(len(token_ids))
         unigram = np.zeros(len(token_ids))
 
-    llama3_logprobs_file = convert_file_to_logprob_file(file_path, "llama3")
     sabia_logprobs_file = convert_file_to_logprob_file(file_path, "sabia")
 
-    if os.path.exists(llama3_logprobs_file):
-        # V9: Verifica se o logprob está atualizado (freshness check)
-        if not verify_logprob_freshness(llama3_logprobs_file, raw_doc, "llama3"):
-            print(
-                f"Aviso: logprobs do LLaMA-3 podem estar desatualizados para {file_path}. "
-                "Recomenda-se regenerar os logprobs."
-            )
-        llama3 = get_logprobs(llama3_logprobs_file)[:max_tokens]
-        tokens = get_tokens(llama3_logprobs_file)[:2048]
-    else:
-        llama3 = np.zeros(len(token_ids))
-        tokens = bert_tokenizer.convert_ids_to_tokens(token_ids)
-
     if os.path.exists(sabia_logprobs_file):
-        if not verify_logprob_freshness(sabia_logprobs_file, raw_doc, "sabia"):
-            print(
-                f"Aviso: logprobs do Sabiá podem estar desatualizados para {file_path}. "
-                "Recomenda-se regenerar os logprobs."
-            )
         sabia = get_logprobs(sabia_logprobs_file)[:max_tokens]
+        tokens = get_tokens(sabia_logprobs_file)[:max_tokens]
     else:
         sabia = np.zeros(len(token_ids))
+        tokens = bert_tokenizer.convert_ids_to_tokens(token_ids)
 
-    t_features = t_featurize_logprobs(llama3, sabia, tokens)
+    llama_dummy = np.zeros(len(token_ids))
+    t_features = t_featurize_logprobs(llama_dummy, sabia, tokens)
 
     vector_map = {
-        "llama3-logprobs": llama3,
         "sabia-logprobs": sabia,
         "trigram-logprobs": trigram,
         "unigram-logprobs": unigram,
+        "llama3-logprobs": llama_dummy,
     }
 
     exp_features = extract_symbolic_features(vector_map, best_features)
-
     combined_features = np.array(t_features + exp_features)
 
     sigma_safe = np.where(sigma == 0, 1.0, sigma)
@@ -279,7 +306,6 @@ def predict_text(file_path, max_tokens=2047, allow_local_llm=False):
         )
 
     prob_ai = model.predict_proba(data.reshape(1, -1))[:, 1][0]
-
     return prob_ai
 
 
@@ -292,7 +318,7 @@ def main():
     parser.add_argument(
         "--allow_local_llm",
         action="store_true",
-        help="Permite carregar LLaMA-3 e Sabiá localmente caso os arquivos de logprobs não existam.",
+        help="Permite carregar o Sabiá localmente caso os arquivos de logprobs não existam.",
     )
     args = parser.parse_args()
 

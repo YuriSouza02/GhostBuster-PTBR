@@ -1,12 +1,24 @@
-Como rodar: 
+INSTRUÇÕES DE EXECUÇÃO - GHOSTBUSTER-PTBR
 
-Dado os LogProbs do modelo já calculado e posto na pasta /model, e os logProbs do LLama3 e o Sabiá ja calculados e postos nas pastas data/human/LogProbs e data/IA/LogProbs. Rodar:
+Pré-requisitos (Arquivos pré-processados):
+Certifique-se de que os seguintes itens já estão organizados no repositório antes de rodar o sistema:
+- Os arquivos do modelo (trigramas, etc.) já calculados estão na pasta: /model
+- Os logProbs do Sabiá já calculados estão nas pastas: data/human/LogProbs e data/IA/LogProbs
+- Os resultados do treinamento prévio feito no Colab estão na pasta: /results
 
-- Python setup.py
-- python train.py --perform_feature_selection
+Como Rodar (Ambiente Windows):
 
-Para gerar as features que serão usadas no clasificador. Apos isso rodar:
+1. Crie o ambiente virtual local forçando o uso do Python 3.11:
+   py -3.11 -m venv .venv
 
-python classify.py --file "caminho do arquivo com o texto"
+2. Ative o ambiente virtual no terminal (PowerShell):
+   .\.venv\Scripts\Activate.ps1
 
-Ps.: todo texto dentro do projeto precisa estar em txt.
+3. Execute o setup para instalar todas as dependências e baixar o GGUF isoladamente:
+   py -3.11 setup.py
+
+4. Execute o classificador apontando para o seu arquivo de texto:
+   python classify.py --file "Local do arquivo".txt --allow_local_llm
+
+Observação Importante:
+- Todo texto a ser lido ou processado por este projeto precisa, obrigatoriamente, estar no formato .txt.

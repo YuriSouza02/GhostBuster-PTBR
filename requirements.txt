@@ -1,7 +1,12 @@
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124
+
 tqdm
-scikit-learn
+scikit-learn==1.6.1
 numpy
-torch
 tabulate
 transformers
-matplotlib
+huggingface-hub
+nltk
+llama-cpp-python==0.3.4
+nvidia-cuda-runtime-cu12; sys_platform != "darwin"
+nvidia-cublas-cu12; sys_platform != "darwin"
