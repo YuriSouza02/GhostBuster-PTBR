@@ -1,57 +1,61 @@
 """
-Extração e engenharia de características para o GhostBuster-PTBR.
-
-Fornece funções para ler arquivos de log-probabilidade, calcular estatísticas manuais
-de classificação (outliers, tamanhos de token), normalizar matrizes de dados 
-e selecionar características simbólicas por validação cruzada.
-(Atualizado para uso exclusivo do modelo Sabiá)
+Diretório: utils | Arquivo: featurize.py
+Propósito: Extrai e engenheira características para o GhostBuster-PTBR, incluindo leitura de log-probabilidades, normalização de dados e seleção de características simbólicas.
 """
 
 import hashlib
 import os
 import numpy as np
 import tqdm
-from nltk import ngrams
-from utils.score import k_fold_score, nested_cv_score
+from utils.score import nested_cv_score
 
 
-def get_logprobs(file):
+def get_logprobs_and_tokens(file, max_tokens=None):
     """
-    Lê um arquivo de log-probabilidade e retorna um vetor numpy com os valores -log(p)
-    de cada token, usados como sinais de surpresa do modelo; valores mais altos indicam
-    tokens improváveis segundo o modelo de linguagem.
+    O que faz: Lê um arquivo de log-probabilidade em uma única passagem pelo disco, extraindo simultaneamente os valores -log(p) e os tokens de subpalavras.
+    Por que faz: Evita abrir e percorrer o mesmo arquivo duas vezes, otimizando o uso de disco e memória.
     """
     logprobs = []
-    with open(file, encoding="utf-8") as f:
+    tokens = []
+    with open(file, "r", encoding="utf-8", errors="ignore") as f:
         for line in f:
             line = line.strip()
             if not line:
                 continue
-            parts = line.split(" ")
+            parts = line.split(" ", 1)
             if len(parts) < 2:
                 continue
             try:
-                logprobs.append(float(parts[1]))
+                lp = float(parts[1])
+                tokens.append(parts[0])
+                logprobs.append(lp)
+                if max_tokens is not None and len(logprobs) >= max_tokens:
+                    break
             except ValueError:
                 continue
-    return np.array(logprobs, dtype=np.float64)
+    return np.asarray(logprobs, dtype=np.float64), tokens
 
 
-def get_tokens(file):
+def get_logprobs(file, max_tokens=None):
     """
-    Extrai a lista de tokens (subpalavras) de um arquivo de log-probabilidade, preservando
-    a ordem original para uso posterior no cálculo de tamanhos de palavra WordPiece.
+    O que faz: Lê um arquivo de log-probabilidade e retorna um vetor numpy com os valores -log(p) de cada token.
+    Por que faz: Fornece os sinais de surpresa do modelo de linguagem, usados como características para classificação.
     """
-    with open(file, encoding="utf-8") as f:
-        tokens = [line.split(" ")[0] for line in f if line.strip() and len(line.split(" ")) >= 2]
-    return tokens
+    return get_logprobs_and_tokens(file, max_tokens=max_tokens)[0]
+
+
+def get_tokens(file, max_tokens=None):
+    """
+    O que faz: Extrai a lista de tokens (subpalavras) de um arquivo de log-probabilidade, preservando a ordem original.
+    Por que faz: Fornece os tokens brutos para uso posterior no cálculo de tamanhos de palavra WordPiece e n-gramas.
+    """
+    return get_logprobs_and_tokens(file, max_tokens=max_tokens)[1]
 
 
 def get_token_len(tokens):
     """
-    Calcula o tamanho em sub-tokens de cada palavra usando o padrão WordPiece do BERTimbau,
-    onde tokens de continuação iniciam com '##'; usado para capturar diferença de granularidade
-    entre tokenização humana e de máquina.
+    O que faz: Calcula o tamanho em sub-tokens de cada palavra usando o padrão WordPiece do BERTimbau, onde tokens de continuação iniciam com '##'.
+    Por que faz: Captura a diferença de granularidade entre tokenização humana e de máquina, usada como característica de classificação.
     """
     tokens_len = []
     curr = 0
@@ -64,27 +68,40 @@ def get_token_len(tokens):
     return np.array(tokens_len)
 
 
-def score_ngram(doc, model, tokenizer, n=3):
+def score_ngram(doc, model, tokenizer=None, n=3):
     """
-    Calcula a probabilidade de cada n-grama do documento usando um modelo estatístico de
-    n-gramas e um tokenizador, retornando um vetor de scores que mede a fluência linguística.
+    O que faz: Calcula a probabilidade de cada n-grama do documento usando um modelo estatístico de n-gramas, retornando um vetor de scores de fluência linguística.
+    Por que faz: Fornece medidas de probabilidade de n-gramas usadas como características para distinguir textos humanos de gerados por IA.
     """
-    scores = []
-    tokens = tokenizer(doc.strip()) if callable(tokenizer) else tokenizer
+    if isinstance(doc, (list, tuple, np.ndarray)):
+        tokens = doc
+    elif callable(tokenizer):
+        tokens = tokenizer(doc.strip())
+    elif tokenizer is not None and hasattr(tokenizer, "encode"):
+        tokens = tokenizer.encode(doc.strip(), add_special_tokens=False)
+    else:
+        tokens = doc
+
     if isinstance(tokens, dict) and "input_ids" in tokens:
         tokens = tokens["input_ids"]
+
     if len(tokens) < n:
         return np.array([0.0])
-    padded = [0] * (n - 1) + list(tokens)
-    for i in range(len(padded) - n + 1):
-        scores.append(model.n_gram_probability(tuple(padded[i : i + n])))
-    return np.array(scores)
+
+    if n == 1:
+        scores = (model.n_gram_probability((t,)) for t in tokens)
+    else:
+        padded = [0] * (n - 1) + (tokens if isinstance(tokens, list) else list(tokens))
+        windows = zip(*(padded[i:] for i in range(n)))
+        scores = (model.n_gram_probability(ngram) for ngram in windows)
+
+    return np.asarray(scores, dtype=np.float64)
 
 
 def normalize(data, mu=None, sigma=None, ret_mu_sigma=False):
     """
-    Normaliza uma matriz de dados aplicando (x - mu) / sigma, com proteção contra
-    desvio padrão zero para evitar divisão por zero em colunas constantes.
+    O que faz: Normaliza uma matriz de dados aplicando (x - mu) / sigma, com proteção contra desvio padrão zero.
+    Por que faz: Padroniza as características para o classificador, evitando divisão por zero em colunas constantes.
     """
     if mu is None:
         mu = np.mean(data, axis=0)
@@ -97,8 +114,8 @@ def normalize(data, mu=None, sigma=None, ret_mu_sigma=False):
 
 def convert_file_to_logprob_file(file_name, model):
     """
-    Constrói o caminho do arquivo de logprobs associado a um texto e modelo específico,
-    usado para localizar os arquivos de probabilidade pré-calculados no disco.
+    O que faz: Constrói o caminho do arquivo de logprobs associado a um texto e modelo específico.
+    Por que faz: Permite localizar os arquivos de probabilidade pré-calculados no disco de forma padronizada.
     """
     directory = os.path.dirname(file_name)
     base_name = os.path.basename(file_name)
@@ -114,13 +131,11 @@ def convert_file_to_logprob_file(file_name, model):
 
 def t_featurize_logprobs(llama3_logprobs, sabia_logprobs, tokens):
     """
-    Calcula as características manuais de classificação a partir do vetor de
-    log-probabilidade do Sabiá. (llama3_logprobs é mantido na assinatura 
-    apenas por retrocompatibilidade com o restante do código).
+    O que faz: Calcula as características manuais de classificação a partir do vetor de log-probabilidade do Sabiá.
+    Por que faz: Fornece características baseadas em surpresa do modelo de linguagem para o classificador. O parâmetro llama3_logprobs é mantido na assinatura por retrocompatibilidade.
     """
     sabia = np.asarray(sabia_logprobs, dtype=np.float64)
 
-    # Outliers: tokens com -log(p) > 3 (p < ~0.05), agora baseados apenas no Sabiá
     outliers = sabia[sabia > 3]
     X = [float(len(outliers))]
 
@@ -137,12 +152,10 @@ def t_featurize_logprobs(llama3_logprobs, sabia_logprobs, tokens):
     X.append(mean_out_top)
     X.append(mean_out_bot)
 
-    # Diferença entre modelos anulada (preenchida com 0.0 para não quebrar 
-    # o array de 7 features esperado pelo train.py)
+ 
     X.append(0.0)
     X.append(0.0)
 
-    # Tamanho de token (WordPiece): quantos sub-tokens compõem cada palavra
     token_lens = np.asarray(get_token_len(tokens), dtype=np.float64)
     mean_len_top, mean_len_bot = _mean_top_bottom(token_lens)
     X.append(mean_len_top)
@@ -153,25 +166,19 @@ def t_featurize_logprobs(llama3_logprobs, sabia_logprobs, tokens):
 
 def t_featurize(file, num_tokens=2048):
     """
-    Lê os arquivos extraídos no disco e constrói o vetor de características 
-    base padronizado para um documento, usando apenas os dados do Sabiá.
+    O que faz: Lê os arquivos extraídos no disco e constrói o vetor de características base padronizado para um documento, usando apenas os dados do Sabiá.
+    Por que faz: Fornece o vetor de características padrão para um documento, utilizando leitura de passagem única para máxima eficiência de E/S.
     """
     sabia_file = convert_file_to_logprob_file(file, "sabia")
-    
-    sabia_logprobs = get_logprobs(sabia_file)[:num_tokens]
-    tokens = get_tokens(sabia_file)[:num_tokens]
-    
-    # Preenche um array dummy de zeros para o LLaMA não quebrar a chamada da função
+    sabia_logprobs, tokens = get_logprobs_and_tokens(sabia_file, max_tokens=num_tokens)
     llama_dummy = np.zeros(len(tokens))
-
     return t_featurize_logprobs(llama_dummy, sabia_logprobs, tokens)
 
 
 def select_features(exp_to_data, labels, verbose=True, to_normalize=True, indices=None):
     """
-    Seleciona iterativamente as melhores características simbólicas por forward selection,
-    utilizando validação cruzada aninhada (nested CV) para evitar vazamento de dados
-    (data leakage) entre a seleção de features e a estimativa de desempenho.
+    O que faz: Seleciona iterativamente as melhores características simbólicas por forward selection usando validação cruzada aninhada (nested CV).
+    Por que faz: Escolhe as características mais relevantes para o classificador, evitando vazamento de dados (data leakage) entre a seleção de features e a estimativa de desempenho.
     """
     if to_normalize:
         normalized_exp_to_data = {key: normalize(val) for key, val in exp_to_data.items()}
@@ -216,17 +223,16 @@ def select_features(exp_to_data, labels, verbose=True, to_normalize=True, indice
 
 def compute_text_hash(text: str) -> str:
     """
-    Calcula um hash SHA-256 do conteúdo do texto, usado para detectar se um arquivo
-    de logprobs está desatualizado (stale) em relação ao texto de origem.
+    O que faz: Calcula um hash SHA-256 do conteúdo do texto.
+    Por que faz: Permite detectar se um arquivo de logprobs está desatualizado em relação ao texto de origem.
     """
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def verify_logprob_freshness(logprob_file: str, source_text: str, model_name: str) -> bool:
     """
-    Verifica se um arquivo de logprobs ainda está atualizado em relação ao texto de origem.
-    Compara o hash SHA-256 do texto armazenado em um arquivo sidecar (<logprob_file>.hash)
-    com o hash do texto atual. Retorna True se estiver atualizado, False caso contrário.
+    O que faz: Verifica se um arquivo de logprobs ainda está atualizado em relação ao texto de origem.
+    Por que faz: Evita re-processamento desnecessário ao confirmar que o arquivo de logprobs corresponde ao texto atual.
     """
     hash_file = logprob_file + ".hash"
     current_hash = compute_text_hash(source_text)
@@ -249,8 +255,8 @@ def verify_logprob_freshness(logprob_file: str, source_text: str, model_name: st
 
 def save_logprob_freshness(logprob_file: str, source_text: str, model_name: str):
     """
-    Salva o hash do texto de origem e o nome do modelo em um arquivo sidecar
-    (<logprob_file>.hash) para validação posterior de atualidade (freshness).
+    O que faz: Salva o hash do texto de origem e o nome do modelo em um arquivo sidecar (<logprob_file>.hash).
+    Por que faz: Permite validação posterior de atualidade do arquivo de logprobs sem re-ler o texto completo.
     """
     current_hash = compute_text_hash(source_text)
     hash_file = logprob_file + ".hash"

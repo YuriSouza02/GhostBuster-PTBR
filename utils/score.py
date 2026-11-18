@@ -1,8 +1,6 @@
 """
-Avaliação de modelos com validação cruzada estratificada e validação cruzada aninhada (nested CV).
-
-Fornece funções para estimar o desempenho preditivo de features com proteção contra
-vazamento de dados (data leakage) e detecção de não-convergência do otimizador.
+Diretório: utils | Arquivo: score.py
+Propósito: Fornece funções de validação cruzada estratificada e aninhada (nested CV) para estimar o desempenho preditivo de características com proteção contra vazamento de dados.
 """
 
 import warnings
@@ -14,9 +12,8 @@ from sklearn.model_selection import StratifiedKFold
 
 def k_fold_score(X, labels, indices=None, k=5, precision=10, max_iter=5000, tol=1e-4):
     """
-    Calcula a acurácia média do modelo utilizando validação cruzada k-fold estratificada,
-    com ajuste de parâmetros do otimizador para forçar convergência e aviso explícito
-    caso o modelo não converge.
+    O que faz: Calcula a acurácia média de um modelo de regressão logística usando validação cruzada k-fold estratificada.
+    Por que faz: Estima o desempenho de generalização do modelo com proteção contra não-convergência do otimizador.
     """
     if indices is None:
         indices = np.arange(X.shape[0])
@@ -31,9 +28,9 @@ def k_fold_score(X, labels, indices=None, k=5, precision=10, max_iter=5000, tol=
         model = LogisticRegression(C=10, max_iter=max_iter, tol=tol)
         model.fit(X_subset[train_idx], labels_subset[train_idx])
 
-        if not model.converged_:
+        if hasattr(model, 'n_iter_') and model.n_iter_[0] >= max_iter:
             warnings.warn(
-                f"LogisticRegression não convergiu em um fold (n_iter_={model.n_iter_}, "
+                f"LogisticRegression pode não ter convergido em um fold (n_iter_={model.n_iter_}, "
                 f"max_iter={max_iter}). Considere aumentar max_iter ou verificar o escalonamento dos dados."
             )
 
@@ -44,14 +41,8 @@ def k_fold_score(X, labels, indices=None, k=5, precision=10, max_iter=5000, tol=
 
 def nested_cv_score(X, labels, indices=None, k_outer=5, k_inner=5, precision=10, max_iter=5000, tol=1e-4):
     """
-    Calcula o desempenho do modelo utilizando validação cruzada aninhada (nested CV).
-
-    O loop externo estima o desempenho de generalização, enquanto o loop interno
-    seleciona as melhores features (forward selection). Isso evita vazamento de dados
-    (data leakage) porque a seleção de features é feita exclusivamente nos dados de treino
-    de cada fold externo, sem contato com os dados de teste daquele fold.
-
-    Retorna a acurácia média do loop externo.
+    O que faz: Calcula o desempenho do modelo usando validação cruzada aninhada (nested CV) com seleção de features por forward selection no loop interno.
+    Por que faz: Evita vazamento de dados (data leakage) porque a seleção de features é feita exclusivamente nos dados de treino de cada fold externo, sem contato com os dados de teste daquele fold.
     """
     if indices is None:
         indices = np.arange(X.shape[0])

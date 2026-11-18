@@ -1,14 +1,6 @@
 """
-Modificações:
-1. Unificação de Datasets.
-2. Lógica de Rotulação (Labels) com modelos de IA mais avançados.
-3. Remoção de Argumentos Obsoletos.
-4. Substituição do 'tiktoken' pelo 'AutoTokenizer' focado no português (BERTimbau).
-5. Utilização de modelos com forte domínio do português (llama3 e sabia).
-6. Suporte a textos humanos e sintéticos fornecidos externamente (pastas data/textos/human e data/textos/IA).
-7. Rotulagem utiliza label_from_path() de utils.load.
-8. Remoção de código global fora do main(); todos os carregamentos de arquivo ocorrem dentro da execução segura.
-9. Separação clara de responsabilidades: train.py dedicado ao treinamento, run.py dedicado à validação.
+Diretório: raiz | Arquivo: train.py
+Propósito: Treina o classificador de detecção de textos gerados por IA, incluindo carregamento de dados, extração de características, normalização, treinamento de Regressão Logística calibrada e salvação do modelo.
 """
 
 import os
@@ -16,13 +8,10 @@ import argparse
 import math
 import numpy as np
 import joblib
-from transformers import AutoTokenizer
 
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, accuracy_score, roc_auc_score
 from sklearn.calibration import CalibratedClassifierCV
-from sklearn.model_selection import StratifiedKFold
-
 from tabulate import tabulate
 
 from utils.featurize import normalize, t_featurize, select_features
@@ -31,13 +20,18 @@ from utils.symbolic import generate_symbolic_data
 from utils.load import (
     get_generate_dataset,
     Dataset,
-    label_from_path,
     labels_from_path_or_file,
+    get_bert_tokenizer,
+    load_trigram_model,
+    load_best_features,
 )
 
 
 def resolve_existing_dir(candidate, *fallbacks):
-    """Retorna o primeiro diretório existente entre o candidato e os fallbacks."""
+    """
+    O que faz: Retorna o primeiro diretório existente entre o candidato e os fallbacks fornecidos.
+    Por que faz: Fornece resolução flexível de caminhos de diretório com fallback para valores padrão.
+    """
     if os.path.isdir(candidate):
         return candidate
     for fb in fallbacks:
@@ -48,9 +42,8 @@ def resolve_existing_dir(candidate, *fallbacks):
 
 def get_featurized_data(generate_dataset_fn, best_features, tokenizer, trigram_model):
     """
-    Extrai e concatena features de texto padrão com features simbólicas de log-probabilidade.
-    Utiliza as distribuições de probabilidade geradas por modelos de linguagem otimizados
-    para o português (llama3 e sabia) e também as probabilidades de modelos n-gram (trigramas e unigramas).
+    O que faz: Extrai e concatena features de texto padrão com features simbólicas de log-probabilidade.
+    Por que faz: Combina características de tokenização padrão com características simbólicas de modelos de linguagem para formar o vetor final de entrada do classificador.
     """
     t_data = generate_dataset_fn(t_featurize)
 
@@ -72,10 +65,8 @@ def get_featurized_data(generate_dataset_fn, best_features, tokenizer, trigram_m
 
 def main():
     """
-    Função principal de treinamento. Carrega dados externos, extrai características,
-    normaliza, treina o classificador de Regressão Logística calibrada e salva o modelo
-    em model/ para uso posterior pelo classify.py e validação pelo run.py.
-    Sempre utiliza separação treino/teste (sem treinamento em todos os dados).
+    O que faz: Função principal de treinamento. Carrega dados externos, extrai características, normaliza, treina o classificador de Regressão Logística calibrada e salva o modelo.
+    Por que faz: Fornece o ponto de entrada de treinamento do classificador de IA vs Humano, sempre utilizando separação treino/teste.
     """
     parser = argparse.ArgumentParser(description="Treinamento do classificador de IA vs Humano")
     parser.add_argument(
@@ -128,12 +119,10 @@ def main():
     ]
     generate_dataset_fn = get_generate_dataset(*textos_dataset)
 
-    # Obtém a lista de arquivos para rotulagem
     all_files = generate_dataset_fn(lambda f: f, verbose=False)
 
-    # Rótulos: arquivo explícito ou inferência por caminho
     labels = labels_from_path_or_file(all_files, args.labels_file)
-    labels = np.asarray(labels, dtype=np.int64)  # Garante indexação numpy compatível
+    labels = np.asarray(labels, dtype=np.int64)
 
     indeterminados = sum(1 for l in labels if l == -1)
     if indeterminados > 0:
@@ -153,7 +142,6 @@ def main():
     print(f"Rótulos Positivos (IA): {sum(labels[indices])} / Total: {len(indices)}")
     print(f"Treino: {len(train_idx)} | Teste: {len(test_idx)}")
 
-    # Seleção de características (opcional)
     best_features = []
     if args.perform_feature_selection:
         print("Gerando dados simbólicos para seleção de características...")
@@ -178,21 +166,18 @@ def main():
                 f.write(feat + "\n")
         print(f"Melhores features salvas em results/best_features.txt ({len(best_features)} features)")
     else:
-        for feat_file in ["results/best_features.txt", "results/best_features_four.txt", "model/features.txt"]:
-            if os.path.exists(feat_file):
-                with open(feat_file, encoding="utf-8") as f:
-                    best_features = [line.strip() for line in f if line.strip()]
-                if best_features:
-                    print(f"Usando features salvas de {feat_file}: {len(best_features)} features")
-                    break
+        best_features = load_best_features(
+            candidates=[
+                "results/best_features.txt",
+                "results/best_features_four.txt",
+                "model/features.txt",
+            ],
+            verbose=True,
+        )
 
     print("Carregando tokenizador (BERTimbau) e modelo de trigramas em português...")
-    tokenizer = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased").encode
-
-    if os.path.exists("model/trigram_model_pt.pkl"):
-        trigram_model = joblib.load("model/trigram_model_pt.pkl")
-    else:
-        trigram_model = None
+    tokenizer = get_bert_tokenizer().encode
+    trigram_model = load_trigram_model()
 
     data, mu, sigma = normalize(
         get_featurized_data(generate_dataset_fn, best_features, tokenizer, trigram_model),
@@ -205,11 +190,9 @@ def main():
     base = LogisticRegression()
     model = CalibratedClassifierCV(base, cv=5)
 
-    # Treinamento sempre no split de treino (sem --train_on_all_data)
     model.fit(data[train_idx], labels[train_idx])
     print("Modelo treinado no split de treino.")
 
-    # Sempre salva o modelo para uso posterior
     os.makedirs("model", exist_ok=True)
     with open("model/features.txt", "w", encoding="utf-8") as f:
         for feat in best_features:
@@ -220,7 +203,6 @@ def main():
 
     print("Modelo salvo em model/")
 
-    # Avaliação no split de teste
     predictions = model.predict(data[test_idx])
     probs = model.predict_proba(data[test_idx])[:, 1]
 

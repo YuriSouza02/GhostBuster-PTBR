@@ -1,12 +1,14 @@
+"""
+Diretório: text | Arquivo: gerar_textos_ia.py
+Propósito: Gera textos em português usando IA (API da Groq) a partir de prompts previamente criados, salvando os resultados na pasta data/IA para uso no classificador.
+"""
+
 import os
 import time
 from groq import Groq
 
-# ==============================================================================
-# COLE SUA CHAVE DA GROQ AQUI (começa com gsk_...):
 CHAVE_API_GROQ = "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"
 MODELO = "openai/gpt-oss-120b"
-# ==============================================================================
 
 client = Groq(api_key=CHAVE_API_GROQ)
 
@@ -18,8 +20,11 @@ os.makedirs(pasta_ia, exist_ok=True)
 
 
 def round_to_100(n):
-  """Arredonda para a centena mais próxima (Table 8 do Ghostbuster)."""
-  return max(100, int(round(n / 100.0)) * 100)
+    """
+    O que faz: Arredonda um número para a centena mais próxima, com mínimo de 100.
+    Por que faz: Define o tamanho alvo dos textos gerados pela IA seguindo a convenção do Table 8 do Ghostbuster.
+    """
+    return max(100, int(round(n / 100.0)) * 100)
 
 
 print(f"--- ETAPA 2 (GHOSTBUSTER): GERANDO TEXTOS DE IA COM {MODELO} ---\n")

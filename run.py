@@ -1,8 +1,6 @@
 """
-Orquestra o treinamento e validação do classificador de detecção de textos gerados por IA.
-
-Executa a extração de características, normalização, treinamento de Regressão Logística
-calibrada e avaliação com métricas de F1, acurácia e AUC sobre o conjunto de teste.
+Diretório: raiz | Arquivo: run.py
+Propósito: Orquestra o treinamento e validação do classificador de detecção de textos gerados por IA, incluindo extração de características, normalização, treinamento de Regressão Logística calibrada e avaliação com métricas de F1, acurácia e AUC.
 """
 
 import os
@@ -10,7 +8,6 @@ import argparse
 import math
 import numpy as np
 import joblib
-from transformers import AutoTokenizer
 
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, accuracy_score, roc_auc_score
@@ -24,18 +21,18 @@ from utils.symbolic import generate_symbolic_data
 from utils.load import (
     get_generate_dataset,
     Dataset,
-    label_from_path,
     labels_from_path_or_file,
+    get_bert_tokenizer,
+    load_trigram_model,
+    load_best_features,
 )
 from train import resolve_existing_dir, get_featurized_data
 
 
 def main():
     """
-    Função principal que orquestra o pipeline de treinamento para os datasets.
-    Lida com a extração de dados simbólicos, seleção e filtragem das melhores características baseadas
-    nas probabilidades dos modelos, divisão do conjunto de dados, normalização e treinamento
-    final do classificador de regressão logística.
+    O que faz: Orquestra o pipeline de treinamento para os datasets, incluindo extração de dados simbólicos, seleção de características, divisão de dados, normalização e treinamento do classificador de regressão logística.
+    Por que faz: Fornece a interface de linha de comando para treinar e validar o modelo de detecção de IA.
     """
     parser = argparse.ArgumentParser()
     parser.add_argument("--generate_symbolic_data", action="store_true")
@@ -117,9 +114,8 @@ def main():
     # Obtém a lista de arquivos para rotulagem
     all_files = generate_dataset_fn(lambda f: f, verbose=False)
 
-    # Rótulos: arquivo explícito ou inferência por caminho
     labels = labels_from_path_or_file(all_files, args.labels_file)
-    labels = np.asarray(labels, dtype=np.int64)  # Garante indexação numpy compatível
+    labels = np.asarray(labels, dtype=np.int64)
 
     indeterminados = sum(1 for l in labels if l == -1)
     if indeterminados > 0:
@@ -230,19 +226,15 @@ def main():
             for feat in best_features:
                 f.write(feat + "\n")
 
-    best_features = []
-    for feat_file in [
-        "results/best_features_four.txt",
-        "results/best_features.txt",
-        "results/best_features_three.txt",
-        "model/features.txt",
-    ]:
-        if os.path.exists(feat_file):
-            with open(feat_file, encoding="utf-8") as f:
-                best_features = [line.strip() for line in f if line.strip()]
-            if best_features:
-                print(f"Usando features salvas de {feat_file}: {len(best_features)} features")
-                break
+    best_features = load_best_features(
+        candidates=[
+            "results/best_features_four.txt",
+            "results/best_features.txt",
+            "results/best_features_three.txt",
+            "model/features.txt",
+        ],
+        verbose=True,
+    )
 
     if not best_features:
         print(
@@ -253,12 +245,8 @@ def main():
         )
 
     print("Carregando tokenizador (BERTimbau) e modelo de trigramas em português...")
-    tokenizer = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased").encode
-    
-    if os.path.exists("model/trigram_model_pt.pkl"):
-        trigram_model = joblib.load("model/trigram_model_pt.pkl")
-    else:
-        trigram_model = None
+    tokenizer = get_bert_tokenizer().encode
+    trigram_model = load_trigram_model()
 
     data, mu, sigma = normalize(
         get_featurized_data(generate_dataset_fn, best_features, tokenizer, trigram_model), ret_mu_sigma=True
@@ -270,7 +258,6 @@ def main():
     base = LogisticRegression()
     model = CalibratedClassifierCV(base, cv=5)
 
-    # Treinamento sempre no split de treino (sem --train_on_all_data)
     model.fit(data[train], labels[train])
     print("Modelo treinado no split de treino.")
 

@@ -1,23 +1,26 @@
+"""
+Diretório: text | Arquivo: gerar_textos_humano.py
+Propósito: Extrai e filtra textos humanos de um arquivo BRWAC (.vert), salvando documentos limpos na pasta data/human para treinamento do classificador.
+"""
+
 import os
 import re
 
 
 def eh_texto_valido(texto, palavras):
-  """Filtra aberrações estruturais da internet (tabelas de preços,
-
-  códigos de programação, URLs e páginas desformatadas).
-  """
+    """
+    O que faz: Filtra textos estruturalmente aberrados da internet (tabelas de preços, códigos de programação, URLs e páginas desformatadas).
+    Por que faz: Garante que apenas textos humanos legíveis e bem formados sejam incluídos no conjunto de treinamento.
+    """
   n_palavras = len(palavras)
   if n_palavras == 0:
     return False
 
-  # 1. Filtro de Números/Tabelas: descarta se mais de 8% dos caracteres forem números
   total_chars = len(texto)
   digitos = sum(c.isdigit() for c in texto)
   if (digitos / total_chars) > 0.08:
     return False
 
-  # 2. Filtro de Comprimento Médio de Palavra (descarta URLs ou listas de siglas)
   tam_medio = sum(len(p) for p in palavras) / n_palavras
   if tam_medio < 3.5 or tam_medio > 8.5:
     return False
@@ -32,7 +35,10 @@ def extrair_documentos(
     maximo_palavras=800,
     limite_documentos=100,
 ):
-  # Resolve o caminho do brwac.vert e da pasta de saída
+    """
+    O que faz: Extrai documentos de um arquivo BRWAC (.vert), aplica filtros de qualidade e salva textos humanos na pasta de saída.
+    Por que faz: Fornece o conjunto de textos humanos usados para treinar e validar o classificador de detecção de IA.
+    """
   if caminho_vert is None:
     if os.path.exists("brwac.vert"):
       caminho_vert = "brwac.vert"

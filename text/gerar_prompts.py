@@ -1,12 +1,14 @@
+"""
+Diretório: text | Arquivo: gerar_prompts.py
+Propósito: Gera prompts ou temas dissertativos em português a partir de textos humanos, usando a API da Groq, para servir como entrada na geração de textos por IA.
+"""
+
 import os
 import time
 from groq import Groq
 
-# ==============================================================================
-# COLE SUA CHAVE DA GROQ AQUI (começa com gsk_...):
 CHAVE_API_GROQ = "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"
 MODELO = "openai/gpt-oss-120b"
-# ==============================================================================
 
 client = Groq(api_key=CHAVE_API_GROQ)
 
@@ -66,7 +68,6 @@ TEXTO:
       print(f"[{i}/100] Prompt gerado: \"{prompt_gerado[:60]}...\"")
       sucesso = True
 
-      # Pausa de 2 segundos para respeitar o limite de requisições por minuto
       time.sleep(2.0)
 
     except Exception as e:

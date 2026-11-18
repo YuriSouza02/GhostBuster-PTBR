@@ -1,14 +1,7 @@
 """
-Modificações:
-1. Criação e uso automático de ambiente virtual local ('.venv/' na raiz do projeto),
-   garantindo que nenhuma dependência seja instalada no Python global do sistema.
-2. Proteção contra execução recursiva dentro de subprocessos isolados de build (PEP 517).
-3. Instalação automática das dependências do 'requirements.txt' e dos runtimes CUDA 12
-   ('nvidia-cuda-runtime-cu12' e 'nvidia-cublas-cu12') via pip dentro do '.venv/'.
-4. Download automático exclusivo do modelo quantizado GGUF ('TheBloke/sabia-7B-GGUF' -> 'sabia-7b.Q4_K_M.gguf', ~4.08 GB)
-   e cache do Hugging Face dentro da pasta local 'Sabia/'.
+Diretório: raiz | Arquivo: setup.py
+Propósito: Configura a instalação do pacote GhostBuster-PTBR, criando ambiente virtual local, instalando dependências e baixando o modelo quantizado GGUF do Sabiá.
 """
-
 import os
 import sys
 import venv

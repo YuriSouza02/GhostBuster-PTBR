@@ -1,44 +1,29 @@
 """
-Geração de características simbólicas e vetores de log-probabilidade para o GhostBuster-PTBR.
-
-Este módulo define as operações vetoriais (v-add, v-sub, v-mul, v-div, v->, v-<) e
-escalares (s-max, s-min, s-avg, s-avg-top-25, s-len, s-var, s-l2) usadas na força bruta
-de combinações simbólicas de features, além de funções para carregar logprobs dos modelos
-de linguagem e gerar o espaço simbólico completo por backtracking.
-(Atualizado para uso exclusivo do Sabiá)
+Diretório: utils | Arquivo: symbolic.py
+Propósito: Gera características simbólicas e vetores de log-probabilidade para o GhostBuster-PTBR, definindo operações vetoriais e escalares usadas na força bruta de combinações de features e funções para carregar logprobs.
 """
 
-import hashlib
 import os
-from pathlib import Path
 
 import joblib
-import pickle
-from collections import Counter, defaultdict
+from collections import defaultdict
 
 import numpy as np
 import tqdm
-from transformers import AutoTokenizer
 
 from utils.featurize import (
     get_logprobs,
-    get_tokens,
     score_ngram,
     convert_file_to_logprob_file,
-    t_featurize,
 )
-from utils.n_gram import (
-    NGramModel,
-    DiscountBackoffModel,
-    KneserNeyBaseModel,
-    TrigramBackoff,
-)
+from utils.load import get_bert_tokenizer, load_trigram_model, read_text_file
+from utils.n_gram import TrigramBackoff
 
 
 def _align_vectors(a, b):
     """
-    Alinha dois vetores de logprobs truncando-os pelo menor comprimento comum,
-    pois cada modelo (Sabiá, BERTimbau) usa um tokenizador diferente.
+    O que faz: Alinha dois vetores de logprobs truncando-os pelo menor comprimento comum.
+    Por que faz: Cada modelo de linguagem (Sabiá, BERTimbau) usa um tokenizador diferente, então os vetores precisam ser alinhados antes de operações elementares.
     """
     a = np.asarray(a, dtype=np.float64)
     b = np.asarray(b, dtype=np.float64)
@@ -49,6 +34,10 @@ def _align_vectors(a, b):
 
 
 def _v_div(a, b):
+    """
+    O que faz: Realiza divisão elemento a elemento de dois vetores alinhados, tratando divisão por zero.
+    Por que faz: Fornece a operação de divisão vetorial segura para uso nas expressões simbólicas.
+    """
     x, y = _align_vectors(a, b)
     return np.divide(x, y, out=np.zeros_like(x), where=(y != 0), casting="unsafe")
 
@@ -74,7 +63,6 @@ scalar_functions = {
     "s-l2": lambda x: float(np.linalg.norm(x)) if len(x) > 0 else 0.0,
 }
 
-# LLaMA-3 removido para que a força bruta não gere combinações inúteis com zeros
 vectors = ["sabia-logprobs", "trigram-logprobs", "unigram-logprobs"]
 
 vec_combinations = defaultdict(list)
@@ -92,9 +80,30 @@ for vec1 in vectors:
 
 def get_words(exp):
     """
-    Divide a expressão em palavras para serem processadas individualmente.
+    O que faz: Divide uma expressão simbólica em palavras (tokens) separadas por espaço.
+    Por que faz: Permite processar cada componente de uma expressão simbólica individualmente.
     """
     return exp.split(" ")
+
+
+def calc_symbolic_feature(file, exp, vector_map):
+    """
+    O que faz: Calcula o valor escalar de uma expressão simbólica para um arquivo, aplicando operações vetoriais e escalares sequencialmente.
+    Por que faz: Avalia uma expressão simbólica composta (ex: "sabia-logprobs v-add trigram-logprobs s-avg") para gerar uma característica numérica.
+    """
+    exp_tokens = get_words(exp)
+    curr = vector_map[exp_tokens[0]](file) if callable(vector_map[exp_tokens[0]]) else vector_map[exp_tokens[0]]
+
+    for i in range(1, len(exp_tokens)):
+        if exp_tokens[i] in vec_functions:
+            if i + 1 >= len(exp_tokens):
+                break
+            next_val = vector_map[exp_tokens[i + 1]]
+            next_vec = next_val(file) if callable(next_val) else next_val
+            curr = vec_functions[exp_tokens[i]](curr, next_vec)
+        elif exp_tokens[i] in scalar_functions:
+            return scalar_functions[exp_tokens[i]](curr)
+    return 0.0
 
 
 def backtrack_functions(
@@ -106,7 +115,8 @@ def backtrack_functions(
     max_depth=2,
 ):
     """
-    Constrói (backtrack) todas as possíveis features simbólicas até a profundidade máxima.
+    O que faz: Constrói (backtrack) todas as possíveis features simbólicas até a profundidade máxima.
+    Por que faz: Gera o espaço completo de combinações simbólicas para busca exaustiva das melhores características.
     """
 
     def helper(prev, depth):
@@ -131,15 +141,17 @@ def backtrack_functions(
 
 
 def _get_bertimbau_tokenizer():
-    tokenizer_model = AutoTokenizer.from_pretrained(
-        "neuralmind/bert-base-portuguese-cased"
-    )
-    return lambda text: tokenizer_model.encode(text, add_special_tokens=False)
+    """
+    O que faz: Retorna uma função que tokeniza textos usando o tokenizador BERTimbau sem tokens especiais.
+    Por que faz: Fornece uma interface simples de tokenização para uso nos modelos de n-gramas.
+    """
+    return lambda text: get_bert_tokenizer().encode(text, add_special_tokens=False)
 
 
 def train_trigram(verbose=True, return_tokenizer=False):
     """
-    Treina e retorna um modelo trigrama utilizando o corpus MacMorpho em português.
+    O que faz: Treina e retorna um modelo trigrama utilizando o corpus MacMorpho em português.
+    Por que faz: Gera o modelo de trigramas usado para calcular probabilidades de sequências de três tokens.
     """
     tokenizer = _get_bertimbau_tokenizer()
 
@@ -182,20 +194,15 @@ def get_all_logprobs(
     num_tokens=2047,
 ):
     """
-    Extrai as logprobs do disco (apenas Sabiá) e as avaliações dos modelos estatísticos.
-    Retorna zeros no lugar do LLaMA-3 para manter a assinatura da função intacta.
+    O que faz: Extrai as logprobs do disco (apenas Sabiá) e as avaliações dos modelos estatísticos (trigramas e unigramas).
+    Por que faz: Fornece os dados de log-probabilidade de todos os modelos necessários para a extração de características simbólicas.
     """
     if trigram is None:
-        trigram_path = "model/trigram_model_pt.pkl"
-        if os.path.exists(trigram_path):
-            if verbose:
-                print(f"Carregando modelo trigrama salvo de {trigram_path}...")
-            with open(trigram_path, "rb") as f:
-                trigram = pickle.load(f)
-            if tokenizer is None:
-                tokenizer = _get_bertimbau_tokenizer()
-        else:
+        trigram = load_trigram_model()
+        if trigram is None:
             trigram, tokenizer = train_trigram(verbose=verbose, return_tokenizer=True)
+        elif tokenizer is None:
+            tokenizer = _get_bertimbau_tokenizer()
     elif tokenizer is None:
         tokenizer = _get_bertimbau_tokenizer()
 
@@ -212,8 +219,7 @@ def get_all_logprobs(
         if "logprobs" in file:
             continue
 
-        with open(file, "r", encoding="utf-8", errors="ignore") as f:
-            doc = preprocess(f.read())
+        doc = preprocess(read_text_file(file))
 
         sabia_data = get_logprobs(convert_file_to_logprob_file(file, "sabia"))[
             :num_tokens
@@ -238,7 +244,8 @@ def generate_symbolic_data(
     vector_map=None,
 ):
     """
-    Usa força bruta para gerar dados simbólicos combinados a partir das logprobs.
+    O que faz: Usa força bruta para gerar dados simbólicos combinados a partir das logprobs.
+    Por que faz: Cria o dataset completo de características simbólicas para treinamento e seleção de features.
     """
     if vector_map is None:
         (
@@ -264,21 +271,10 @@ def generate_symbolic_data(
             print(all_funcs[np.random.randint(0, len(all_funcs))])
         print("\nGerando base de dados simbólica...")
 
-    def calc_features(file, exp):
-        exp_tokens = get_words(exp)
-        curr = vector_map[exp_tokens[0]](file)
-
-        for i in range(1, len(exp_tokens)):
-            if exp_tokens[i] in vec_functions:
-                next_vec = vector_map[exp_tokens[i + 1]](file)
-                curr = vec_functions[exp_tokens[i]](curr, next_vec)
-            elif exp_tokens[i] in scalar_functions:
-                return scalar_functions[exp_tokens[i]](curr)
-
     exp_to_data = {}
     for exp in tqdm.tqdm(all_funcs):
         exp_to_data[exp] = generate_dataset(
-            lambda file: calc_features(file, exp)
+            lambda file, _exp=exp: calc_symbolic_feature(file, _exp, vector_map)
         ).reshape(-1, 1)
 
     out_dir = os.path.dirname(output_file)
@@ -289,21 +285,10 @@ def generate_symbolic_data(
 
 def get_exp_featurize(best_features, vector_map):
     """
-    Cria a função final que aplicará apenas as melhores expressões matemáticas ao documento.
+    O que faz: Cria a função final que aplicará apenas as melhores expressões matemáticas simbólicas ao documento.
+    Por que faz: Fornece a função de extração de características usando apenas o subconjunto selecionado de features simbólicas.
     """
-
-    def calc_features(file, exp):
-        exp_tokens = get_words(exp)
-        curr = vector_map[exp_tokens[0]](file)
-
-        for i in range(1, len(exp_tokens)):
-            if exp_tokens[i] in vec_functions:
-                next_vec = vector_map[exp_tokens[i + 1]](file)
-                curr = vec_functions[exp_tokens[i]](curr, next_vec)
-            elif exp_tokens[i] in scalar_functions:
-                return scalar_functions[exp_tokens[i]](curr)
-
     def exp_featurize(file):
-        return np.array([calc_features(file, exp) for exp in best_features])
+        return np.array([calc_symbolic_feature(file, exp, vector_map) for exp in best_features])
 
     return exp_featurize

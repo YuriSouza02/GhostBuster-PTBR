@@ -1,13 +1,8 @@
 """
-Modificações:
-1. Adição da verificação 'endswith(".txt")' para evitar o carregamento de arquivos indesejados (ex: .DS_Store).
-2. Adição de 'sorted(os.listdir(path))' no carregamento normal para garantir consistência dos splits em diferentes sistemas operacionais.
-3. Tradução das documentações (docstrings) para o português.
-4. Adição das constantes IA_FOLDER_NAMES e HUMAN_FOLDER_NAMES para reconhecer pastas de IA e humanas.
-5. Adição da função label_from_path(file_path) que extrai o rótulo (0 = humano, 1 = IA, -1 = indeterminado) a partir do caminho do arquivo, suportando nomes de pasta 'human', 'ia', 'ai' e 'IA' (case-insensitive).
+Diretório: utils | Arquivo: load.py
+Propósito: Fornece utilitários de carregamento de dados, incluindo extração de rótulos por caminho de arquivo, leitura de datasets, cache do tokenizador BERTimbau e do modelo de trigramas, e carregamento de features selecionadas.
 """
 
-import csv
 import json
 import os
 import re
@@ -17,21 +12,17 @@ import numpy as np
 import tqdm
 
 
-# Diretórios internos que não contêm os textos principais e devem ser ignorados na varredura
 DIR_IGNORE = {"logprobs", "prompts", "headlines"}
 
-# Nomes de pastas que indicam textos gerados por IA (positivos)
 IA_FOLDER_NAMES = {"ia", "ai"}
 
-# Nomes de pastas que indicam textos humanos (negativos)
 HUMAN_FOLDER_NAMES = {"human"}
 
 
 def label_from_path(file_path: str) -> int:
     """
-    Extrai o rótulo (0 = humano, 1 = IA, -1 = indeterminado) a partir do caminho do arquivo.
-    Avalia os componentes de diretório e nome de arquivo isoladamente para evitar falsos-positivos
-    com substrings (ex: 'diario', 'avaliacao', 'noticia' não devem ser marcados como IA).
+    O que faz: Extrai o rótulo (0 = humano, 1 = IA, -1 = indeterminado) a partir do caminho do arquivo.
+    Por que faz: Permite rotular automaticamente os textos com base na estrutura de pastas, evitando rótulos manuais.
     """
     path_parts = [p.lower() for p in os.path.normpath(file_path).split(os.sep)]
 
@@ -57,7 +48,8 @@ def label_from_path(file_path: str) -> int:
 @dataclass
 class Dataset:
     """
-    Representação estruturada de um conjunto de dados, definindo seu tipo ('normal' ou 'author') e seu caminho no disco.
+    O que faz: Representa estruturalmente um conjunto de dados, definindo seu tipo e caminho no disco.
+    Por que faz: Agrupa informações de tipo e caminho de um dataset para uso nas funções de geração de dados.
     """
     type: str
     path: str
@@ -65,17 +57,16 @@ class Dataset:
 
 def get_generate_dataset_normal(path: str, verbose=False):
     """
-    Lê e retorna a lista de caminhos de arquivos de texto de um diretório plano (sem subpastas de classificação).
+    O que faz: Lê e retorna a lista de caminhos de arquivos de texto de um diretório plano (sem subpastas de classificação).
+    Por que faz: Fornece a lista de arquivos de texto brutos para processamento posterior no pipeline.
     """
     if not os.path.isdir(path):
         return []
     files = []
-    # sorted() adicionado para garantir ordem determinística entre sistemas operacionais
     arquivos_ordenados = sorted(os.listdir(path))
     to_iter = tqdm.tqdm(arquivos_ordenados) if verbose else arquivos_ordenados
 
     for file in to_iter:
-        # Ignora diretórios listados e força a leitura apenas de arquivos de texto
         if file in DIR_IGNORE or not file.endswith(".txt"):
             continue
         files.append(f"{path}/{file}")
@@ -85,7 +76,8 @@ def get_generate_dataset_normal(path: str, verbose=False):
 
 def get_generate_dataset_author(path: str, author: str = None, verbose=False):
     """
-    Lê e retorna a lista de caminhos de arquivos de texto de um diretório organizado por subpastas (ex: por autor ou modelo de IA).
+    O que faz: Lê e retorna a lista de caminhos de arquivos de texto de um diretório organizado por subpastas (ex: por autor ou modelo de IA).
+    Por que faz: Suporta datasets organizados em subpastas, permitindo carregar textos de autores ou modelos específicos.
     """
     if not os.path.isdir(path):
         return []
@@ -114,8 +106,8 @@ def get_generate_dataset_author(path: str, author: str = None, verbose=False):
 
 def get_generate_dataset(*datasets: Dataset):
     """
-    Retorna uma função (closure) que aplica a função de featurização (ex: t_featurize) 
-    sobre os arquivos dos datasets especificados, retornando uma matriz NumPy final.
+    O que faz: Retorna uma função (closure) que aplica uma função de featurização sobre os arquivos dos datasets especificados, retornando uma matriz NumPy final.
+    Por que faz: Fornece uma interface unificada para gerar dados featurizados a partir de múltiplos datasets.
     """
     def generate_dataset(featurize, split=None, verbose=False, author=None):
         files = []
@@ -125,7 +117,6 @@ def get_generate_dataset(*datasets: Dataset):
             elif dataset.type == "author":
                 files += get_generate_dataset_author(dataset.path, author=author, verbose=False)
 
-        # Se um índice de separação (split) for passado, recorta apenas os arquivos pertinentes
         if split is not None:
             files = np.array(files)[split]
 
@@ -133,7 +124,6 @@ def get_generate_dataset(*datasets: Dataset):
         files_iter = tqdm.tqdm(files, desc="Featurizando dados") if verbose else files
 
         for file in files_iter:
-            # Dupla checagem para evitar varrer arquivos de logprobs no lugar dos textos originais
             if "logprobs" in file:
                 continue
             data.append(featurize(file))
@@ -145,10 +135,8 @@ def get_generate_dataset(*datasets: Dataset):
 
 def load_labels_from_file(labels_path: str) -> dict:
     """
-    Carrega rótulos de um arquivo CSV ou JSON contendo mapeamento de caminho do arquivo para rótulo.
-    CSV esperado: duas colunas (file_path,label) com cabeçalho.
-    JSON esperado: dicionário {file_path: label}.
-    Retorna um dicionário {file_path: int_label}.
+    O que faz: Carrega rótulos de um arquivo CSV ou JSON contendo mapeamento de caminho do arquivo para rótulo.
+    Por que faz: Permite usar rótulos personalizados fornecidos externamente em vez de inferir pelo caminho.
     """
     if not os.path.exists(labels_path):
         raise FileNotFoundError(f"Arquivo de rótulos não encontrado: {labels_path}")
@@ -174,39 +162,103 @@ def load_labels_from_file(labels_path: str) -> dict:
     return labels
 
 
-def save_labels_to_file(labels_path: str, labels_dict: dict):
-    """
-    Salva um dicionário {file_path: int_label} em arquivo CSV ou JSON.
-    O formato é inferido pela extensão do caminho (.csv ou .json).
-    """
-    ext = os.path.splitext(labels_path)[1].lower()
-    os.makedirs(os.path.dirname(os.path.abspath(labels_path)), exist_ok=True)
-
-    if ext == ".json":
-        with open(labels_path, "w", encoding="utf-8") as f:
-            json.dump(labels_dict, f, ensure_ascii=False, indent=2)
-    elif ext == ".csv":
-        with open(labels_path, "w", encoding="utf-8", newline="") as f:
-            writer = csv.writer(f)
-            writer.writerow(["file_path", "label"])
-            for file_path, label in labels_dict.items():
-                writer.writerow([file_path, label])
-    else:
-        raise ValueError(
-            f"Formato de rótulos não suportado: {ext}. Use .csv ou .json."
-        )
-
-
 def labels_from_path_or_file(
     files: list, labels_file: str = None, fallback_fn=label_from_path
 ) -> list:
     """
-    Retorna a lista de rótulos para os arquivos fornecidos.
-    Se labels_file for fornecido, carrega os rótulos desse arquivo (CSV/JSON).
-    Caso contrário, usa a função de fallback (label_from_path) para inferir
-    os rótulos a partir do caminho dos arquivos.
+    O que faz: Retorna a lista de rótulos para os arquivos fornecidos, usando um arquivo de rótulos ou uma função de fallback.
+    Por que faz: Suporta tanto rótulos explícitos via arquivo quanto inferência automática pelo caminho do arquivo.
     """
     if labels_file:
         labels_map = load_labels_from_file(labels_file)
         return [labels_map.get(f, -1) for f in files]
     return [fallback_fn(f) for f in files]
+
+
+def read_text_file(file_path: str, strip: bool = True) -> str:
+    """
+    O que faz: Lê o conteúdo de um arquivo de texto de forma segura, garantindo fechamento imediato do descritor.
+    Por que faz: Fornece uma função centralizada e reutilizável para leitura de textos de entrada no pipeline.
+    """
+    with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
+        content = f.read()
+    return content.strip() if strip else content
+
+
+DEFAULT_BEST_FEATURES = [
+    "sabia-logprobs v-div unigram-logprobs v-> trigram-logprobs s-avg",
+    "trigram-logprobs v-sub sabia-logprobs s-avg",
+    "trigram-logprobs v-div sabia-logprobs s-avg-top-25",
+    "sabia-logprobs v-div unigram-logprobs v-< trigram-logprobs s-avg",
+]
+
+DEFAULT_FEATURE_CANDIDATE_PATHS = [
+    "model/features.txt",
+    "results/best_features_four.txt",
+    "results/best_features.txt",
+    "results/best_features_three.txt",
+]
+
+
+def load_best_features(candidates: list = None, fallback: list = None, verbose: bool = False) -> list:
+    """
+    O que faz: Carrega a lista de características simbólicas selecionadas a partir do primeiro arquivo existente na lista de candidatos.
+    Por que faz: Unifica a lógica de carregamento de features que antes se repetia em classify.py, train.py e run.py.
+    """
+    if candidates is None:
+        candidates = DEFAULT_FEATURE_CANDIDATE_PATHS
+    if fallback is None:
+        fallback = DEFAULT_BEST_FEATURES
+
+    for path in candidates:
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                features = [line.strip() for line in f if line.strip()]
+            if features:
+                if verbose:
+                    print(f"Usando features salvas de {path}: {len(features)} features")
+                return features
+
+    return list(fallback)
+
+
+_trigram_model_cache = None
+
+
+def load_trigram_model(model_path: str = "model/trigram_model_pt.pkl"):
+    """
+    O que faz: Carrega o modelo de trigramas com cache em memória, evitando re-leituras do arquivo em chamadas consecutivas.
+    Por que faz: Garante que o modelo de trigramas seja carregado apenas uma vez e reutilizado em todo o pipeline.
+    """
+    global _trigram_model_cache
+    if _trigram_model_cache is not None:
+        return _trigram_model_cache
+
+    if os.path.exists(model_path):
+        import joblib
+        _trigram_model_cache = joblib.load(model_path)
+        return _trigram_model_cache
+    return None
+
+
+_bert_tokenizer_cache = None
+
+
+def get_bert_tokenizer():
+    """
+    O que faz: Carrega o tokenizador BERTimbau de forma preguiçosa (lazy loading) e com cache em memória.
+    Por que faz: Evita imports pesados e downloads redundantes do tokenizador, reutilizando a instância em memória.
+    """
+    global _bert_tokenizer_cache
+    if _bert_tokenizer_cache is None:
+        from transformers import AutoTokenizer
+        try:
+            _bert_tokenizer_cache = AutoTokenizer.from_pretrained(
+                "neuralmind/bert-base-portuguese-cased",
+                local_files_only=True,
+            )
+        except OSError:
+            _bert_tokenizer_cache = AutoTokenizer.from_pretrained(
+                "neuralmind/bert-base-portuguese-cased"
+            )
+    return _bert_tokenizer_cache

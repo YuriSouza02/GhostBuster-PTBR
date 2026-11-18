@@ -1,15 +1,9 @@
 """
-Pacote utilitário do GhostBuster-PTBR.
-
-Expõe de forma explícita as funções públicas de cada submódulo, evitando importações
-wildcard que poluem o namespace e tornam rastreável a origem de cada símbolo.
-
-Nota: este pacote contém utilitários de engenharia de features, modelagem estatística
-de n-gramas e extração de log-probabilidades. Script de geração de dados (generate.py,
-utils/generate.py) foram removidos do pacote pois já não fazem parte do fluxo essencial.
+Diretório: utils | Arquivo: __init__.py
+Propósito: Expõe as funções públicas de cada submódulo do pacote utilitário, evitando importações wildcard e tornando rastreável a origem de cada símbolo.
 """
 
-from .write_logprobs import write_logprobs, write_llama_logprobs
+from .write_logprobs import write_logprobs
 from .featurize import (
     get_logprobs,
     get_tokens,
@@ -27,10 +21,9 @@ from .symbolic import (
     vec_functions,
     scalar_functions,
     vectors,
-    vec_combinations,
     get_words,
+    calc_symbolic_feature,
     backtrack_functions,
-    _align_vectors,
     get_all_logprobs,
     get_exp_featurize,
     generate_symbolic_data,
@@ -40,8 +33,7 @@ from .load import (
     IA_FOLDER_NAMES,
     HUMAN_FOLDER_NAMES,
     label_from_path,
+    labels_from_path_or_file,
     Dataset,
-    get_generate_dataset_normal,
-    get_generate_dataset_author,
     get_generate_dataset,
 )

@@ -1,33 +1,21 @@
 """
-Orquestra a seleção de características simbólicas e a avaliação/classificação do modelo
-de detecção de textos gerados por IA em português.
-
-Carrega os vetores de log-probabilidade dos modelos LLaMA-3, Sabiá, trigramas e unigramas,
-gera o espaço simbólico de combinações vetoriais por backtracking, executa seleção gulosa
-de características e treina/avalia um classificador de Regressão Logística calibrada.
+Diretório: raiz | Arquivo: llama.py
+Propósito: Orquestra a seleção de características simbólicas e a avaliação/classificação do modelo de detecção de textos gerados por IA em português.
 """
 
 import os
 import argparse
 import math
-import pickle
+
 import numpy as np
 import tqdm
-
-from transformers import AutoTokenizer
 
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, accuracy_score, roc_auc_score
 from sklearn.calibration import CalibratedClassifierCV
 from tabulate import tabulate
 
-from utils.featurize import (
-    convert_file_to_logprob_file,
-    get_logprobs,
-    score_ngram,
-    normalize,
-    select_features,
-)
+from utils.featurize import normalize, select_features
 from utils.symbolic import (
     vec_functions,
     scalar_functions,
@@ -35,10 +23,11 @@ from utils.symbolic import (
     backtrack_functions,
     get_all_logprobs,
     get_exp_featurize,
-    vectors,
 )
 from utils.load import Dataset, get_generate_dataset, label_from_path
 from utils.n_gram import TrigramBackoff
+from utils.symbolic import _get_bertimbau_tokenizer
+from utils.load import load_trigram_model
 
 human_dir = "data/human"
 ia_dir = "data/IA"
@@ -48,29 +37,11 @@ textos_dataset = [
     Dataset("normal", ia_dir),
 ]
 
-best_features = [
-    "trigram-logprobs v-add unigram-logprobs v-> llama3-logprobs s-var",
-    "trigram-logprobs v-div unigram-logprobs v-div trigram-logprobs s-avg-top-25",
-    "unigram-logprobs v-mul sabia-logprobs s-avg",
-    "trigram-logprobs v-mul unigram-logprobs v-div trigram-logprobs s-avg",
-    "trigram-logprobs v-< unigram-logprobs v-mul llama3-logprobs s-avg-top-25",
-    "trigram-logprobs v-mul unigram-logprobs v-sub sabia-logprobs s-min",
-    "trigram-logprobs v-mul unigram-logprobs s-avg",
-    "trigram-logprobs v-< unigram-logprobs v-sub llama3-logprobs s-avg",
-    "trigram-logprobs v-> unigram-logprobs v-add sabia-logprobs s-avg",
-    "trigram-logprobs v-div sabia-logprobs v-div trigram-logprobs s-min",
-]
-
-if os.path.exists("model/trigram_model_pt.pkl"):
-    with open("model/trigram_model_pt.pkl", "rb") as _f:
-        trigram = pickle.load(_f)
-else:
-    trigram = TrigramBackoff([])
-
 
 def main():
     """
-    Função principal que orquestra os pipelines de seleção de características e de classificação/avaliação do modelo em português.
+    O que faz: Orquestra os pipelines de seleção de características e de classificação/avaliação do modelo em português.
+    Por que faz: Fornece a interface de linha de comando para seleção de features e avaliação do classificador de IA.
     """
     parser = argparse.ArgumentParser()
     parser.add_argument("--feature_select", action="store_true")
@@ -79,6 +50,9 @@ def main():
     args = parser.parse_args()
 
     np.random.seed(args.seed)
+
+    tokenizer = _get_bertimbau_tokenizer()
+    trigram = load_trigram_model()
 
     all_funcs = backtrack_functions(max_depth=3)
 
@@ -153,6 +127,14 @@ def main():
                 f.write(feat + "\n")
 
     if args.classify:
+        best_features_path = "results/best_features_four.txt"
+        if os.path.exists(best_features_path):
+            with open(best_features_path, encoding="utf-8") as _f:
+                best_features = [line.strip() for line in _f if line.strip()]
+        else:
+            print(f"Aviso: {best_features_path} não encontrado. Execute --feature_select primeiro.")
+            return
+
         (
             llama3_logprobs,
             sabia_logprobs,
