@@ -7,6 +7,8 @@ tabulate
 transformers
 huggingface-hub
 nltk
+joblib
+groq
 llama-cpp-python==0.3.4
 nvidia-cuda-runtime-cu12; sys_platform != "darwin"
 nvidia-cublas-cu12; sys_platform != "darwin"

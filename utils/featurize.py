@@ -95,7 +95,7 @@ def score_ngram(doc, model, tokenizer=None, n=3):
         windows = zip(*(padded[i:] for i in range(n)))
         scores = (model.n_gram_probability(ngram) for ngram in windows)
 
-    return np.asarray(scores, dtype=np.float64)
+    return np.fromiter(scores, dtype=np.float64)
 
 
 def normalize(data, mu=None, sigma=None, ret_mu_sigma=False):
