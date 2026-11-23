@@ -1,0 +1,1 @@
+Discorra sobre a relevância de uma ferramenta integrada que possibilita a modelagem, simulação, programação e supervisão de sistemas de automação baseados em controladores programáveis, utilizando redes de Petri e intercâmbio de modelos em XML.

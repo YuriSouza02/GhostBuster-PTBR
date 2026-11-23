@@ -1,0 +1,87 @@
+15.2. Titulação potenciomatria de uma solução de vinagre comercial (acido acético) com hidróxido de
+
+Química Analítica Quantitativa 3
+
+sódio
+
+107
+
+Comp leme ntar
+
+Bibliografia Básica e 109
+
+Apêndice I
+
+110
+
+Apêndice I
+
+113
+
+Química Analítica Quantitativa 4
+
+O curso de Química Analítica Quantitativa Experimental será realizado por
+
+1. INTRODUÇÃO meio de aulas teóricas, trabalhos práticos em laboratório, seminários e colóquios, visando à aprendizagem e familiarização do estudante com as técnicas básicas da análise quantitativa e a compreensão dos fundamentos teóricos em que as mesmas se baseiam.
+
+O trabalho em laboratório será realizado individualmente ou em grupo de dois estudantes e envolverá a determinação da concentração ou quantidade de matéria desconhecida em espécies, utilizando métodos básicos e rotineiros. Os resultados serão avaliados dentro dos limites de erro pertinentes aos diferentes métodos empregados.
+
+Aconselha-se o estudante planejar previamente o procedimento da aula de laboratório antes de iniciar sua execução, a fim de facilitar o aprendizado e utilizar adequadamente o tempo destinado às aulas práticas.
+
+É importante dispor de um caderno de anotações de laboratório. Todos os dados, observações, cálculos, e questionamentos devem nele ser anotados direta e organizadamente. Esse procedimento facilitará a elaboração dos relatórios.
+
+Cada grupo de estudantes, em cada experiência, trabalhará com um conjunto de materiais necessário para a realização das análises. Esses materiais deverão ser entregues ao término de cada aula em devidas condições de limpeza e ordem. Qualquer acidente que, porventura, venha ocorrer deverá ser comunicado diretamente ao professor.
+
+No início de cada aula prática serão fornecidas orientações, ou até mesmo alterações de texto, a fim de propiciar melhor compreensão do assunto no contexto da Disciplina.
+
+O trabalho científico realizado por uma pessoa pode ser de grande valia para outras, desde que transmitido adequadamente. A forma de transmissão mais difundida é a da linguagem escrita, principalmente na forma de resumos, relatórios, artigos científicos, entre outros, dependendo do público a ser atingido.
+
+Não existem normas rígidas para sua elaboração, mas diante da importância desse tipo de documento na carreira profissional do estudante, serão dadas algumas recomendações que lhe serão úteis no progressivo aperfeiçoamento da sua técnica de redação científica.
+
+Ao elaborar um relatório, o estudante deverá conhecer com clareza a questão abordada pela experiência e qual a resposta que obteve para ela. Esta formulação sintética servirá de linha diretriz para toda a redação, impedindo que se perca em divagações sobre assuntos colaterais ou considerações sobre detalhes sem importância.
+
+A redação deverá ser coerente quanto ao tempo dos verbos empregados, recomendando-se expor os resultados das observações e experiências no passado, reservando o presente para as generalidades ou para as referências a condições estáveis.
+
+É sempre conveniente recorrer a tabelas e gráficos, pois permitem concentrar grande quantidade de informações.
+
+Os valores numéricos deverão estar acompanhados de unidades de medida, pertencentes, preferencialmente, ao sistema internacional. A unidade de medida deverá ser incluída também no cabeçalho das tabelas e nos eixos das figuras.
+
+Os Relatórios de aulas práticas deverão ser digitados eletronicamente, utilizando a matriz disponível na homepage do professor, seguindo o modelo mostrado no Apêndice I e utilizando fonte Time New Roman ou Arial, tamanho 12 e com espaçamento 1,5 entre as linhas e duplo entre parágrafos. Os gráficos deverão ser gerados em Excel, Origin ou outro programa compatível.
+
+Química Analítica Quantitativa 6
+
+UNIVERSIDADE PRESBITERIANA MACKENZIE Quanto às ilustrações, poderão ser cópias fieis de publicações, desde que as fontes sejam citadas no trabalho. Finalmente, o Relatório deverá ser impresso em folha A4. As partes que compõem esse trabalho acadêmico são:
+
+2.1. Introdução: é o resumo da teoria que fundamenta a prática de laboratório realizada, estabelecendo vínculos com os procedimentos implemantados e utilizando, obrigatoriamente, as respectivas citações bibliográficas, lembrando que a cópia de textos de outros autores, sem que se faça à referência dos mesmos, é crime previsto em lei. 2.2. Objetivos: é a descrição sucinta do que se pretende obter da experiência.
+
+2.3. Parte Experimental 2.3.1. Materiais e reagentes: descrição dos materiais e das preparações dos reagentes utilizados nessa prática; 2.3.2. Procedimento experimental: descrição do procedimento seguido em aula, não necessariamente o procedimento proposto, justificando e discutindo a escolha. O procedimento poderá ser resumido mediante a elaboração de um fluxograma didático. 2.3.3. Esquema de aparelhagem: descrição do equipamento e esquema do arranjo experimental, ressaltando as principais características das unidades utilizadas; 2.3.4. Cálculos; é a demonstração matemática da aplicação dos dados obtidos durante o experimento, traduzindo-os em resultado final; 2.3.5. Gráficos, tabelas ou figuras: são itens que valorizam o trabalho e devem ser auto-explicativos.
+
+2.4. Resultado e Discussão: os resultados finais devem ser sempre apresentados em tabelas, gráficos ou destacados no texto. Sempre que houver valores teóricos ou esperados, estes devem ser citados e comparados com os valores obtidos, discutindo suas eventuais diferenças. Se houver cálculos, mostre cada tipo com exemplo. Se houver um número significativo de dados, indique o tratamento estatístico. Discuta, também, as vantagens, pontêncialidades e limitações da técnica empregada, quando comparada à outras.
+
+Química Analítica Quantitativa 7
+
+2.5. Conclusões: exprimir sucintamente o seu parecer acerca do experimento e dos resultados obtidos, devendo ser comprobatórios dos objetivos propostos. 2.6. Referências: citar todas as obras consultadas, empregando a NBR 6023, da ABNT. No Apêndice I, fornece-se algumas orientações de como referenciar eventuais obras consultadas. 2.7. Anexos: constituem-se de fichas técnicas dos reagentes utilizados, no experimento, entre outros. Efetuar o download das fichas técnicas das substâncias químicas utilizadas no experimento acessando, por exemplo, o website: w.jtbaker.com, (texto em inglês), ou outros entre outros em português que julgar mais convenientes.
+
+Química Analítica Quantitativa 8
+
+3. REGRAS DE SEGURANÇA
+
+O trabalho que se realiza em aulas práticas de Laboratório de Química requer, ao lado de grande dedicação e interesse, muito cuidado e atenção.
+
+Para facilitar esse trabalho e evitar eventuais acidentes no laboratório fornecese, a seguir, algumas instruções que,devidamente observadas, conduzirão a bons resultados, a saber:
+
+¾ Evite o desperdício de drogas, material, gás, luz, água e água destilada. ¾ Tome o máximo cuidado para não impurificar os reagentes. Não retorná-los aos vidros primitivos, mesmo que não tenham sido usados; coloque os sólidos em um recipiente especial para refugos químicos. Os inflamáveis devem ser colocados em um recipiente a prova de fogo que será esvaziado no final de cada jornada de trabalho.
+
+¾ Use sempre água destilada ou deionizada ao preparar uma solução ou fizer uma diluição.
+
+¾ O material de vidro deve ser lavado após sua utilização. Em geral, lava-se com água comum e depois com água destilada; quando necessário, usa-se sabão ou detergente e, em certos casos, solução alcoólica de KOH.
+
+¾ Lubrifique os tubos de vidro, termômetros, outros, antes de inseri-los em rolha.
+
+Proteja as mãos com luvas apropriadas ou enrole a peça de vidro em uma toalha nessa operação.
+
+¾ Quando utilizar aquecimento, faça-o de maneira adequada, pois, caso contrário, o conteúdo poderá ser lançado para fora do recipiente que o contém, provocando perdas que inutilizam por completo a análise em andamento. As substâncias inflamáveis não devem ser aquecidas em fogo direto, utilize chapa elétrica ou manta de aquecimento.
+
+¾ Sempre que estiver procedendo ao aquecimento de material de vidro ou de porcelana, conserve o rosto afastado, a fim de evitar que, pela quebra acidental, venha ocorrer acidente grave, principalmente para os olhos.
+
+¾ Nunca dirija a abertura de frascos contra si ou outrem, dirija-o para dentro da capela.

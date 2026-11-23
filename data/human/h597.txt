@@ -1,0 +1,63 @@
+Este trabalho teve por objetivo apresentar um panorama atual e o potencial de redução dos custos de irrigação de pastagens em propriedades de agricultura familiar nos Estados do Paraná e de São Paulo. O trabalho foi feito em conjunto, pela Embrapa Pecuária Sudeste, pela Cooperativa Central Agroindustrial Ltda. (Confepar), no Estado do Paraná, e pela Coordenadoria de Assistência Técnica Integral (CATI), no Estado de São Paulo. Os dados utilizados foram coletados em propriedades agrícolas familiares produtoras de leite, que participam do “ Projeto Balde Cheio ” em diversas regiões dos
+
+Estados de São Paulo e do Paraná. Foram coletados os seguintes dados: área Zootecnista da Ruralcon Assessoria Agropecuária Ltda. Endereço eletrônico: &lt; lakinaga@yahoo.com.br &gt; Méd. Vet., CATI - Casa da Agricultura de Iacanga - EDR Bauru / SP. Endereço eletrônico: &lt; ca.iacanga@cati.sp.gov.br &gt; Méd. Vet., Prefeitura Municipal de Birigui, São Paulo, SP. Endereço eletrônico: &lt; lettyvet@ig.com.br &gt; Eng. Agr., CONFEPAR Agro-Industrial Cooperativa Central. Endereço eletrônico: &lt; piponeto@ig.com.br &gt; da propriedade, área irrigada, culturas forrageiras irrigadas e características dos sistemas de irrigação. O levantamento inicial direcionou o treinamento de extensionistas da Confepar e da CATI, para dimensionamento de novos sistemas de irrigação e, se necessário, redimensionamento de sistemas preexistentes. Para ilustrar os resultados com o redimensionamento, foram escolhidos três casos dentre os sistemas modificados pelos extensionistas das instituições participantes, avaliando-se os seguintes parâmetros: custo de aquisição e de implantação de equipamentos, custo de manutenção e custo operacional (energia e mão-de-obra). Os resultados obtidos mostram grande potencial de redução de custos de irrigação, devido à inadequação de muitos dos sistemas de irrigação às necessidades dos produtores rurais.
+
+8Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar 8Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar
+
+9Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar Introdução
+
+A intensificação da produção animal tem sido um bom caminho para o incremento da renda de propriedades rurais. Em conseqüência do bom momento por que passam alguns produtos agrícolas, tais como o açúcar, o álcool, o suco de laranja e o café, houve aumento do custo de oportunidade (renda que se pode obter com alternativas de uso da terra) da produção animal. As perspectivas mostram que, num horizonte de 20 a 30 anos, não haverá espaço para a produção animal extensiva e com baixo uso de tecnologia no Brasil, pois existem alternativas de uso da terra mais interessantes.
+
+Os pecuaristas que se prepararem terão maior chance de sucesso em sua atividade. Muitos vêm utilizando diversas técnicas de intensificação, tais como moderna administração rural, melhorias na genética e na sanidade do rebanho, correção da fertilidade do solo e adubação e irrigação de pastagens.
+
+Na maior parte do País, a distribuição anual de chuvas é irregular, com uma época úmida de cerca de seis meses e uma época seca de igual duração. Mesmo nas regiões com melhor distribuição de chuvas, há ocorrência de períodos de estiagem, denominados veranicos, que podem reduzir significativamente a produção vegetal numa época em que a falta de água reduz a capacidade das plantas forrageiras para aproveitar a grande disponibilidade de luz e de temperatura adequada.
+
+10Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar
+
+Camargo et al. (2006) observaram que uma das maiores reclamações do setor leiteiro provavelmente seja o fato de os produtores rurais não aplicarem as técnicas e os avanços estudados e alcançados nos institutos de ensino e de pesquisa, o que dificulta a evolução da atividade leiteira. Tal afirmativa se encaixa perfeitamente no que se refere à irrigação de pastagens, que deve ser aplicada em áreas onde já se utilizam outros avanços tecnológicos (genética, sanidade animal, inseminação artificial, adubação, etc.), de modo a superar a limitação de disponibilidade de água e aumentar a capacidade de produção de forragem e a taxa de lotação animal.
+
+Há diversos tipos de equipamentos de irrigação que podem ser utilizados em pastagens. Como muitos extensionistas e proprietários rurais envolvidos na produção animal possuem baixo grau de conhecimento sobre irrigação, podem confundir-se e ter grande dificuldade para escolher o sistema mais adequado a utilizar.
+
+Muitos produtores têm baseado a escolha do sistema de irrigação apenas no preço do equipamento, o que pode ser um erro e trazer sérios prejuízos ao invés de melhorar o sistema de produção. Em relação a essas ocorrências, observa-se que alguns fatores pouco divulgados podem ser fundamentais na decisão, tais como o custo de operação (mão-de-obra e energia) dos sistemas de irrigação e o tipo de manejo de água.
+
+Portanto, é necessário aprofundar o conhecimento sobre a irrigação de pastagens, para obter melhores resultados com custos aceitáveis, de modo a aumentar a rentabilidade das atividades de produção animal.
+
+11Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar
+
+Estacionalidade de produção de forragem
+
+Os fatores mais influentes e mais limitantes ao desenvolvimento das forrageiras referem-se ao solo e ao clima. Ao contrário dos fatores do solo, não se pode modificar a maioria dos fatores climáticos e os sistemas de produção devem ser adaptados a eles (Barioni et al., 2003).
+
+A variação sazonal do crescimento das plantas forrageiras é uma característica quase universal. Poucos são os lugares do mundo onde as condições climáticas permitem elevado crescimento das plantas durante todo o ano (Andrade, 2000).
+
+Os principais fatores envolvidos na variação da produtividade das forrageiras tropicais são as características fisiológicas da planta e os fatores climáticos, tais como a umidade relativa do ar, a temperatura, a radiação solar, o fotoperíodo, o vento, a nebulosidade, a temperatura do ar, a precipitação e a disponibilidade hídrica (Andrade, 2000; Medeiros et al., 2002). Dentre esses fatores, os de maior relevância são a precipitação, a temperatura e a radiação solar; a ordem de importância desses fatores varia de um local para outro e entre as estações do ano.
+
+Se a planta forrageira não se desenvolve devido a limitações de temperatura ou de fotoperíodo, a irrigação não surtirá efeito. Todavia, se a limitação é a disponibilidade de água, a irrigação aumentará substancialmente a produtividade.
+
+12Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar
+
+A maioria das pastagens brasileiras está implantada em regiões cujos fatores climáticos causam estacionalidade de produção nas forrageiras, o que tem sido apontado como um dos principais elementos responsáveis pelos baixos índices de produtividade da pecuária nacional (Rolim, 1994).
+
+Diversos trabalhos de pesquisa mostraram que a estacionalidade de produção é provocada por sinergia entre três fatores principais: temperatura, luminosidade e disponibilidade hídrica. A disponibilidade hídrica é importante, porém não é o principal fator limitante da produção de forragem durante o período de inverno na região Centro-Sul do Brasil, e sim os outros dois fatores.
+
+MacDowell (1972) citado por Rolim (1994) observou que a temperatura e a deficiência hídrica são os principais fatores limitantes da produção de forragens nos trópicos e nos subtrópicos (latitudes entre 30°S e 30°N). O autor estimou as percentagens de áreas afetadas individualmente por esses fatores, ou pela associação de ambos, em relação à área total das regiões tropicais e das subtropicais (Tabela 1).
+
+Tabela 1 – Influência dos principais fatores de limitação do crescimento de plantas (temperatura do ar e deficiência hídrica) em regiões tropicais e subtropicais (30º N a 30ºS).
+
+Fonte: MacDowell (1972) citado por Rolim (1994).
+
+13Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar
+
+Observa-se que a deficiência hídrica tem efeito limitante sobre 5% da área, o que mostra o grande potencial que a suplementação hídrica pode ter sobre a produção vegetal.
+
+Nas regiões Sudeste e Centro-Oeste, os sistemas de produção de leite baseados em pastagens tropicais e subtropicais sofrem restrição de oferta de forragem na época seca do ano, mesmo quando os pastos são irrigados. Os pastos produzem menos devido às temperaturas mais baixas e à menor luminosidade (Oliveira et al., 2005). Portanto, a irrigação não resolve todo o problema da estacionalidade. Porém, a irrigação colabora para encurtar o período de estacionalidade. Rassini (2004) realizou um estudo sobre a produção das seis espécies forrageiras mais utilizadas em pastagens no Brasil e concluiu que o uso de irrigação reduziu o período de estacionalidade de 150 dias para 65 a 70 dias, dependendo da espécie considerada.
+
+Produção de forragem em pastejo rotacionado sob irrigação
+
+A irrigação de pastagens é utilizada há muito tempo em outros países, tais como Austrália, Nova Zelândia, Estados Unidos, África do Sul, Cuba, Colômbia, Venezuela e Argentina. Produtores australianos já utilizavam a irrigação de pastagens desde 1900. Em todos esses países, o uso da irrigação teve o objetivo primário de solucionar o problema de estacionalidade de produção das pastagens, provocado pelo déficit hídrico associado a outros fatores climáticos, tais como a temperatura e a luminosidade (Drumond &amp; Aguiar, 2005).
+
+14Dimensionamento de sistemas de irrigação para pastagens em propriedades de agricultura familiar
+
+Os primeiros dados sobre a irrigação de pastagens no
+
+Brasil foram produzidos na década de 1960 e foram desanimadores com relação ao objetivo de eliminação da estacionalidade de produção. Rolim (1994) apresentou um trabalho de revisão sobre a estacionalidade de produção de forrageiras e afirmou que o resultado obtido em pesquisas feitas entre 1966 e 1978 mostrou aumentos de produção entre 20% e 70% nas áreas irrigadas e durante a estação seca (outono− inverno) na região do Brasil Central. Esse autor afirmou que os pesquisadores concluíram que esses aumentos não foram suficientes para eliminar o problema da estacionalidade de produção.

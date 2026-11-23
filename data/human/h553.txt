@@ -1,0 +1,195 @@
+Neste trabalho veremos duas diretrizes do MOVIMENTO ROTACINAL O movimento translacional e rotacional de uma partícula, de um sistema de partículas, ou de um corpo rígido.
+
+DINÂMICA DA ROTAÇÃO DE UM CORPO RIGIDO
+
+Podemos definir um corpo rígido como um sólido real. Sendo este um corpo em que todos os pontos materiais conservam a distância entre si, mesmo que forças externas atuem sobre ele.
+
+Um corpo rígido pode ter três movimentos:
+
+A - O movimento de translação, quando todos os pontos percorrem trajetórias paralelas.
+
+B - O movimento de rotação, quando todos os pontos percorrem trajetórias circulares.
+
+C - O movimento de uma combinação de translação e rotação.
+
+VELOCIDADE ANGULAR
+
+Avelocidade de um corpo em movimento circular pode ser medida por um ponto fixo escolhido ao acaso em qualquer parte desse corpo, esse ponto descreve uma circunferência com velocidade ω, que ao girar descreverá um determinado ângulo θ em um determinado espaço de tempo. Essa velocidade será medida através da razão do ângulo pelo intervalo de tempo, e será chamada de velocidade angular. O ângulo θ é medido em radianos, ou seja, a razão do comprimento do arco pelo comprimento do raio correspondente. Quanto maior a velocidade angular, maior será o ângulo descrito por intervalo de tempo, ou seja, mais rápido o corpo gira.
+
+Onde:
+
+ω = Velocidade Angular
+
+dθ = Ângulo medido em radianos
+
+dt = Intervalo de tempo
+
+Vale ressaltar que θ é positivo quando estiver crescendo para o sentido anti-horário, e negativo quando cresce no sentido horário.
+
+Exemplo de ângulo expresso em radianos:
+
+dθ =
+
+Tomando um ângulo de 360° como exemplo, o comprimento do arco é igual ao comprimento da circunferência, ou seja, C=2πR.
+
+360º = = &gt; 2π rad
+
+360° = 2π rad
+
+A partir desse dado pode-se deduzir qualquer outro ângulo:
+
+Por exemplo:
+
+(°) = x = &gt; 45°
+
+(rad) = 30° x = &gt; rad
+
+Exemplo:
+
+Um tronco vertical de eucalipto, cortado junto ao chão, cai em 5.0s. Determine a velocidade angular média desse tronco durante a queda. Dados: θ = 90°
+
+SOLUÇÃO:
+
+O ângulo descrito durante a queda no intervalo de tempo dt = 5.0s é d θ =, logo, da expressão da velocidade angular, temos:
+
+ω = = &gt; ω = = &gt; ω = rad / s ou ω = 0.31rad/s
+
+ACELERAÇÃO ANGULAR
+
+A aceleração angular de um corpo é definida pela razão entre a velocidade angular do corpo, ou partícula pelo intervalo de tempo.
+
+α = Δω
+
+Δt
+
+Tem como unidade de medida o rad/s².
+
+Sendo a aceleração angular constante, temos:
+
+ω = ωο + αt
+
+Δθ = ωο + αt²
+
+ω² = ωο² + 2αΔθ
+
+Δθ = ½Δωt
+
+Δθ = ωt + ½αt²
+
+Exemplo:
+
+MOVIMENTO COMBINADO DE ROTAÇÃO E TRANSLAÇÃO
+
+O movimento de um corpo sólido rígido é formado em volta do seu centro de massa através de um movimento de translação combinado com um movimento de rotação.
+
+No movimento de translação os pontos do corpo se movem em trajetórias paralelas com a mesma velocidade do centro de massa. Cada ponto da roda se move para direita com velocidade vcm. A figura abaixo mostra o movimento de translação.
+
+Movimento de Translação
+
+Já no movimento de rotação ocorre ao redor de um eixo que passa pelo centro de massa de um corpo sólido rígido, com sua velocidade proporcional ao raio da circunferência formada. Todos os pontos da roda giram em torno do centro com velocidade angular ω e todos os pontos situados na borda externa da roda têm velocidade linear vcm. A figura abaixo mostra o movimento de rotação.
+
+Movimento de Rotação
+
+As equações de velocidade angular e linear estão expressas a seguir.
+
+COMBINAÇÃO DE ROTAÇÃO E TRANSLAÇÃO
+
+Vamos observar o rolamento de uma bicicleta como um exemplo prático da combinação desses movimentos.
+
+A combinação dos movimentos faz com que a parte inferior da roda (ponto P) fique estacionária, pois como no movimento rotacional a velocidade segue o sentido da rotação e no movimento translacional o corpo move com velocidade paralela, as mesmas se anulam, ao contrario do que ocorre na parte superior da roda, onde as velocidades seguem o mesmo sentido, ou seja, irá se mover a uma velocidade igual a 2 vcm, mais rápido que qualquer outra parte da roda. Esse esquema está demonstrado na figura abaixo.
+
+Momento de Inércia (I)
+
+A terminologia da palavra “ momento ”, do momento de inércia, não se refere ao (instante) tempo, e sim a uma idéia de que a inércia depende do modo em que foi distribuída no espaço.
+
+O momento de inércia não é uma unidade que se posso medir de maneira física, tais como massa ou volume, é apenas a posição da massa relativa ao eixo de rotação.
+
+Seu cálculo é dado pela multiplicação da massa do corpo pelo quadrado da distância até o eixo de rotação (r).
+
+MOMENTO DE INERCIA DE UM PONTO MATERIAL E RELAÇÃO A UM EIXO FIXO
+
+MOMENTO DE INERCIA DE UM SISTEMA DE PARTICULAS EM RELAÇÃO A UM EIXO FIXO
+
+Para o calculo do momento de inércia de corpos rígidos, integramos a soma das massas, uma vez que esta está distribuída de maneira uniforme. Para facilitarmos os cálculos dividimos o corpo em frações iguais de massa, denominados dm, os pontos no interior desta faixa de massa possuem uma distancia fixa entre si, e são perpendiculares ao eixo de rotação.
+
+Momento de inércia de um disco
+
+Vamos calcular o momento de inércia de um disco de massa M e raio R, relativo a um de seus diâmetros.
+
+Tomamos um elemento de massa que dista x do eixo de rotação.
+
+Este elemento é um retângulo de comprimento 2y e largura dx.
+
+A massa deste retângulo é:
+
+e o raio é: x
+
+Então seu momento de inércia é:
+
+Fazemos a mudança rotacional de variável:
+
+x = R cos θ
+
+y = R sen θ
+
+Substituindo:
+
+RAIO DE GIRO
+
+Pode ser definido como a distância da qual uma massa concentrada de valor M produziria o mesmo momento de inércia.
+
+I = M r² Onde M é a massa do corpo e r é o raio de giração (k).
+
+k = r
+
+Então:
+
+I = M k²
+
+k² = I / M
+
+k = √(I / M)
+
+Na tabela abaixo, são dados os raios de giração de algumas formas comuns:
+
+ENERIA CINETICA DE ROTAÇÃO
+
+Um corpo rígido girando é constituído por massas em movimento, logo ele possui energia cinética.
+
+Não se pode usas a fórmula Ec = mv² / 2 diretamente, pois ela é aplicável apenas para partículas, não para o seu conjunto com velocidade diferente para cada partícula.
+
+Então a soma da energia cinética de todas as partículas é a energia total do corpo.
+
+EC.R = m1 v1²/2 + m2 v2²/2 + m3 v3²/2......
+
+EC.R = mi vi² / 2
+
+Ondemi é a iésima partícula e vi a sua velocidade.
+
+O problema com a equação a cima, é que não há uma mesma velocidade para todas as partículas.
+
+Para encontrarmos esta velocidade substituímos v, fazendo esta relação:
+
+ deve ser expressa em radianos para que a energia cinética de rotação seja dada em Joules (J).
+
+Torque em um corpo rígido
+
+Há várias maneiras de movimentarmos um objeto; em todas elas temos que avaliar dois elementos fundamentais: a força utilizada no movimento e a distância percorrida. O torque é definido por esses dois elementos, porém eles serão aplicados e avaliados em relação a um eixo de rotação.
+
+No torque a força é aplicada em um objeto, sendo ela suficiente para movimentá-lo, ele se movimentará em torno do eixo de rotação, criando assim o torque. A distância nesse caso será a distância entre o eixo de rotação e algum ponto do objeto, ou seja, o raio.
+
+Ou seja, o torque nada mais é que a tendência do corpo a girar ao redor de um eixo fixo. A distância e a força aplicadas são grandezas vetoriais, sendo assim o torque também uma grandeza vetorial.
+
+Seria, então, a definição para o torque:
+
+τ = r x F
+
+Mas devemos avaliar que não será toda a força aplicada que irá influenciar o movimento, afinal estamos falando de uma rotação. Decompondo a força iremos verificar que somente o componente Fsenα terá participação no torque.
+
+Transformamos agora a fórmula do torque em:
+
+τ = r x Fsenα
+
+Figura 1
+
+Outra maneira de calcularmos o torque é com rsenα, ao invés de Fsenα, isto porque rsenα é igual à distância perpendicular do eixo de rotação até a linha de ação da força F. Essa distância é chamada braço de alavanca e em alguns casos é mais fácil encontrar seu valor a decompor F.

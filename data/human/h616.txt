@@ -1,0 +1,97 @@
+Um terceiro tipo (figura 9-17) consiste de indicadores do tipo “ janelinha ”, com inscrições “ UP ” (“ em cima ”), para indicar que o trem de pouso está em cima e travado; uma indicação com diagonais vermelhas e brancas para mostrar quando o trem de pouso estiver em transito ou destravado; ou ainda a silhueta de cada perna de força ou roda, para indicar quando elas estiverem em baixo e travadas.
+
+Centralização da roda do nariz
+
+Mecanismos de centralização incluem as unidades, como ressaltos internos de centralização (figura 9-18) para centralizar a roda do nariz quando ela for recolhida no seu alojamento. Se uma unidade centralizadora não estiver incluída no sistema, o alojamento da roda e unidades próximas poderão ser danificadas.
+
+Durante a retração da perna do nariz, o peso da aeronave não é suportado por ela. O amortecedor será estendido pela força da gravidade e pela pressão de ar dentro dele. Quando o amortecedor se estende, a parte superior do amortecedor, que contém uma peça convexa de centralização, encaixa-se na parte côncava e fixa do conjunto. Isto feito, fará com que o amortecedor por si só fique alinhado com a direção “ reta em frente ”.
+
+Figura 9-18 Vista em corte do ressalto centralizador interno da perna do nariz.
+
+O resultado interno de centralização é a característica mais comum entre as grandes aeronaves. Porém, outros dispositivos são encontrados comumente nas pequenas aeronaves.
+
+Caracteristicamente, as pequenas aeronaves incorporam um cilindro ou pino guia na perna de força.
+
+Como a perna de força é dobrada dentro do alojamento na retração, o cilindro ou pino guia se ajusta em uma rampa ou pista montada no alojamento do trem, na estrutura da aeronave. A rampa ou a pista orientam o pino, de tal maneira, que a roda do nariz é centralizada quando entra no seu alojamento.
+
+Tanto no caso do ressalto interno, como no caso do sistema pino e rampa, logo que o trem esteja baixado e o peso da aeronave esteja apoiado nos amortecedores, a roda do nariz poderá ser girada para manobras no solo.
+
+Aeronaves leves
+
+As aeronaves leves são normalmente equipadas com direção da roda do nariz, através de um sistema simples de ligações mecânicas, conectadas aos pedais do leme de direção. A mais comum das aplicações utiliza hastes rígidas para conectar os pedais nas alavancas, localizadas na porção pivotada da perna de força do nariz.
+
+Aeronaves pesadas
+
+As grandes aeronaves, com sua grande massa e uma necessidade de controle positivo, utilizam uma fonte de força para a direção da roda do nariz.
+
+Embora os sistemas de direção da roda do nariz das grandes aeronaves sejam diferentes no processo de fabricação, basicamente todos esses sistemas trabalham aproximadamente da mesma maneira, e requerem a mesma espécie de unidades. Por exemplo, cada sistema de direção (figura 9-19) normalmente contém:
+
+(1) Um controle na cabine, como: um volante, punho, manete, ou interruptor (para permitir a partida, a paralisação, e para controlar a ação do sistema).
+
+(2) Conexões mecânicas, elétricas ou hidráulicas para a transmissão dos movimentos de controle da cabine para uma unidade de controle da direção.
+
+(3) Uma unidade de controle, a qual usualmente é uma válvula de controle ou medidora. (4) Uma fonte de força, a qual é, na maioria das vezes, o sistema hidráulico da aeronave.
+
+(5) Tubulações para transportar o fluido para as várias partes do sistema.
+
+(6) Um ou mais cilindros direcionais, em conjunto com as ligações necessárias, para utilizar o fluido pressurizado na movimentação da roda do nariz.
+
+(7) Um conjunto de pressurização para manter o fluido em cada cilindro direcional, sempre sob pressão, e desse modo evitando a trepidação ou vibração.
+
+Figura 9-19 Unidades hidráulicas e mecânicas do sistema da perna do nariz.
+
+(8) Um mecanismo de neutralização (followup), consistindo de cabos, roldanas, volante e / ou manivela, para retornar a unidade de controle de direção para a posição “ NEUTRA ” e, assim, mantendo a perna de força do nariz no correto ângulo de curva. (9) Válvulas de segurança para permitir que as rodas fiquem livres para as mudanças de direção, no caso de falha do sistema hidráulico.
+
+Operação da direção da roda do nariz
+
+O volante de comando da direção da roda do nariz, conecta através de um eixo, uma polia localizada dentro do pedestal de controle na cabine.A rotação desta polia transmite o sinal de direção, por meio de cabos e roldanas, para a polia de controle do conjunto diferencial. O movimento deste conjunto diferencial é transmitido pela haste diferencial para o conjunto da válvula medidora, onde ela move a válvula seletora para a posição selecionada. Então, a pressão hidráulica fornece a força para girar a roda do nariz.
+
+Como mostra a figura 9-20, a pressão do sistema hidráulico da aeronave é dirigido através da válvula de corte em emergência, quando estiver aberta e, entrando em uma linha, passa para a válvula de medição.
+
+Figura 9-20 Diagrama do fluxo hidráulico da direção da roda do nariz
+
+Esta válvula, então, dirige o fluido pressurizado pela saída “ A ”, através de uma linha alternativa para a direita, e entrando no cilindro direcional “ A ”. Ele é um cilindro de apenas uma abertura, e a pressão força o pistão para iniciar a extensão. Como a haste do pistão está conectada na haste de direção do nariz, pivotada no ponto “ X ”, a extensão do pistão gira a haste de direção gradualmente para a outra da direita.
+
+Esta ação gira a roda do nariz para a direita, lentamente, porque a haste de direção, está conectada na perna de força do nariz. Quando esta perna gira para a direita, o fluido é forçado para fora do cilindro “ B ” através da linha alternativa da esquerda, entrando na abertura “ B da válvula de medição. Esta válvula manda este fluido de retorno para dentro do compensador, o qual dirige esse fluido para a linha principal de retorno do sistema da aeronave.
+
+Então, a pressão hidráulica inicia a curva da perna do nariz. Entretanto, a perna não deverá ser girada muito rápido. O sistema de direção da roda do nariz contém mecanismos para deter a perna em um ângulo selecionado, e mantê-lo naquela posição de curva.
+
+Hastes de neutralização (follow up)
+
+Como já explicado, a perna de força do nariz é comandada pela haste de direção quando o pistão do cilindro “ A ” se estende (figura 9 - 20). Mas na parte traseira da haste de direção existe uma engrenagem que engraza com outra da barra dos ressaltos de centralização. Assim, quando a perna do nariz e a haste de direção giram, a barra dos ressaltos também gira, embora na direção oposta.
+
+Esta rotação é transmitida pelas duas seções da barra dos ressaltos para a tesoura de neutralização (figura 9-19), localizada na parte superior da perna de força. Quando as partes da tesoura de neutralização giram, elas provocam o movimento da polia de neutralização conectadas a elas, que por sua vez transmite o movimento por meio de cabos e roldanas para o conjunto diferencial. A operação do conjunto diferencial causa o movimento da válvula de medição, que retornará a sua posição neutra.
+
+A unidade compensadora (figura 9-21), que faz parte do sistema da roda do nariz, mantém o fluido pressurizado nos cilindros direcionais durante todo o tempo.
+
+Esta unidade hidráulica consiste de um bloco com três aberturas, o qual contém um pistão acionado por mola e uma válvula de gatilho. A saída da esquerda é para ventilação, a qual evita o bloqueio do ar na parte traseira do pistão, que poderia interferir com o seu movimento.
+
+Figura 9-21 Vista em corte da válvula de medição e unidade compensadora.
+
+A segunda abertura, localizada na parte superior do compensador, está conectada através de uma linha, à abertura de retorno da válvula medidora.
+
+A terceira abertura está localizada no lado direito do compensador. Esta abertura, que está conectada à linha principal de retorno do sistema hidráulico, envia o fluido de retorno do sistema de direção para dentro da linha principal quando a válvula de gatilho estiver aberta.
+
+A válvula de gatilho do compensador abre quando a pressão, atuando no pistão, tornar-se alta o bastante para comprimir a mola. Isto requer 100 p.s.i.; portanto, o fluido na linha de retorno da válvula medidora contém fluido aprisionado sob aquela pressão. Como a pressão em um fluido aprisionado é transmitida igualmente, e com o mesmo valor em todas as direções (lei de Pascal), 100 p.s.i. também existem na passagem “ H ” da válvula medidora e nas câmaras “ E ”, “ D ”, “ G ”, e ” F ” (figura 9-21). Esta mesma pressão é também aplicada nas linhas alternativas direita e esquerda, como também nos cilindros direcionais.
+
+Um amortecedor de vibração controla a vibração (shimny) da perna de força do nariz, através de um amortecimento hidráulico. O amortecedor tanto pode ser fixado à perna de força, como pode ser parte integrante da perna, tendo como finalidade evitar a vibração da roda do nariz durante o táxi, pouso ou decolagem.
+
+Existem três tipos de amortecedores de vibração normalmente usados em aeronaves: (1) tipo pistão; (2) tipo palheta; e (3) características incorporadas no sistema de direção da roda do nariz de algumas aeronaves.
+
+Amortecedor de vibração tipo pistão
+
+O amortecedor de vibração do tipo pistão, mostrado na figura 9-2, consiste de dois componentes principais: (1) o conjunto de cames; e (2) o conjunto amortecedor. O amortecedor de vibração está montado em uma braçadeira na parte inferior do amortecedor da perna de força do nariz, no cilindro externo.
+
+O conjunto de cames está fixado no cilindro interno do amortecedor da perna de força, e gira com a roda do nariz. Realmente o came consiste de dois cames com função contrária, como imagem de espelho, um do outro. Ressaltos nos cames são, desse modo, colocados, para o efeito de amortecimento oferecer maior resistência a rotação, quando a roda estiver centrada.
+
+O eixo do came seguidor é uma peça fundida no formato de “ U ”, o qual incorpora um rolete que segue o ressalto do came para restringir a rotação. O braço do eixo está conectado ao eixo de operação do pistão.
+
+O conjunto amortecedor consiste em um pistão reservatório carregado por mola, para manter o fluido confinado sob constante pressão, e um operacional cilindro e pistão.
+
+Uma válvula de esfera permite o fluxo de fluido do reservatório para o cilindro, compensando a perda de algum fluido durante a operação do cilindro. Devido a presença da haste na operação do pistão, o curso de afastamento da extremidade de abastecimento fornece mais fluido do que o deslocamento no sentido dessa extremidade.
+
+Esta diferença é compensada pelo orifício do reservatório, que permite um pequeno fluxo em ambos os sentidos, entre o reservatório e o cilindro operacional.
+
+Uma marca vermelha (figura 9-2) na haste indicadora do reservatório, indica o nível de fluido no reservatório. Quando o pistão penetra no reservatório o bastante para que a marca não fique visível, o reservatório deverá ser reabastecido.
+
+O cilindro operacional aloja o pistão operacional. Um pequeno orifício na cabeça do pistão permite o fluxo do fluido de um lado do

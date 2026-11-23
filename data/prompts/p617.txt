@@ -1,0 +1,1 @@
+Elabore um plano de arquitetura para abrir um salão de beleza, abordando a escolha do local conforme a lei de zoneamento, a adequação estrutural do imóvel e a adequação das instalações elétricas e hidráulicas.

@@ -1,0 +1,407 @@
+A eficiência do extracto de folhas demargosano controlo da broca do colmo do milho Chilo partellus.
+
+Licenciatura emEnsino deAgro-Pecuária comHabilitaçãoem Extensão Rural
+
+Universidade Pedagógica
+
+1 António Júlio Munguambe
+
+A eficiência do extracto de folhas demargosano controlo da broca do colmo do milho Chilo partellus.
+
+Universidade Pedagógica
+
+Monografia Científica apresentada ao Departamento de Ciências Agro-Pecuárias, Escola Superior Técnica, Universidade Pedagógica - Delegação de Gaza, para obtenção do grau académico de Licenciatura em Ensino de Agro - Pecuária com Habilitação em Extensão Rural.
+
+Supervisor: Eng. Jorge Sobrinho Dgedge.
+
+Declaração de Honra
+
+iv
+
+Dedicatória
+
+v
+
+Agradecimentos
+
+vi
+
+Epígrafe
+
+vii
+
+Acrónimos e Abreviaturas
+
+viii
+
+Lista de figuras
+
+ix
+
+Lista de gráficos
+
+x
+
+Lista de Anexos e Apêndices
+
+xi
+
+Resumo
+
+xii
+
+I CAPITULO
+
+13
+
+1.0 INTRODUÇÃO
+
+13
+
+1.1.Problema
+
+13
+
+1.2.Justificativa
+
+14
+
+1.3.0Objectivos
+
+15
+
+1.3.1. Objectivo geral
+
+15
+
+1.3.2.Objectivos específicos
+
+15
+
+1.4. Questões científicas e hipóteses
+
+15
+
+I CAPÍTULO
+
+17
+
+2.0 REFERENCIAL TEÓRICO
+
+17
+
+2.1.0 Cultura do milho
+
+17
+
+2.1.1. Importância do milho
+
+17
+
+2.2.0 Brocas do colmo do milho
+
+18
+
+2.2.1.0 Chilo partellus
+
+18
+
+2.2.1.1.0 Ciclo de vida do Chilo partellus
+
+19
+
+2.2.1.2. Características morfológicas do Chilo partellus
+
+19
+
+2.2.1.3. Sintomas / danos do Chilo partellus
+
+20
+
+2.2.1.4. Distribuição sazonal do Chilo partellus
+
+20
+
+2.2.1.5. Importância económica do Chilo partellus
+
+21
+
+2.3.Pesticidas químicos
+
+21
+
+Índice
+
+2.4.0 Pesticidas naturais (botânicos)
+
+21
+
+2.4.1.Vantagens dos pesticidas botânicos
+
+2
+
+2.4.2. Objectivos do estudo dos pesticidas botânicos
+
+2
+
+2.4.3.Efeito dos pesticidas botânicos sobre as pragas
+
+2
+
+2.5. A planta de margosa
+
+2
+
+2.5.1. A acção insecticida da margosa......................................................................................23
+
+I CAPITULO
+
+25
+
+3.0MATERIAIS E MÉTODOS
+
+25
+
+3.1. Localização e caracterização de área de estudo
+
+25
+
+3.2.Materiais
+
+25
+
+3.3.Objecto experimental
+
+26
+
+3.4. Delineamento experimental
+
+26
+
+3.4.1.Constituição da parcela
+
+27
+
+3.5.Determinação da Amostra
+
+27
+
+3.6.0Condução do ensaio
+
+28
+
+3.6.1.Montagem do ensaio
+
+28
+
+3.6.2.Preparação dos produtos
+
+28
+
+3.6.2.1.Colecta e Preparação do extracto de folhas da margosa
+
+28
+
+3.6.3.Início de tratamentos
+
+30
+
+3.6.4.Práticas culturais
+
+31
+
+3.6.5.Sementeira
+
+31
+
+3.6.6.Quantidade de esterco bovino
+
+31
+
+3.7.0 Levantamento de dados
+
+31
+
+3.7.1.Variáveis estudadas
+
+32
+
+3.8.Análise estatística de dados
+
+32
+
+IV CAPITULO
+
+34
+
+4.0 RESULTADOS E DISCUSSÃO
+
+34
+
+4.1.Observações gerais do ensaio
+
+34
+
+4.2. Resultados e Discussão
+
+36
+
+4.2.1 Generalidades
+
+36
+
+4.2.2 Densidade de larvas de Chilo partellus
+
+37
+
+4.2.3.0 Percentagem de infestação por Chilo partellus
+
+39
+
+4.2.3.1. Percentagem de infestação por Chilo partellus aos 46 DDS
+
+39
+
+4.2.3.2. Percentagem de infestação aos 74 DDS
+
+40
+
+V CAPITULO
+
+43
+
+5.0 CONCLUSÕES E RECOMENDAÇÕES
+
+43
+
+5.1.Conclusões
+
+43
+
+5.2.Recomendações
+
+43
+
+6.0 Bibliografia
+
+45
+
+Declaração de Honra
+
+Eu, António Júlio Munguambe, portador deBilhete deIdentidaden°090101589289J, emitido a 02 Setembro de 2014, pelo Arquivo de Identificação Civil de Xai-Xai, de nacionalidade Moçambicana, declaro por minha honra que esta monografiacientíficaé resultado da minha pesquisa pessoal e das orientações do meu supervisor,feita segundo os critérios em vigor na Universidade Pedagógica. O seu conteúdo é original e todas as fontes consultadas estão devidamente mencionadas no texto e nabibliografia.
+
+Xai-Xai, aos__07__ de
+
+Junho__de 2016
+
+António Júlio Munguambe
+
+O Autor
+
+(António Júlio Munguambe) v Dedicatória
+
+Á memória dos meus queridos pais Júlio António Munguambe e Alzira Júlio Nhapulo, com quem adoraria ter compartilhado mais esta aventura intelectual
+
+Dedico.
+
+Agradecimentos
+
+Em primeiro lugar agradeço aDeusque me iluminou e tem iluminado meu caminho dia após dia;
+
+Ao dr.Ferrão Bernardo Bambo, pelo companheirismo e apoio incondicional sempre disponibilizado;
+
+Aos meus tios,Orlando MunguambeeValentina Chemane, minhaavóRocina Mazivee á minha madrastaAldaNhapulopelo apoio moral e material, carinho e confiança facultados no decorrer de todo curso e principalmente durante a realização do trabalho;
+
+À minha namoradaCrimilda Bululeofereço um agradecimento mais do que especial, por ter vivenciado comigo, pelo companheirismo durante todo cursoe pelo apoio nos momentos difíceis, todo carinho, respeito, por ter-me aturado nos momentos destress, e por tornar minha vida cada dia mais feliz;
+
+Aos meus irmãosVirgílio,Alexandre,Narciso,ErcílioeJúliaque contribuíram para os êxitos do trabalho e do curso;
+
+Aos meus colegas-amigosEusébio Chitlango,Dércio Machava,Vasco Chaúque,Odemiro Zeus,Emídio Mavie,VakuvaJosé,Emídio Da Cruz,portodos os momentos de amizade, risada e trabalho desenvolvidos ao longo dotrabalho;
+
+Atodos docentes ea todoscolegas do cursoem especial aOlga,Leila,Benjamin,Eulália, Maria,Elisa,enfim, pela constante disponibilidade e entreajuda, através das suas constantes presenças e apoiosincondicionais.
+
+A todos que directaou indirectamente,foram prestáveis para a realizaçãodotrabalho. Muito obrigado!!...
+
+A aplicação constante de produtos químicos no controlo de pragas leva auma série de problemas ambientais, saúde humana, resistência de pragas e mortalidade de inimigos naturais das pragas,alémdos altos custos de aquisição.Diante do exposto,foirealizadoum estudo com o objectivo de avaliar a eficiência da aplicação de extractode folhas de margosa
+
+(Azadirachta indica) no controlo da brocaponteadado colmo do milho (Chilo partellus) na cultura de milhono sentido de proporcionar uma alternativasustentávelno controlodesta praga, minimizandoassimos impactos negativosacima destacados.Este trabalho foi desenvolvido na Escola SuperiorTécnica,na Universidade Pedagógica? Delegação de Gaza efoi usado o Delineamento de Blocos Completamente casualizados (DBCC) comquatro (4) repetições e cinco (5) tratamentos, sendo três(3) paraoextracto de folhas de margosa (
+
+, contudo não se registou diferenças significativas entre as diferentes dosagens de extractoecipermetrina, exceptuando a dosede 130g / l. De destacar quea dose de170g / ldeextracto foi significativamente mais eficiente que as outras,considerando assim a melhor dosagem para o controlo desta praga.
+
+Palavras-chave:Azadirachta indica,Chilo partellus, Milho.
+
+1.0 INTRODUÇÃO
+
+Desde a época em que ohomem começou a praticar a agricultura, teve que enfrentar organismos que prejudicavam os seus cultivos. Esses organismos foram denominados de pragas. As pragas constituem um dos grandes problemas na agricultura mundial.Dentre as medidas de controlo usados pelos agricultores, o método químico tem sido o mais utilizado.
+
+é uma das culturas alimentares mais importantes cuja sua produção é destinada ao consumo humano e como fonte de rendimento. Em Moçambique, esta cultura é
+
+praticada principalmente pelo sector familiar (com mais de 95% da área cultivada) para a
+
+. Contudo,o mesmo autordestaca que, um dos factores que constitui maior barreira para o sucesso da cultura de milho é a incidência dapragaChilo partellusno campo de cultivo.
+
+Para o controlo desta praga, os agricultores recorrem ao uso de pesticidaquímico
+
+, a aplicação destes colocam em perigo a vida dos seres vivos e o meio ambiente não se esquecendo dos altos custos dos mesmos.Sendo assim, é de suma importância buscar alternativas que possibilitem a redução ou a substituição dos pesticidas químicos, especialmente no controlo de pragas. DARONCO
+
+(2013) afirma quea utilização de pesticidas naturais (derivados de plantas) seria uma das alternativassustentáveispois,responde satisfatoriamente os três princípios de sustentabilidade
+
+(económica, social e ambiental) preservando assim a vida e o ambiente.
+
+Portanto, o presente trabalho estudou a eficiência de um dospesticidas naturais (extracto de folha de margosa) no controlo da broca do colmo do milho (Chilo partellus) na cultura do milho como forma de proporcionarmedidas sustentáveis de controlo desta praga.
+
+1.1.Problema A produção do milho tem sido seriamente afectada, particularmente no sector familiar, devido á ocorrênciade vários factoresdentreos quais,aspragasque levamàbaixaprodutividade vem detalhara ideia anterior destacandoque dessas pragas,as brocasdo milhoda ordem lepidópterasconstituemas maiores causas dobaixorendimento do milho. Dos prejuízos causados, a broca ponteada do colmo do milho? Chilo partellus? figura como a broca mais predominante e mais destrutiva da cultura do milho na Zona Sul de Moçambique onde os agricultores podem sofrer perdas de
+
+30 a 100% (acima de 50% no sector familiar) se não houver controlo adequado, como sublinhaSIDUMO na sua obrade 2000.
+
+Entretanto, os agricultores não ficam com mãos alheias perante essa situação pois, COLIAL reafirmaque tentativas de controlaresta broca em Moçambique têm sido baseadas
+
+normalmente em uso de um pesticida químico (cipermetrina)
+
+. Portanto, na tentativa de solucionar um problema surge um novo problema,pois,segundo vários estudos efectuados como o deCELESTINO (2000); deSOARES (2010)
+
+; de
+
+; entre outros, apontam que o uso de produtos químicos para o controlo de pragas além de serem caros, são tóxicos para o Homem e o meio ambiente e ainda para os inimigos naturais das pragas. A vida dos agricultores ficaaindacomplicada porque os custos dos pesticidas ultrapassam os meios financeiros do sector familiar característico em Moçambique.Entretanto,coloca-se a seguintequestão científica:
+
+Até que ponto, o extracto de folhas demargosa (Azadirachta indica) pode ser uma alternativasustentávelno controlo da broca de colmo do milhoChilo partellus?
+
+1.2.Justificativa Actualmente, a preocupação pelas condições ambientais tem levado ao crescimento de pesquisas relacionadas aprodutos naturaiscom potencial no controlo de pragas tanto na agricultura assim como na pecuária, proporcionandoassimalternativas que minimizem os impactosnegativosdo uso dos produtos químicosao meio ambiente.
+
+diz quenão é verdadeira a afirmação de que precisamos de produtos químicos na produção agrícola para alimentar uma população crescente e faminta, entretanto, essa mensagem é propagada pela indústria de produtos químicos, que visa promover seus lucros, e não a saúde e o bem-estar das pessoas.
+
+Neste sentido, têm-se procurado alternativas económicas visando reduzir o emprego de pesticidas químicos substituindo-os por pesticidasnaturais, de baixo custo,localmente disponíveis, fáceis de preparar, menos tóxicos e menos agressivos ao homem e ao meio
+
+. Desta forma surge a planta denominada margosa (Azadirachta indica)
+
+, cujas propriedades insecticidas são conhecidas pelos pesquisadoreshá várias décadas, como alvo do estudo nestetrabalho.
+
+Assim, dada a grande importância da cultura do milho e a necessidade de reduzir o risco que a saúde humana e o meio ambiente correm, objectivou-se com o presentetrabalho,estudar a eficiência do uso do extracto de folhas da margosa para o controlo da broca de milho.
+
+Testar as diferentes dosagens doextracto de folhas demargosa nocontrolodeChilo partellus;
+
+Identificar a dose de extracto de folhas de margosa mais eficiente no controlo doChilo partellusno milho;
+
+Verificar a eficiência do extracto de margosa,comparando comcipermetrina20%EC 1ml / l sobre a densidade de larvas deChilo partellus;
+
+Comparar as doses do extractode folhas de margosa comcipermetrina 20%EC 1ml / l sobre a percentagem de infestação deChilo partellus;
+
+1.4. Questões científicas e hipóteses
+
+Queefeitostêmas diferentes dosagens de extracto de folhas de margosa no controlo doChilo partellus?
+
+H0: As diferentes dosagens de extracto de folhas de margosa reduzem significativamente a incidência dochilo partellusna cultura de milho H1: O extracto de folhas de margosa não tem nenhum efeito na incidência doChilo partellus na cultura de milho.
+
+Qual é a dose de extracto de margosa mais eficienteparacontrolo deChilo partellusna cultura de milho?
+
+H0:A dosagemmaisaltadeextractodefolhasde margosa é a mais eficiente para controlo de Chilo partellusno milho.
+
+Será que existem diferenças significativas entre o extracto de folhas de margosa e cipermetrinasobre a percentagem de infestação deChilo partellus?
+
+H0:Não existem diferenças significativas entre os dois pesticidassobre apercentagem de infestaçãodeChilo partellusna cultura de milho. H1: Os dois pesticidas diferem-sesignificativamentesobre apercentagem de infestaçãode Chilo partellusna cultura de milho.
+
+Que diferenças existem entre o extracto de folha de margosa ecipermetrinasobre a densidade de larvas deChilo partellusna cultura de milho?
+
+H0: As diferenças entre o extracto de folhas de margosa ecipermetrinanão são significativas na redução da densidade de larvas. H1:Sobre a densidade de larvas, os dois pesticidas diferem-sesignificativamente.
+
+Monocotiledonae;OrdemPolares,FamíliaPaceae, GéneroZea, EspécieZea mays. Esta cultura éprovavelmente origináriada América, tendo sido primeiramente cultivado no México.Trata se deuma planta anual, da família das gramíneas, com interesse agrícola na

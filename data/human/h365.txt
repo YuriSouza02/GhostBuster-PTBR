@@ -1,0 +1,83 @@
+Departamento de Ciências Morfológicas Departamento de Informática Aplicada
+
+Universidade Federal do Rio Grande do Sul
+
+Daniel de Moraes Branco &amp;
+
+Roberto Lodeiro Müller Medicina UFRGS - ATM 0 / 2
+
+Orientadores Sônia Maria Lauer de Garcia - Ciências Morfológicas
+
+José Valdeni de Lima - Informática Aplicada
+
+Julho de 1995
+
+INICIAÇÃO CIENTÍFICA - 1995 ", CONCEDIDO PELA UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL
+
+Apresentação
+
+Quando cursamos a cadeira de Histologia Humana I (BIO05566), em 95 / 1, observamos a dificuldade que tinham os alunos dessa cadeira no estudo extraclasse. Até esse semestre, eles tinham duas opções: ou ficavam estudando no laboratório, nos poucos horários em que estes estavam disponíveis, ou levavam as caixas de lâminas para casa, para estudar em seus próprios microscópios. Entretanto, a maioria não possuía acesso a nenhum outro microscópio que não os do laboratório.
+
+Nesse mesmo semestre, o Departamento de Ciências Morfológicas adquiriu um aparelho que permitia a visualização das lâminas em TV. Tivemos então a idéia de utilizar esse aparelho para gravar as lâminas em fitas de vídeo VHS para que os alunos pudessem estudá-las em casa, utilizando videocassete. Preparamos então as fitas, que foram distribuídas aos colegas que estavam cursando a cadeira conosco. Embora a idéia fosse boa, os resultados não foram assim tão bons devido a vários problemas que tinha esse modo de apresentação, como a perda da qualidade ao se copiar as fitas e a dificuldade de se inserir legendas nas imagens.
+
+Como recebemos todo o apoio do Departamento, e principalmente da professora Sônia Maria Lauer de Garcia, para continuar desenvolvendo nossa idéia, resolvemos investir em um projeto mais elaborado, que pudesse ser utilizado pelas próximas turmas a cursar a cadeira de Histologia Humana. Procuramos então a orientação do Instituto de Informática da UFRGS, onde o professor Ricardo Reis nos aconselhou a utilizar diretamente o computador para realização do trabalho, deixando de lado a idéia do vídeo. Passamos a contar então com a orientação do professor José Valdeni de Lima, também do Instituto de Informática, que começou a nos dar o suporte técnico para a realização deste programa. Este atlas é, portanto, fruto do esforço conjunto do Instituto de Biociências e do Instituto de Informática da UFRGS, e deve servir de estímulo a novos trabalhos que unam os diversos institutos e departamentos da Universidade.
+
+No Atlas, estão contidas as imagens da maior parte das lâminas estudadas em aula, assim como textos explicativos sobre os elementos nelas evidenciados. Por ter sido elaborado com o objetivo de ajudar os alunos da cadeira de Histologia Humana I do Curso de Medicina, a apresentação das lâminas neste programa segue a mesma ordem das caixas de lâminas por eles utilizadas. Entretanto, o Atlas também pode ser muito útil aos alunos de outras cadeiras (e até de outros cursos) que abordem tópicos semelhantes. Além disso, é uma boa fonte de consulta para profissionais que desejem rever os conceitos básicos de Histologia.
+
+O Atlas é um programa em hipertexto (HTML +), que permite ao usuário fácil acesso à informação. O hipertexto permite uma leitura interativa do conteúdo apresentado. Difere de um texto normal (que é seqüencial) por elementos (palavras ou expressões) que aparecem grifados e que, ao serem selecionados, remetem o leitor a um outro texto com informações mais detalhadas sobre o elemento selecionado. Esse sistema proporciona uma leitura dinâmica e ágil, orientando o leitor a achar a informação desejada. Além disso, esse modelo de apresentação é compatível com os leitores de W disponíveis na Internet, podendo assim ser consultado de qualquer parte do planeta que esteja ligada à Rede. Para os que possuem acesso à Internet (de preferência, gráfico, para a visualização das lâminas), o Atlas pode ser encontrado, via W, na URL http://tucano.inf.ufrgs.br/~branco/atlas.html do Instituto de Informática da UFRGS. Para melhor visualização do Atlas, recomendamos a utilização de um browser equivalente ou superior ao Netscape 1.1N.
+
+O Atlas foi elaborado para ser visualizado em monitores de 16 milhões de cores. Para isso é necessário um monitor SVGA-color e uma placa de vídeo de no mínimo 1 Mbyte e que trabalhe com 16 milhões de cores. Como muitos ainda não possuem tais equipamentos, foi elaborada uma versão com fotos de 256 cores (com qualidade inferior às de 16 milhões de cores) para ser vista em monitores VGA. Nesse caso, para se obter uma qualidade um pouco melhor, existe a possibilidade de utilizar um viewer externo de telas GIF chamado Lview, o qual é acessado automaticamente clicando-se com mouse sobre a foto. Esse procedimeto, entretanto, não é necessário quando a versão utilizada é para equipamentos de 16 milhões de cores.
+
+As lâminas utilizadas na elaboração do Atlas foram confeccionadas no Laboratório de Histologia do Instituto de Biociências da UFRGS.
+
+A digitalização das lâminas foi feita na Unidade de Citologia do Hospital de
+
+Clínicas de Porto Alegre, chefiada pelo Dr. João Carlos Prolla. Para tanto, utilizamos uma placa digitalizadora acoplada a uma câmera de vídeo, que por sua vez, é ligada ao microscópio. Com isso, obtivemos as imagens diretamente do microscópio, sem ter precisado recorrer ao processo de tirar fotos e digitalizar posteriormente, o que reduz a perda de qualidade inerente aos processos analógicos.
+
+Esperamos, com nosso trabalho, colaborar para a melhoria da qualidade de ensino, utilizando recursos já disponíveis na própria UFRGS e que precisam apenas ser conhecidos e divulgados para que, cada vez mais, os diversos setores da Universidade possam trabalhar em conjunto, em benefício de todos. Sugestões e colaborações serão muito bem-vindas. Você pode enviar seus comentários a qualquer um dos autores, ou, se você acessa a Internet, também pode nos mandar um mail.
+
+Ainda gostaríamos de salientar que o Atlas visa apenas facilitar o acesso ao conhecimento básico de Histologia, sendo os textos bastante superficiais, pois foram elaborados por nós logo após termos terminado da cadeira de Histologia Humana I. Além disso, procuramos apresentar aqui apenas o conhecimento transmitido a nós por nossos professores, Galba de Moraes e Augusto Regius Coelho Timm, sem fazer consultas muito aprofundadas em livros, protegendo, assim, os direitos autorais dos autores. Portanto, o Atlas não substitui de forma alguma os livros, que trazem o assunto de modo muito mais aprofundado. Para um estudo mais aprofundado, aconselhamos os livros listados na bibliografia.
+
+Embora também possa ser utilizado em sala de aula, o Atlas jamais deve ser utilizado pelos alunos como forma de substituir os professores, pois estes possuem o conhecimento atualizado e a didática necessária ao bom aprendizado.
+
+Para obter uma cópia do Atlas, contatar o Departamento de Ciências Morfológicas, da UFRGS, ou procurar diretamente por:
+
+Daniel de Moraes BrancoRoberto Lodeiro Müller
+
+Porto Alegre - RSPorto Alegre - RS
+
+Internet: Internet: branco@vortex.ufrgs.br rlmuller@vortex.ufrgs.br
+
+Porto Alegre, julho de 1995.
+
+Daniel Branco Roberto Lodeiro Müller
+
+Créditos
+
+Este atlas foi elaborado por Daniel de Moraes Branco e Roberto Lodeiro
+
+Müller, acadêmicos da Faculdade de Medicina da Universidade Federal do Rio Grande do Sul.
+
+Como orientadora e supervisora do conteúdo teórico do trabalho, participou a professora Sônia Maria Lauer de Garcia, chefe do Departamento de Ciências
+
+Morfológicas do Instituto de Biociências da Universidade Federal do Rio Grande do Sul.
+
+Como orientador e supervisor técnico para programação de hipertexto em HTML, participou o professor José Valdeni de Lima, do Departamento de Informática Aplicada do Instituto de Informática da Universidade Federal do Rio Grande Sul.
+
+Agradecimentos
+
+• Ao professor Ricardo Reis, do Grupo de Microeletrônica do Instituto de
+
+Informática da Universidade Federal do Rio Grande do Sul e presidente da Sociedade Brasileira de Computação, por todo o apoio que nos deu desde o início do desenvolvimento deste atlas.
+
+• Ao Dr. João Carlos Prolla, chefe da Unidade de Citologia do Hospital de
+
+Clínicas de Porto Alegre, por permitir que as lâminas fossem digitalizadas neste laboratório.
+
+• Ao Carlos Augusto Borba Meyer Normann, pela ajuda na seleção das melhores lâminas.
+
+• Ao Luís Fernando Kern, que nos ajudou com os equipamentos de vídeo do Departamento de Ciências Morfológicas.
+
+• À Dona Marina, do Departamento de Ciências Morfológicas do Instituto de
+
+Biociências da Universidade Federal do Rio Grande do Sul, que nos ajudou sempre que foi preciso, quebrando os galhos que apareciam.

@@ -1,0 +1,1 @@
+Disserte sobre a relevância dos modelos de programação linear e de redes na pesquisa operacional, destacando métodos como o simplex e suas aplicações históricas.

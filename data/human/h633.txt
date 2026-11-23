@@ -1,0 +1,71 @@
+sábado, 11 de fevereiro de 2012
+
+Supressão de Defesas - Missões SEAD #
+
+Todos os alvos de alto valor, são hoje inevitavelmente protegidos por mortíferas redes antiaéreas compostas em sua última instância, depois de vencida a aviação de caça, por mísseis e canhões com pontaria endereçada por radar e ponto de impacto determinado por computadores balísticos. Neutralizar estes sistemas a fim de permitir que as unidades de bombardeio possam executar suas missões em segurança é o objeto das missões de supressão de defesas, vital na guerra aérea moderna.
+
+Aviões de combate são meios valiosos e tendem a ser preservados ao máximo, razão pela qual suas rotas de vôo devem ser o mais seguras possível. Além de preservar o valor desta aviação, as missões SEAD (Suppression of Enemy Air Defences - Neutralização de Defesas Antiaéreas Inimigas) constituem peça fundamental da própria missão de bombardeio, pois se não forem eficazes o próprio bombardeio poderá ser frustrado.
+
+Os sistemas de defesa anti-aérea (IADS - Integrated Air-Defense System) são a segunda arma de defesa de uma nação ou força armada, só precedidas pela aviação de caça e interceptação. O coração destes sistemas são os seus radares de direção de tiro, os quais são alertados da aproximação de seus alvos pelos radares de vigilância de área e alerta antecipado.
+
+Não menos importantes são seus centros de comando e controle, baterias de tiro, redes de comunicações e apoio logístico - notadamente as fontes de energia; porém neutralizar a operacionalidade daqueles, são a forma mais usual de se executar esta modalidade de missão aérea, sem os quais as armas propriamente ditas ficam virtualmente " cegas ". Destruir um radar de vigilância de área faz com que as baterias tenham que ligar seus radares para busca, tornando-se vulneráveis a mísseis ARM.
+
+Estas missões nasceram com o advento de seu alvo, o radar. Já na II Guerra Mundial os bombardeiros alemães foram os primeiros a enfrentar o sistema de alerta britânico, e as primeiras missões anti-radar foram desencadeadas. Rapidamente foram conseguidos avanços nos meios de guerra eletrônica e não demorou muito para que as primeiras missões de destruição fossem desencadeadas. O desenvolvimento continuou durante a Guerra da Coréia, mas foi no Vietnam com o aparecimento do SAM SA-2 Guideline que as missões SEAD alcançaram sua maioridade.
+
+Os Alvos
+
+Como já foi dito anteriormente os alvos das missões SEAD são os radares de alerta antecipado da defesa aérea e os diretores de tiro de SAMs e canhões AAé. A finalidade destas missões não é destruir os radares e sim impedir que o inimigo use seus meios anti-aéreos de forma eficaz, ainda que na maioria das missões a destruição seja o resultado final, o que é desejável pois impede seu uso futuro.
+
+Para que sejam combatidos com eficácia é necessário que os sistemas anti-aéreos sejam conhecidos, e este reconhecimento é freqüentemente efetuado em tempos de paz através de ações de EW estratégica que registram os diversos parâmetros de operação destes sistemas. Em tempos de guerra as ações de busca de alvos desta natureza são intensificadas com prioridade a localização e presença destes, uma vez que seus parâmetros quase sempre são bem conhecidos, a exceção daquelas que constituírem " novidades ".
+
+É virtualmente impossível desdobrar defesas eficazes em todos os locais que se façam necessárias, de forma que seu número e poderio será diretamente proporcional a importância do alvo que defendem. Montar este mapa é a primeira tarefa dos envolvidos no combate SEAD. Se o defensor tentar cobrir tudo com defesas anti-aéreas, fatalmente as tornará rarefeitas favorecendo o atacante que pode concentrar seus meios.
+
+São dispostas geralmente de forma escalonada, de forma a proporcionar a absorção gradual da ameaça com engajamentos múltiplos evitando a saturação do sistema. Este dispositivo também permite alerta antecipado às defesas posicionadas mais a retaguarda, dando-lhes tempo de reação. Estão desdobradas nas prováveis rotas de ataque, geralmente não cobrem todos os flancos e são limitadas em número. Outras contramedidas a SEAD são aumentar a mobilidade dos sistemas, conectar radares em rede, utilizar-se de detecção passiva e emitir apenas em períodos muito curtos
+
+As baterias SAM de longo alcance geralmente defendem alvos de valor estratégico e imóveis como postos de comando de alto escalão, radares de vigilância, refinarias, usinas de força, fábricas, bases aéreas, portos e áreas de desdobramento logístico. Esta muitas vezes são defendidas por baterias de canhões. Os sistemas táticos defendem concentrações de tropas, pontos de tráfego de grande valor, baterias costeiras e outros alvos de médio valor; e são dispostos em locais mais elevados.
+
+Os sistemas de bombardeio SEAD geralmente contam com recursos informatizados com a maioria dos sistemas memorizados, provenientes tanto das ações de tempo de paz que priorizam " envelopes de operação ", como àquelas efetuadas durante a campanha que priorizam presença e localização. Num campo de batalha típico, muitos dispositivos anti-aéreos operam simultaneamente, tanto amigos quanto inimigos, e cabe a estes sistemas subsidiar o operador de guerra eletrônica na escolha daqueles que constituem as maiores ameaças, bem como evitar de atingir sistemas amigos.
+
+As Armas
+
+Para se neutralizar um radar é necessário que a aviação de ataque coloque um petardo qualquer, que não necessita ter uma potência muito grande, próximo o bastante do radar alvo a fim de pô-lo fora de ação. Estes petardos podem ser bombas convencionais, dirigidas ou mísseis de emprego especializado. Estes últimos são engenhos de guiagem passiva, e como o próprio nome diz, eles buscam a radiação emitida pelos seus alvos. Apesar de seguirem um conceito simples, são poucos os modelos produzidos até hoje e os mais famosos são os HARM, Shirke e Standard norte-americanos; Os Martel, ARMAT e ALARM europeus e alguns modelos russos como o AS-6 e AS-12. São engenhos especialistas concebidos especialmente para este tipo de missão.
+
+O uso de bombas não é aconselhável devido a necessidade de aproximação do atacante, e é usado como recurso extremo. Os ARMs devem ser projéteis muito rápidos devido a possibilidade do defensor desligar o radar, o que desorientaria o míssil. A capacidade de " lembrar " a posição do alvo é útil nestas situações. Outra característica destas armas é o longo alcance, a fim de não expor a aeronave lançadora através do disparo além do alcance das armas inimigas. Tecnologias como o data-link e os UAV são muito interessantes nestas missões, pois proporcionam troca de dados em tempo real com tempo de reação reduzido e baixa vulnerabilidade para os pilotos.
+
+A neutralização de sistemas anti-aéreos valendo-se apenas de interferidores eletrônicos também é possível e dependem das características dos equipamentos empregados. O uso desta técnica não impede que os radares sejam usados posteriormente.
+
+Executando a missão
+
+O perfil de uma missões SEAD difere de uma força a outra, de acordo com as doutrinas específicas de cada uma. No entanto, pode-se descrever um roteiro genérico que adaptados as especificidades de cada força, descreve de uma forma bem sintética como estas missões são executadas:
+
+Os elementos de tiro:
+
+Para que possam ser disparadas, as armas antiaéreas devem ser alimentadas com os chamados elementos de tiro, ou seja, uma deriva e uma elevação. Devido a fugacidade de seus alvos, um projétil antiaéreo deverá " adivinhar " em que local do espaço aéreo seu alvo estará quando ele lá chegar, ou no caso dos mísseis ser capaz de corrigir sua trajetória de acordo com o deslocamento e as manobras daquele.
+
+Tais elementos são determinados baseados em dados como distância, altura, velocidade e trajetória do alvo obtidos por radares de direção de tiro. Estes " dados brutos " são processados por um computador balístico que os transforma nos elementos de tiro, os quais são fornecidos para as armas propriamente ditas " fazerem fogo " de forma eficaz. Toda esta operação transcorre em frações de segundo.
+
+Alvos primários:
+
+O objetivo específico de uma missão de supressão de defesas é atingir estes radares diretores, sem os quais as antiaéreas deixam de ser eficientes, ficando literalmente " cegas " e atirando a esmo.
+
+Como toda missão militar as SEAD começam com as incursões de reconhecimento, neste caso com aeronaves especializadas em EW a fim de identificar equipamentos e determinar localizações, de forma que um plano de ataque eficiente possa ser montado.
+
+Localizando o alvo:
+
+Para atingir estes radares usam-se os chamados mísseis anti-radar, projéteis que são guiados pela radiação emitida pelo próprio radar-alvo. É importante que o radar esteja ligado para orientar o míssil. Estes normalmente ficam desligados evitando denunciar sua posição ao inimigo, sendo ligados por breves instantes e novamente desligados.
+
+Ao serem alertados pelo radar de vigilância da aproximação de aeronaves, os artilheiros ligam seus radares, colocando-se em condições de disparo. Neste momento a aeronave fica extremamente vulnerável, razão pela qual deve-se usar uma aeronave-isca (normalmente uma não tripulada), capaz de simular eletronicamente as aeronaves esperadas pelos artilheiros. Se estes desconfiarem do engodo desligarão imediatamente os radares-diretores, frustrando a manobra. A aeronave pode usar defesas próprias como contramedidas eletrônicas (CME), chaffs e flares como última instância de defesa. A forma ideal de neutralizar os alvos deve ser primeiramente por todos os meios de ECM de longa alcance e ARM. Uma outra maneira de diminuir o tempo de reação é lançar um ARM contra áreas suspeitas a frente da força de ataque.
+
+Engajando o radar-alvo:
+
+Uma segunda aeronave armada com o míssil anti-radar, voa no alcance da posição do radar-alvo, a baixa altura protegida pelo terreno. A manobra deverá ser coordenada por um posto de comando, geralmente um AWACS, que chamará o bombardeiro no momento em que a primeira aeronave começar a ser rastreada pelo radar-diretor. Esta eleva-se de sua proteção expondo seus sensores. Se estes detectarem o radar inicia-se o ataque, caso contrário volta para a proteção reiniciando o procedimento.
+
+Disparando a arma anti-radiação:
+
+Uma vez detectado o radar, o bombardeiro desce para elevar-se novamente de uma posição inesperada, quando dispara seu míssil. Este, guiado pela radiação do radar-alvo, dirige-se a ele. O bombardeiro sai " costurando o ar " para evitar contra-ataque e retorna a posição protegida.
+
+Concluindo a missão:
+
+Uma vez atingido o radar-alvo, o posto de comando aciona outros bombardeiros armados com bombas convencionais ou mísseis ar-superfície para destruírem as armas propriamente ditas, liberando a área para outras aeronaves operarem em segurança.
+
+Ser for necessário caças de superioridade aérea devem dar cobertura a operação, neutralizando ameaças aéreas. Outras aeronaves como as de guerra eletrônica poderão dar apoio especializado.

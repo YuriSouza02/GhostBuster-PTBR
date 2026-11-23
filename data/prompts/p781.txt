@@ -1,0 +1,1 @@
+Analise as causas e as estratégias de mitigação das falhas prematuras em motores de indução de média tensão, enfatizando melhorias nos testes de fábrica, no procedimento de string‑test e nas práticas de preservação, comissionamento e manutenção.

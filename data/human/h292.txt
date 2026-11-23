@@ -1,0 +1,73 @@
+O termo recém-nascido(RN)consiste no período que se estende desde o nascimento até o 28º diade vida, após esse período(e até 1 ano de vida),passa a ser chamado de lactente. Apesar do recém-nascido compreender um pequeno período (28 dias), constitui um grupo heterogêneo, tendo assim a necessidade de classificá-lopara que seja necessáriaa identificação das situações de risco.
+
+QUANTO A IDADE GESTACIONAL Os recém-nascidos podem ser classificados quanto à idade gestacionalem:
+
+Essa classificação é de extrema importância para a avaliação semiológica do RN, principalmente no que diz respeito ao seu prognóstico, como exemplo:recém-nascidos pesando 1,4 kg a termo, tem melhor prognóstico do que um RN na mesma faixa de peso, pré-termo.
+
+Atualmente considera-se que RN com peso menor que 2500g, independente de sua idade gestacional, é considerado um RN de baixo peso.
+
+Além dessa classificação descrita, existe outra de grande importância e que deve ser conhecida pelo médico neonatologista.Ela avalia a relação do peso com idade gestacional (IG). Dessa forma temos:
+
+Pequenos para IG (PIG): RN que apresenta peso ao nascer abaixo do percentil 10 na curva de crescimento intra-uternio.
+
+Adequadopara IG (AIG): situado entre os percentis 10 e 90 na curva de crescimento intra-uterino.
+
+Grandes para IG (GIG): superior ao percentil 90na curva de crescimento intra-uterino.
+
+Assim os recém-nascidos a termo, pré-termo e pós-termo, podem ser pequenos, apropriados e grandes para idade gestacional. Com isso matematicamente os recém-nascidos podem ser classificados de 9 formas, de acordo com as classificações propostas.
+
+Sabe-se que a medicina não é uma ciência exata, muito pelo contrário, existem diversas condições fisiológicas, patológicas, nutricionais, que podem determinar variações na idade gestacional do feto e tamanho. Com isso a maioria das classificações trabalha com faixas de normalidade, e não com um valor absoluto, em neonatologia, não é diferente, uma vez que a relação peso / IG é dada em percentil. Por isso foi feita uma tabela padrão, que é utilizada em todo o mundo, embora sofra algumas modificações devido a questões raciais, étnicas entre outras especificas de cada país.
+
+A interpretação da curva de crescimento intra-uterino, fundamental para a classificação do RN,é feita da seguinte forma: Tomaremos como exemplo um RN nascidocom 35 semanas (prétermo), pesando 2kg. De acordo com a curva de crescimento intra-uterino o mesmo apresenta um tamanho apropriado. Entretanto,outro RN com IG 39 semanas, com o mesmo peso, é considerado pequenopara IG.
+
+Por isso é importante salientar que um RN pode-se apresentar a termo com baixo peso e pequenos para idade gestacional.
+
+Sobre esse aspecto é importante saber que o crescimento fetal ocorre principalmente devido a fatores genéticos, entretanto pode sofrer influência de condições patológicas, como é o caso da
+
+Arlindo Ugulino Netto; Yuri Leite Eloy – NEONATOLOGIA – MEDICINA P7 – 2010.2 hipertensão arterial, que gera uma vasoconstricção dos vasos uterinos, e com isso, determina um baixo fluxo de nutrientes e O2para o feto, e mesmo que seja a termo, apresentará um baixo peso. Entre outros fatores podem ser a toxoplasmose congênita e rubéola, que interferem fortemente no desenvolvimento do RN, além da nutrição materna, que desempenha um papel fundamental para o crescimento normal do RN.
+
+Antes de iniciarmos o estudo semiológico propriamente dito do RN é importante ter conhecimento sobre algumas peculiaridades, tais como:
+
+Distribuição de água corpórea: quanto a este aspecto deve-se saber que quanto menor por o indivíduo,mais água corporal ele possui.Dessa forma, um feto de 16 semanasapresentacerca de 93% do seu peso representado por água. No RN a termo esse valor está em torno de 75%, já no adulto corresponde a 5% do peso. Com isso durante a realização de infusão de líquidos nos RN deve-se levar em consideração esses aspectos. Outra consideração importante sobre a distribuição de água, é que nos adultos, grande parte da água (2 / 3) está contida no compartimento intracelular e 1 / 3 no extracelular. Em contrapartida no feto e recém-nascido o espaço extracelular é o compartimento que possui mais água. Com o crescimento,ocorre uma contração desse espaço, que vai perdendo água, e em torno do 10º dia, o espaço intracelular passa a ser dominante.
+
+Perda de peso ao nascer: é normal o registro de perda de peso nos primeiros 10 dias de nascimento, fato este que está associado principalmente à incapacidade fisiológica do RN em se alimentar (amamentação) e, além disso, ocorre uma perda do excesso de água descrito anteriormente. Com isso esse RN recupera o peso a partir do 10º dia.Quando prematuro,inicia a recuperação em torno de 15 dias.
+
+Imaturidade do Sistema Renal: nos RN a taxa de filtração glomerular é menor quando comparadacom crianças maiores e adultas. Sendo necessária uma atenção especial na infusão de líquidos e bicarbonato de glicose. Por isso,frequentemente, osRN podem apresentar glicosúria, devido a não absorção de bicarbonato infundido. Além disso, a filtração glomerular desempenha um papel importante sobre a vida média do fármaco na circulação sanguínea. Um exemplo são osantibióticos que nos RN são administrados em intervalos maiores, por permanecer maior tempo na circulação sanguínea, os aminoglicosídeos, por exemplo, em RN são administrados em intervalos de 36 horas.
+
+Limitações do Aparelho digestivo: a começar pela limitação da capacidade gástrica e deficiência transitória de lactase. A deficiência de lactase pode levar nas primeiras semanas uma hiperdefecação, com presença de fezes líquidas, amarelo-ouro, explosivas e ácidas, devido a um reflexo gastrocólico exacerbado.Entretanto,essas condições são extremamente normais para um RN. Após um determinado tempo, em que as condições absortivas do RN já estão mais amadurecidas, o leite materno é bem absorvido, e com isso o RN pode ficar 2 a 3 dias sem evacuar, ou até mesmo 1semana,sendo está uma condição normal(a não ser que haja uma distensão abdominal importante).Essas informações são importantes para que não sejam cometidas iatrogenias.
+
+Sistema Cardiorrespiratório:
+
+Limitações do Sistema Imune: sabe-se que a primeira barreira física contra a entrada de microorganismos patogênicos é a pele. Essa nos RN se apresenta fina, podendo ser facilmente penetrado por bactérias. Além disso, apresenta uma deficiência de imunoglobulinas (IgM e IgA). Entretanto a IgG apresenta-se normal ou elevada, pois por ser de baixo peso molecular,tem a capacidade de atravessar a barreira placentária, conferindo uma proteção adicional ao feto.
+
+Sistema Endócrino: nos RN prematuros podem desenvolver um quadro de hipotireoidismo transitório.
+
+Constitui uma etapa imprescindível à avaliação do RN. A partir dos dados obtidos através de uma anamnese criteriosa, elabora-se sua história clínica, identificando-se os fatores de risco, seja nos antecedentes familiares e maternos, seja na história da gestação, do parto e do nascimento. Na evolução pós-natal, informações indispensáveis, complementadas com um exame físico cuidadoso, vão ensejar a formulação do diagnóstico clínico ou das hipóteses diagnósticas.
+
+Consiste em uma etapa de extrema importância. Considera-se que ela corresponda a cerca de 50 a 80% da avaliação semiológica do RN, quando relacionada à importância clínica. Através dela é possível o estabelecimento de uma relação médico-paciente adequada, principalmente na ocasião, ou seja, mãe e filho.
+
+Além disso, é através da anamnese que se pode pensar nas principais hipóteses diagnósticas, levantadas a partir da história clínica da gestante, antecedentes fisiológicos, patológicos, ginecológicos, obstétricos, intercorrências durante a gravidez, entre outras que fornecem informações importantes para o diagnóstico clínico.
+
+Assim os principais fatores que devem ser considerados nas pacientes s o:
+
+Condições da Mãe: pacientes jovens, no in cio da puberdade, configuram uma gesta o de alto risco, com hist ria de promiscuidade, DST. O contr rio tamb m v lido:mulheres pr ximas a menopausa, em faixa de 40 a 45 anos, tamb m estabelece gravidez de risco, principalmente para ocorr ncia de cromossopatias, especialmente a s ndrome de Down.
+
+Procedência e Estado sócio-Cultural: avalia as condi es em que a paciente est exposta, principalmente, a presen a de reas com doen as end micas, condi es de moradia.
+
+Antecedentes oFamiliares:doen as heredit rias (metab licas, hematol gicas, mucoviscosidade, ECT) e infectocontagiosas ativas. oMaternos: avaliar se a m e portadora de alguma patologia que pode ter repercuss es no concepto.
+
+Entre as principais temos: diabetes, cardiopatias, presen a de doen as infecto-contagiosas como tuberculose, DST, hipertens o arterial, nefropatias, colagenoses, uso de medicamentos, drogas, lcool, tabagismo.
+
+Ap s o nascimento detecta-se que o RN encontra-se est vel hemodinamicamente, com aus ncia de sinais e sintomas que indiquem uma assist ncia mais invasiva. Com isso pode-se seguir com a realiza o do exame f sico adequado.Caso contr rio, devemos proceder com os passos de reanima o do RN.
+
+Uma das primeiras medidas a serem tomadas pelo neonatologista ainda na sala de parto identifica o do RN, e posteriormente realizar o primeiro contato do feto com a m e, incentivando a amamenta onos primeiros 30 minutos. Depois disso, segue-se com os dados antropom tricos (1) pesagem, (2) descrição dos perímetros cefálico, torácico e abdominal, al m da ausculta cardíaca e respiratória.
+
+Um exame f sico detalhado deve ser realizado nas primeiras 12 a 24 horas de vida. Lavar previamente as m os e realiz - lo com o RN despido, tendo-se o cuidado com ahipotermia.
+
+Consiste em uma etapa do exame em que se observa o comportamento do RN, sendo uma das etapas mais importantes, pois d informa es globais de muito interesse. Assim entre os principais aspectos que devem ser investigados nessa etapa da avalia o cl nica:
+
+Avaliar choro:os RN normais apresentam um choro vigoroso eforte,diferentemente do RN prematuro. Al m disso, os RN a termo que, quando estimulados (toque, mudan a de posi o) n o choram ou se mostram pouco responsivos, n o s o considerados normais. H ainda o choro patol gico como na “ s ndrome do miado do gato ” (Cri-Du-Chat), que se assemelha ao miado de um gato, choro mon tono e agudo.
+
+Atividade Espontânea: o RN a termo movimenta-se ativamente, medida que se retiram suas roupas e cobertas.Letargia e hipoatividade constituem motivo de preocupa o.
+
+Postura: o RN normal, a termo, geralmente apresenta uma postura sim trica e semelhante postura fetal (flex o dos membros inferiores e superiores, cabe a e tronco), podendo, se assim trica, estar relacionada a trauma com les o neurol gica perif rica.

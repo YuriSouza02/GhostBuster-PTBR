@@ -1,0 +1,1 @@
+Analise como o programa FTOOL, ao integrar modelagem, análise rápida e visualização de resultados, pode melhorar o ensino do comportamento estrutural de pórticos planos e motivar o aprendizado simultâneo dos métodos de análise.

@@ -1,0 +1,69 @@
+CAPA: É a representação em arame de aço de um modelo de conformação estatística da molécula de polietileno de peso molecular aproximado 2.800
+
+A Lei de Direito Autoral
+
+(Lei n9.610 de 19/2/98) no Título VII, Capítulo I1 diz
+
+- Das Sanções Civis:
+
+Art. 102 O titular cuja obra seja fraudulentamente reproduzida, divulgada ou de qualquer forma utilizada, poderá requerer a apreensão dos exemplares reproduzidos ou a suspensão da divulgação, sem prejuízo da indenização cabível.
+
+Art. 103 Quem editar obra literária, artística ou científica, sem autorização do titular, perderá para este os exemplares que se apreenderem e pagar-lhe-á o preço dos que tiver vendido.
+
+Parágrafo único. Não se conhecendo o número de exemplares que constituem a edição fraudulenta, pagará o transgressor o valor de três mil exemplares, além dos apreendidos.
+
+Art. 104 Quem vender, expuser a venda, ocultar, adquirir, distribuir, tiver em depósito ou utilizar obra ou fonograma reproduzidos com fraude, com a finalidade de vender, obter ganho, vantagem, pro - veito, lucro direto ou indireto, para si ou para outrem, será so - lidariamente responsável com o contrafator, nos termos dos artigos precedentes, respondendo como contrafatores o importador e o distribuidor em caso de reprodução no exterior.
+
+ELOISA BIASOTTO MANO Professor Emérito
+
+LU~S CLÁUDIO MENDES Pesquisador, D.Sc.
+
+Instituto de Macromoléculas Professora Eloisa Mano Universidade Federal do Rio de Janeiro
+
+O presente trabalho se destina aos estudantes que, pela primeira vez, vão se deparar com o tema de Polímeros. Este assunto foi introduzido no currículo dos profissionais dos Cursos de Química Industrial e Engenharia Química da Universidade Federal do Rio de Janeiro desde 1962, na ocasião em que, como novo Professor Catedrático da Cadeira de Química Orgânica 1, incluí o capítulo de Polímeros na sua programação.
+
+É uma visão panorâmica e sua apresentação veio evoluindo até atingir o estágio que ora é publicado sob a forma de livro. O objetivo principal é tornar o assunto interessante e o jargão polimérico, familiar àqueles profissionais. O aprofundamento em cada um dos tópicos desta obra é encontrado nos cursos de pós-graduação (Mestrado e Doutorado, Especialização e Aperfeiçoamento) em Ciência e Tecnologia de Polímeros, oferecidos pelo Instituto de Macromoléculas da Universidade Federal do Rio de Janeiro.
+
+A publicação deste livro foi possível graças à participação eficiente e desinteressada de meus colaboradores e amigos, especialmente Josemar Mendes Gaspary, Hélio Jorge Figueiredo, Marcos Lopes Dias, Luís Cláudio Mendes, Paulo Guimarães e Hilda Feíiows Garcia. A Autora apresenta também seus agradecimentos aos engenheiros químicos Luiz Carlos Cunha Lima, Amilcar Pereira da Silva e Douglas Chicrala deAbreu,pela colaboração prestada na obtenção de dados industriais atualizados, e a Estireno do Nordeste (EDNSA), através de seu Diretor Superintendente, engenheiro Normélio da Costa Moura, que viabilizou a publicação. Representa uma homenagem de gratidão da Autora ao ilustre Professor CARL S. MARVEL, da Universidade deArizona, EUA, que,ainda ativo em pesquisas,acaba de completar seus 90 anos de vida laboriosa e profícua, e a quem deve a Autora a orientação no início de sua carreira.
+
+Rio de Janeiro, 25 de março de 1985 Eloisa Biasotto Mano
+
+Professor Carl S. Marvel
+
+Universidade de Arizona (EUA)
+
+Pioneiro em Química de Polímeros * 1894 - 1 1988
+
+Diante da grande aceitação deste livro, e levando em conta a experiência acumulada em uma década, decidiu-se preparar uma 2: edição, ampliando alguns tópicos e incluindo novos assuntos de interesse geral. Procurou-se manter primordialmente o caráter didático da obra, que visa atender àqueles que,pela primeira vez,se interessam pelo fascinante tema dos Polímeros. Como anteriormente, trata-se de oferecer informações ao estudante, industrial ou profissional de áreas afins, que procura a fácil compreensão em superfície, sem buscar profundidade em tópicos específicos. Para isso, procurou-se o apoio de um co-autor, envolvido tanto no ensino quanto em atividades de caráter industrial no campo de Polímeros.
+
+Espera-se que as modificações introduzidas, tanto na redistribuição dos temas quanto na apresentação gráfica, encontrem receptividade por parte da vasta legião de profissionais que contribuem para o desenvolvimento científico-tecnológico do País.
+
+OsAutores expressam seu agradecimento a todos aqueles que, de uma forma ou de outra, colaboraram para que fosse possível completar este trabalho, especialmente o estudante André Luiz Carneiro Simões, que participou da digitação de textos, com competência e dedicação.
+
+Os polímeros na composição de tintas industriais 130 Os polímeros na composição de alimentos industriais 145 Os polímeros na composição de cosméticos industriais 158 Processos industriais de preparação dos principais monômeros i64 Índice de Assuntos 172
+
+Índice de Polímeros Industriais 185 Vocabulário Inglês-Português 187
+
+Figura 1 Diversas representações para o polietileno linear (a) Modelo de macromolécula completa, com peso molecular aproximado de 30.0 (b) Modelos atômicos de Stuart (c) Fórmula molecular de um trecho da macromolécula 2
+
+Figura 13 Estrutura macromolecular segundo o modelo da cadeia dobrada (a) Segmento do polímero representado com os modelos atômicos de Stuart (b) Segmento de polímero representado com um cordão dobrado 36
+
+Figura 14 Mecanismo de iniciação em poliadição através de calor 4 1
+
+Figura 15 Mecanismo de iniciação em poliadição através de radiação ultravioleta 41
+
+Figura 27 Mecanismo de terminação em poliadição iniciada através de ânion
+
+Figura 28 Mecanismo de terminação em poliadição iniciada através de sistema catalítico de Ziegler-Natta
+
+Figura 29 Inibição e retardamento em poliadição através de radical livre Figura 30 Representação esquemática da moldagem através de vazamento Figura 3 1 Representação esquemática da moldagem através de fiação por fusão
+
+Figura 32 Representação esquemática da moldagem através de compressão Figura 3 Representação esquemática da moldagem através de injeção
+
+Figura 34 Representação esquemática da moldagem através de calandragem
+
+Cadeias macromoleculares em homopolímeros e copolímeros Classificação de poíímeros Monôrneros olefmicos mais importantes Monômeros di-hidroxilados mais importantes Monôrneros epoxídicos mais importantes Monômeros aminados mais importantes Monôrneros monocarbonilados mais importantes Monômeros dicarbonilados mais importantes Monômeros arninocarbonilados mais importantes Monômeros isocianatos mais importantes Monômeros aromáticos mais importantes Pesos moleculares típicos de polímeros naturais Pesos moleculares típicos de polímeros sintéticos Processos de determinação de pesos moleculares em polímeros Características dos processos de polimerização Principais regiões do espectro eletromagnético das radiações solares Tipos de iniciação na polirnerização por adição Técnicas de polimerização em meio homogêneo Técnicas de polimerização em meio heterogêneo
+
+Características reológicas gerais de alguns materiais de uso comum Propriedades típicas de alguns polímeros industriais
+
+Processos de transformação de composições moldáveis em artefatos de borracha e de plástico, e fibras

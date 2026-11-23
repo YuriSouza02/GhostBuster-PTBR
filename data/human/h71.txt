@@ -1,0 +1,153 @@
+Permissão para fazer cópias digitais em papel, ou uma parte de todo este trabalho, para uso pessoal ou em sala de aula é concedido sem taxa desde que as cópias não sejam feitas ou distribuídas para o lucro ou vantagem comercial. Para copiar de outro modo, para republicar, para postar em servidores, ou para redistribuir em listas, requer autorização prévia específica. Solicitar permissão para publicar em: Publications, Robert McNeel &amp; Associates, 3670 Woodland Park Avenue North, Seattle, WA 98103; FAX (206) 545-7321; email permissions@mcneel.com
+
+Exercício 75—Fluindo um logotipo para uma superfície Exercício 76—Fazendo um anel com Flow...................... 255
+
+Robert McNeel &amp; Associates 7
+
+PARTE UM Introdução e Visão Geral
+
+Robert McNeel &amp; Associates 8 Robert McNeel &amp; Associates 8
+
+Robert McNeel &amp; Associates 9
+
+1 Introdução e Visão Geral
+
+Introdução
+
+Este guia de curso acompanha as sessões de treinamento do Nível 1. O Nível 1 mostra como produzir modelos 3 - D usando geometria NURBS e organizar modelos para exportação, anotação e plotagem.
+
+Na aula, você receberá informações em um ritmo acelerado. Para melhores resultados, pratique em uma estação de trabalho Rhino entre as sessões de classe e consulte o seu manual de referência Rhino e o arquivo de Ajuda para obter informações adicionais.
+
+Duração: 3 dias completos ou 6 sessões de meio dia.
+
+Objetivos do Curso No Nível 1, você aprenderá como:
+
+• Utilizar os recursos da interface de usuário do Rhino • Personalizar o seu ambiente de modelagem
+
+Rhinoceros é um software de modelagem 3D que pode ser usado em uma variedade de formas e para fins muito diversos. É essencialmente uma ferramenta de modelagem de superfície, mas tem muitas funções relacionadas também. Muitos usuários usam apenas uma pequena parte do que o Rhino tem para oferecer, enquanto outros precisam e usam muito mais; isto depende do que o usuário individual está tentando realizar com a aplicação. Mesmo usuários muito experientes podem encontrar ferramentas novas e úteis que anteriormente desconheciam. Nesta introdução, é proporcionada uma visão ampla de vários elementos que você vai encontrar ao usar Rhino para fazer o seu trabalho.
+
+Tipos de objetos
+
+O que significa modelador de superfície?
+
+O Rhino tem ferramentas para criar e editar vários tipos diferentes de objetos, dos quais superfícies é um. A superfície em Rhino refere-se a uma membrana infinitamente fina, infinitamente flexível, digital, definida matematicamente.
+
+Superfície
+
+Superfícies são representadas na tela tanto por curvas externas mais algumas curvas internas, chamados isocurvas, ou por uma figura sombreada, que faz a superfície parecer ter alguma substância e mostrar luz e sombra. Como as superfícies são pintadas na tela é dependente do modo de visualização na viewport, e não afeta a superfície de qualquer forma.
+
+A coisa importante a lembrar sobre superfícies é que elas são definidas com grande precisão em cada ponto por fórmulas matemáticas complexas, que não são aproximações.
+
+A superfície, em Wireframe … e vista Shaded.
+
+Polysurface
+
+O Rhino tem também objetos que consistem em duas ou mais superfícies unidas. Isto é possível, quando a aresta de uma superfície fica muito próxima da aresta (dentro de uma tolerância definida no arquivo) de outra superfície. Chamamos de polysurfaces as superfícies unidas. Uma vez que existem algumas restrições sobre a edição de polysurfaces, o Rhino torna muito fácil extrair as superfícies individuais de polysurfaces e juntá-las novamente.
+
+Uma polysurface vista Shaded.
+
+Robert McNeel &amp; Associates 13
+
+Sólido
+
+Já dissemos que as superfícies são infinitamente finas, elas têm espessura zero.
+
+No entanto, qualquer objeto físico tem alguma espessura - não zero.
+
+Se você precisa que seus objetos tenham espessura ou volume, existem duas maneiras de fazer isso. A primeira é garantir que a superfície se fecha sobre si mesma e não tem aberturas em qualquer lugar. Esferas e elipsóides são exemplos deste tipo de superfície.
+
+Um objeto Esfera e Elipsóide.
+
+O segundo método é unir superfícies avulsas o suficiente para fechar um espaço, de novo, sem aberturas, nem mesmo muito pequenas. O box é um exemplo deste tipo de objeto. Nós chamamos esses objetos de sólido, mas é importante lembrar que não há nada dentro deles, eles são volumes em espaço fechado pelas superfícies infinitamente finas. Se você remover um lado de um box, e olhar para dentro, você verá o lado interno das cinco superfícies.
+
+Polysurface fechada (sólido) e aberta.
+
+Objetos Leves de Extrusão
+
+Um outro tipo de objeto que está relacionado com polysurface e um sólido, é o objeto leve de extrusão. Objetos leve de extrusão usam menos memória, de malha mais rápida e ao salvar criam arquivos menores do que as polysurfaces tradicionais.
+
+Nos modelos que contém um grande número de extrusões representadas por polysurfaces tradicionais, o desempenho pode ser lento devido à procura relativamente elevada de recursos. Se os mesmos objetos feitos no Rhino como objetos de extrusão leve, são mais receptivos e deixam muita memória disponível.
+
+Um outro tipo de objeto que está relacionado a uma superfície é uma curva. Na terminologia Rhino, a palavra curva inclui linhas, polylines (pense nisso como uma série de segmentos de linhas retas amarrados juntos, de ponta a ponta e unidos), arcos, elipses, círculos ou curvas de forma livre que são geralmente suaves. Polycurves são curvas constituídas por duas ou mais curvas unidas de ponta a ponta. Separe Polycurves em curvas usando o comando Explode.
+
+Você pode usar a Curvas como entrada para criação e edição de superfícies. Por exemplo, você pode cortar uma superfície ou polysurface com uma curva, mas elas podem ser úteis por si mesmas, bem como, quando ao fazer um desenho 2D de um modelo 3D, ou como geometria de referência ou construção. Você pode derivar e extrair superfícies. Por exemplo, todas as superfícies têm arestas e é possível extrair uma curva de aresta, se necessário. Você também pode extrair isocurve da superfície.
+
+Curvas
+
+Malhas Poligonais
+
+O Rhino também cria, edita e de outro modo usa malhas poligonais.
+
+Malhas poligonais são por vezes usadas para descrever o mesmo tipo de objetos como superfícies, mas há diferenças importantes. Malhas poligonais consistem em um número, por vezes, um número muito grande, de pontos no espaço conectados por linhas retas. Estas linhas retas formam laços fechados de três ou quatro lados, isto é, polígonos.
+
+Uma coisa importante, a saber, sobre malhas poligonais é que os dados 3D somente existem para estes pontos, ou vértices da malha; o espaço entre estes pontos não é considerado. Malhas densas são mais precisas do que as mais espaçadas, mas não tão precisas como as superfícies. Apesar das malhas serem importantes na modelagem 3D, inicialmente, não vamos discuti-las.
+
+Por exemplo, se você olhar para uma superfície em uma viewport em Shaded, o que você vê é realmente uma malha poligonal derivada da superfície com a finalidade de fazer uma boa imagem na tela. Normalmente, você exportará dados de malha para peças de prototipagem rápida. Derivar malhas precisas de modelos de superfície é importante. O Rhino tem uma série de ferramentas para ajudar a realizar isso.
+
+Uma superfície Esfera e um objeto malha esfera.
+
+Robert McNeel &amp; Associates 15
+
+2 Conceitos Básicos do Rhino
+
+O Rhino para interface Windows
+
+Antes de aprender ferramentas individuais, vamos nos familiarizar com a interface do Rhino. Os exercícios seguintes examinam os elementos de interface utilizados no Rhino: a janela do Rhino, viewports, menus, barras de ferramentas, painéis e caixas de diálogo.
+
+Há várias maneiras de acessar os comandos no Rhino - o teclado, menus e barras de ferramentas. Vamos nos concentrar nos menus nesta aula.
+
+Para abrir o Rhino: Duplo-clique no ícone do Rhino na área de trabalho do Windows.
+
+Tela do Rhino O Rhino divide-se em diversas áreas que fornecem informações ou solicitam entradas.
+
+Área da Tela Descrição
+
+Menu Bar Comandos de acesso, opções e ajuda.
+
+Command area Listas de avisos, comandos digitados e as informações exibidas pelo comando.
+
+Os grupos são os recipientes com uma ou mais barras de ferramentas, com um guia na parte superior de cada barra de ferramentas. Flutuar uma barra de ferramentas faz um grupo simples de barras de ferramentas.
+
+Sidebars Acessar atalhos para os comandos e opções. Atualiza-se ao selecionar a barra de ferramentas com guias.
+
+Graphics area Apresenta o modelo aberto. Várias viewports podem ser exibidas. O layout padrão de viewport exibe quatro viewports (Top, Front, Right e Perspective).
+
+Viewports Exibe diferentes vistas do modelo dentro da área gráfica. Viewports podem mostrar uma grade, eixos de grade e ícone de eixos globais.
+
+Status bar Exibe as coordenadas do cursor, as unidades e layer atual do modelo, alternâncias e outras opções.
+
+Panels Controles Rhino como layers, propriedades, materiais, luzes, modo de exibição e muito mais são exibidos em painéis com guias.
+
+Osnap bar Acessa as configurações de snap de objeto em execução.
+
+Robert McNeel &amp; Associates 16
+
+A Tela do Rhino Configuração da Tela Principal do Rhino
+
+Robert McNeel &amp; Associates 17
+
+Menus
+
+Você pode encontrar a maioria dos comandos Rhino nos menus.
+
+Barras de Ferramentas
+
+As Barras de Ferramentas Rhino contêm botões que fornecem atalhos para comandos. Você pode flutuar uma barra de ferramentas em qualquer lugar da tela, ou encaixá-la na borda da área gráfica.
+
+O Rhino inicia com o grupo barra de ferramentas Standard encaixado acima da área gráfica e a barra de menu de ferramentas, como a barra lateral à esquerda.
+
+Menu View Rhino
+
+Dicas de Ferramentas
+
+Dicas de Ferramentas dizem o que cada botão faz. Mova o ponteiro do mouse sobre um botão sem clicar nele. Uma pequena etiqueta amarela com o nome do comando aparece. No Rhino, muitos botões podem executar dois comandos. As dicas de ferramentas indicam quais botões têm funções duplas.
+
+Por exemplo, para iniciar uma Polyline, clique no botão esquerdo do mouse (LMB), para iniciar o comando Line Segments clique no botão direito do mouse (RMB).
+
+Barras de ferramentas em cascata
+
+Um botão na barra de ferramentas podem incluir outros botões de comando em uma barra de ferramentas em cascata. Normalmente, a barra de ferramentas em cascata contém variações do comando base. Depois de selecionar um botão na barra de ferramentas em cascata, a barra desaparece.
+
+Botões com barras de ferramentas em cascata são marcados com um pequeno triângulo preto no canto inferior direito. Para abrir a barra de ferramentas em cascata, passe o mouse sobre o triângulo preto e clique LMB (botão esquerdo do mouse) quando aparece o triângulo azul maior com a dica [Cascade " x "].
+
+Por exemplo, a barra de ferramentas Lines está ligada à barra de menu lateral. Após a barra de ferramentas em cascata ser aberta, você pode escolher qualquer um dos botões na barra de ferramentas para iniciar um comando.

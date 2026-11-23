@@ -1,0 +1,83 @@
+Trauma é uma lesão caracterizada por uma alteração estrutural ou fisiológica resultante da ação de um agente externo que resulta na exposição a uma energia (mecânica, térmica, elétrica), esta energia pode ter origens bio-físico-químicas.
+
+As mortes ocasionadas por traumas ocupam entre a segunda ou terceira posição geral na morbidade dos países, (perdendo apenas para as doenças cardiovasculares e neoplasias). Porém entre os indivíduos das faixas etárias inferiores a 40 anos é a principal causa de morte.
+
+Cada vítima de trauma aparenta ter suas próprias apresentações de lesões, mas na verdade muitos pacientes possuem métodos similares de traumatismos. O conhecimento destes mecanismos de lesões permitirão ao médico e socorrista um rápido diagnóstico ou pelo menos a suspeita das lesões através de métodos usuais.
+
+No atendimento inicial do traumatizado devemos apreciar criteriosamente os mecanismos que produziram os ferimentos. Entendendo os mecanismos de trauma e mantendo um alto grau de suspeita, o socorrista ganha em aptidão para diagnosticar os ferimentos ocultos e um precioso tempo na instituição do tratamento. Todo ferimento potencialmente presente deve ser investigado, tendo em vista o mecanismo de trauma em questão.
+
+“ Saber onde procurar lesões e tão importante quanto saber o que fazer após encontra-las ”
+
+Embora existam vários mecanismos de trauma os mais comuns relacionam-se com o movimento, respondendo pela maioria das mortes por trauma.
+
+Cinemática do Trauma é portanto o processo de análise e avaliação da cena do acidente, com o escopo de se estabelecer um diagnóstico o mais precoce possível das lesões resultantes da energia, força e movimentos envolvidos. Através da cinemática do trauma o socorrista pode informar ao médico intervencionista e / ou regulador dados de suma importância para o tratamento mais adequado a ser dispensado na fase hospitalar, e também guiar seu próprio atendimento pré-hospitalar. Esta ciência é baseada em princípios fundamentais da física:
+
+- Primeira Lei de Newton - " Todo corpo permanece em seu estado de repouso ou de movimento uniforme em linha reta, a menos que seja obrigado a mudar seu estado por forças impressas a ele. " - Princípio da Inércia. (Mesmo que um carro colida e pare, as
+
+Manual do Atendimento Pré-Hospitalar – SIATE / CBPR pessoas no seu interior continuam em movimento até colidirem com o painel, direção, pararias etc.)
+
+Mas, por que este repentino início ou parada de movimento resulta em trauma ou lesões? Esta questão é respondida por um segundo princípio da Física:
+
+“ A energia pode ser transformada de uma forma em outra em um sistema isolado, mas não pode ser criada ou destruída; a energia total do sistema sempre permanece constante ”. Considerando-se o movimento de um carro como uma forma de energia (energia cinética), quando o carro colide, esta forma de energia é transformada em outras (mecânica, térmica, elétrica, química).
+
+Conclui-se que quanto maior a velocidade, maior a troca de energia resultando assim em maiores danos aos organismos envolvidos.
+
+Para que um objeto em movimento perca velocidade é necessário que sua energia de movimento seja transmitida a outro objeto. Esta transferência de energia ocorre quando, por exemplo um objeto em movimento colide contra o corpo humano ou quando o corpo humano em movimento é lançado contra um objeto parado, os tecidos do corpo humano são deslocados violentamente para longe do local do impacto pela transmissão de energia, criando uma cavidade, este fenômeno chama-se cavitação. A avaliação da extensão da lesão tecidual é mais difícil quando não existe penetração cutânea do que quando há uma lesão aberta. Por exemplo, um soco desferido no abdome pode deformar
+
+profundamente a parede abdominal sem deixar marcas visíveis externamente, mas com lesão de órgãos abdominais internos. Por isso é obrigatório pesquisar a história do evento traumático. Uma cavidade com deformação visível após um impacto é definida como permanente. Já uma cavidade (ou deformidade) não visualizada quando o socorrista ou médico examina a vítima é definida como temporária, na qual o tecido retorna para a sua posição normal. A diferença entre as duas está relacionada a elasticidade dos tecidos.
+
+Fig 4.1 – Fenômeno da cavitação gerando cavidade temporária e definitiva nos ferimentos por projétil de arma de fogo
+
+Cinemática do Trauma
+
+Analisando o mecanismo de trauma é possível ao socorrista estimar o tamanho da cavidade no momento do impacto, assim como as demais lesões decorrentes do mesmo.
+
+2. Fases da Cinemática do Trauma
+
+Na avaliação da cinemática do evento que possa causar traumatismos em um indivíduo podemos dividir sua evolução em 3 fases: Pré-colisão, Colisão e Pós-colisão. (Consideremos a colisão não apenas como acidente automobilístico mas também colisão de qualquer objeto, corpo ou forma de energia contra o corpo humano).
+
+2.1. Pré-colisão: A história do incidente traumatizante começa com a pré-colisão com dados como ingestão de álcool ou drogas, doenças preexistentes, condições climáticas e ainda tamanho, peso, idade e sexo da vítima e / ou agressor.
+
+2.2. Colisão: A segunda e talvez a mais importante fase na anamnese do trauma é a “ fase da colisão propriamente dita ”, fase esta que começa quando um objeto colide com outro e ocorre uma transmissão de energia entre eles. Os objetos podem estar em movimento ou um deles estacionado, e qualquer um dos objetos ou ambos, podem ser um corpo humano. Esta fase começa pelo início das trocas e transformações energéticas entre os corpos e termina quando a ação energética se extingue ou deixa de atuar sobre o organismo da vítima.
+
+São considerações importantes para o atendimento:
+
+●A direção na qual a variação de energia ocorreu. ●Quantidade de energia transmitida.
+
+●Forma com que estas forças afetaram o paciente. (Exemplo: altura da queda, calibre da arma, tamanho da lâmina).
+
+2.3. Pós-colisão: As informações conseguidas nas fases anteriores são usadas para melhor abordagem da vítima na fase pós-colisão, fase esta que inicia tão logo a energia se extingua ou deixe de atuar sobre o organismo da vítima.
+
+3. Trauma Contuso x Trauma Penetrante
+
+Está diretamente relacionado ao tamanho da superfície de contato do objeto contra o corpo no momento do impacto.
+
+Se toda a energia do objeto está concentrada numa pequena área de contato com a superfície do corpo, se espera que a pele se rompa e o objeto penetre no corpo (trauma penetrante). Por outro
+
+- 62 - Fig 4.2 – Trauma contuso - Apenas cavidade temporária
+
+Manual do Atendimento Pré-Hospitalar – SIATE / CBPR lado, um objeto grande, a energia vai se espalhar por uma grande área da superfície corporal e a pele pode não ser rompida (trauma contuso). Da mesma forma podemos concluir que o trauma contuso cria uma cavidade temporária, já no trauma penetrante a cavidade pode ser temporária ou definitiva. Por exemplo: um projétil de arma de fogo, rompe e penetra na pele cavidade definitiva — e no seu trajeto pelo corpo pode provocar deslocamento de tecidos no sentido frontal e lateral — cavidade temporária.
+
+De acordo com o exposto, podemos deduzir que o efeito do conjunto de forças que resulta em lesões corporais está diretamente relacionado ao conhecimento da anatomia do corpo humano e das diversas formas de energia.
+
+Considerando-se portanto, a relevância do movimento nos mecanismos de trauma, é obrigatória a análise clínica da vítima focada nos aspectos relacionados a cinemática dos corpos envolvidos na cena do acidente.
+
+O conhecimento da ocorrência de permuta de energia e de suas variáveis pela equipe de resgate, tem grande importância prática. Isto pode ser evidenciado quando se compara duas equipes que atendem um motorista que se chocou violentamente contra o volante. A que conhece cinemática do trauma, mesmo não reconhecendo lesões externas, saberá que ocorreu uma cavitação temporária e uma grande desaceleração suspeitando de lesões de órgãos intratorácicos. Com isso, a conduta será mais agressiva, minimizando a morbi-mortalidade dos pacientes. Já a que não tem estes conhecimentos, não suspeitará de lesões de órgãos intratorácicos, retardando o diagnóstico e conduta das mesmas, influenciando diretamente na sobrevida dos pacientes.
+
+4.1.1. Cabeça e Pescoço: Quando a cabeça colide contra o para-brisa geralmente ocorrem ferimentos corto-contusos em crânio e face, com possíveis lesões nos olhos, o crânio pode ser ainda comprimido e fraturado ocorrendo a penetração de fragmentos ósseos no cérebro. A coluna cervical sofre uma violenta compressão podendo ser angulada além de seus limites anatômicos, podendo sofrer luxações e / ou rupturas de vértebras com consequentes lesões aos tecidos moles do pescoço e medula espinhal.
+
+- 63 - Fig 4.4 – Colisão frontal em crânio
+
+Fig 4.3 – Trauma penetrante cavidade temporária e definitiva
+
+Cinemática do Trauma
+
+4.1.2. Tórax e Abdômen: Durante uma colisão, o movimento do corpo é suspenso, mas os órgãos da cavidade torácica e abdominal tendem a continuar o movimento para frente, estando sujeitos a se romperem no ponto onde estão ligados à
+
+parede torácica e abdominal, como no pedículo vascular de órgãos (aorta ascendente, rins, baço, intestino delgado e grosso). Outra situação em conseqüência da desaceleração é a laceração do fígado, geralmente pela compressão do abdômen contra o volante. Com o aumento de pressão no abdômen, pode haver ruptura do diafragma.
+
+Quando o ocupante do veículo continua o movimento para a frente e para baixo depois que o carro para, o impacto do joelho contra o painel do veículo resulta em sua fratura ou luxação, com lesão de vasos
+
+Manual do Atendimento Pré-Hospitalar – SIATE / CBPR que, se não detectada, pode levar até à amputação da perna.
+
+A energia do impacto do joelho contra o painel, se transmitida, causa fratura de fêmur e / ou fratura e luxação de quadril. Esse tipo de fratura costuma provocar forte hemorragia, pondo em risco a vida da vítima.

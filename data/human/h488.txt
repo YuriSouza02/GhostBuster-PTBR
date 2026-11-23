@@ -1,0 +1,99 @@
+Solte o botão do mouse assim que atingir a largura ou altura desejada.
+
+3.2.1. Formas do Ponteiro do Mouse
+
+Quando o ponteiro do mouse é movimentado ao longo da janela do Excel 2000, este se transforma a fim de indicar o que acontecerá se for dado um clique com o mouse naquela área da janela. Enquanto o ponteiro do mouse estiver sobre a planilha na janela do documento, ele será apresentado como um sinal de mais (+). Dentro da barra de fórmulas, o ponteiro do mouse terá a forma de uma viga (I), criada para posicionar um ponto de inserção com precisão entre dois caracteres. Dentro da barra de ferramentas e da barra de menu, a forma do ponteiro é um seta. A tabela a seguir ilustra os perfis do ponteiro que, muito provavelmente, serão encontrados.
+
+Perfil Posição Sobre as células da planilha
+
+Dentro da barra de fórmula e dentro da caixa de texto na extremidade esquerda da barra de ferramentas
+
+Sobre a barra de títulos, botões na barra de ferramentas, barra de menu e barras de rolagem, do lado esquerdo da barra de fórmulas e sobre as bordas das células da planilha
+
+No limite de um cabeçalho de coluna ou de linha (para redimensionamento)
+
+Sobre a alça de preenchimento no canto inferior direito da célula ativa
+
+No cabeçalho de coluna, ou no cabeçalho de linha, mova o ponteiro do mouse para a borda direita da coluna ou linha que deseja ajustar. O ponteiro se transformará em uma seta com duas pontas; dê duplo clique.
+
+A largura ou altura será ajustada automaticamente, de acordo com a célula que contiver o maior conteúdo.
+
+Softwares Aplicativos – Prof. Alex Sander Miranda Lobo Página 13
+
+Se os primeiros caracteres digitados em uma célula coincidirem com uma entrada já existente na coluna, o Microsoft Excel preencherá os demais caracteres automaticamente.
+
+A exemplo da coluna contendo o nome do Estado, é possível notar durante a digitação que o Excel preenche automaticamente a célula com entradas que já ocorreram nesta mesma coluna e em células adjacentes.
+
+Para aceitar a entrada sugerida por Excel, tecle &lt; Enter &gt;. A entrada completada atenderá exatamente o padrão de maiúsculas e minúsculas das entradas já existentes.
+
+Para substituir os caracteres inseridos automaticamente, continue digitando e para excluí-los tecle &lt; DEL &gt;.
+
+Por exemplo: Depois de digitar o nome " São Paulo " na célula D7, ele será automaticamente concluído quando Excel reconhecer as primeiras letras digitadas na célula D10.
+
+O Microsoft Excel completa somente as entradas que contenham texto ou uma combinação de texto e números; as entradas contendo somente números, datas ou horas não serão completadas.
+
+É possível também selecionar a partir de uma lista de entradas já existente na coluna, da seguinte forma:
+
+• Digite alguns dos primeiros caracteres na célula; clique na célula com o botão direito do mouse; selecione Lista de opções no menu de atalho; ou então, pressione &lt; ALT &gt; + seta abaixo para exibir a lista de entradas.
+
+Selecione a entrada desejada.
+
+Quando se abre uma nova pasta de trabalho no Excel a barra de título apresenta um título padrão como Pasta1 ou Pasta2. Ao salvar uma pasta de trabalho pela primeira vez é necessário dar um nome significativo e especificar onde armazená-la. Os nomes de arquivos podem conter até 255 caracteres, incluindo letras maiúsculas e minúsculas, espaços e pontuação.
+
+Para salvar uma pasta de trabalho pela primeira vez: Clique no botão Salvar na barra de ferramentas padrão. Ou através do menu Arquivo, opção Salvar ou Salvar como;
+
+Softwares Aplicativos – Prof. Alex Sander Miranda Lobo Página 14
+
+Clique na seta de lista suspensa Salvar em para selecionar a unidade de disco e / ou a pasta na qual deseja armazenar o arquivo da pasta de trabalho; digite o novo nome da pasta de trabalho na caixa de texto Nome do arquivo. Sugestão: atribua o nome Agenda ao arquivo criado; clique no botão Salvar.
+
+Dica: As pastas de trabalho criadas durante este curso deverão ter seus arquivos armazenados, pois serão freqüentemente utilizados.
+
+Muitas vezes é preciso exportar arquivos para serem utilizados em outros aplicativos ou em uma versão anterior do Excel. Para isso, o arquivo deve ser gravado em um formato que não seja uma " Pasta de trabalho do Microsoft Excel (*.xls) ", mas que seja compatível com o outro aplicativo.
+
+Abra o menu Arquivo e escolha Salvar como;
+
+Softwares Aplicativos – Prof. Alex Sander Miranda Lobo Página 15
+
+• Cique na caixa de lista Salvar como tipo; selecione o formato de arquivo mais indicado para o determinado aplicativo.
+
+Observação: No Excel 2000 não há problemas de compatibilidade, ou seja, arquivos criados no
+
+Excel 2000 poderão ser abertos nas versões anteriores do Excel e arquivos de versões passadas poderão ser abertos no Excel 2000.
+
+Depois de terminar o trabalho em uma planilha é indicado que se feche o arquivo para liberar mais memória no computador para outros processos. Depois de fechado um arquivo, o Excel permanece aberto e poderá ser fechado somente quando o programa não for mais utilizado.
+
+Para proteger seus arquivos sempre saia do Excel antes de desligar o computador.
+
+Clique no menu Arquivo e depois em Fechar. Se preferir, utilize o botão Fechar janela na barra de título da janela da planilha.
+
+8. Como sair do Excel Através do menu: Abra o menu Arquivo e escolha Sair.
+
+Softwares Aplicativos – Prof. Alex Sander Miranda Lobo Página 16
+
+Abrir uma pasta de trabalho significa recuperar um arquivo gravado em disco, para ser executado na memória do computador. Por isso é importante armazenar os arquivos em pastas separadas, com nomes sugestivos, para que se possa encontrá-los quando necessário.
+
+9.1. Para abrir uma pasta de trabalho já existente: No menu Arquivo, escolha Abrir; ou clique no botão Abrir da barra de ferramentas padrão.
+
+A caixa de diálogo Abrir aparecerá, requisitando que seja informada a localização do arquivo a ser aberto, conforme figura a seguir:
+
+Na caixa de lista Examinar selecione a pasta que contém o arquivo que deve ser aberto; dê um clique no nome do arquivo e depois no botão Abrir, ou duplo clique no nome do arquivo.
+
+9.1.1. Como abrir em formato diferente
+
+Assim como Excel grava arquivos em outros formatos, também aceita importar (ou seja, receber) arquivos de outros aplicativos com diferentes formatos, da seguinte forma:
+
+Abra o menu Arquivo e escolha Abrir; • Na caixa de lista Arquivos do tipo selecione o formato desejado.
+
+Softwares Aplicativos – Prof. Alex Sander Miranda Lobo Página 17
+
+No menu Arquivo, escolha Novo; para criar uma nova pasta de trabalho em branco, clique na guia Geral e depois selecione o ícone Pasta de trabalho; ou clique no botão Novo da Barra de Ferramentas.
+
+9.2. Como ampliar ou reduzir a exibição
+
+Há ocasiões em que se é necessária a exibição detalhada de partes da planilha, ou então da planilha como todo. Para isso é utilizada a caixa Zoom, na barra de ferramentas padrão do Excel.
+
+Pode-se escolher qualquer porcentagem de exibição contida na lista ou inserir um número entre 10 e 400.
+
+É possível também selecionar uma área da planilha para preencher a janela. Para isso, selecione um intervalo de células e clique em Seleção na lista do Zoom.
+
+A alteração da ampliação não afeta a impressão. As planilhas são impressas em 100%, a não ser que ocorram alterações na configuração da impressão.

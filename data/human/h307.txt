@@ -1,0 +1,55 @@
+RESUMO - Objetivo: Comparar a distribuição e intensidade do tono muscular na paralisia cerebral tetraparética espástica (PC-T), correlacionando os dados clínicos com a localização da lesão no sistema nervoso central. Método: Foram incluídas 12 crianças de dois a quatro anos de idade com lesões predominantemente corticais (seis crianças) e subcorticais (seis crianças). O tono foi analisado nos membros superiores (MS) e inferiores (MI) baseado no protocolo de Durigon e Piemonte. Resultados: Não houve diferença significante quanto à intensidade e distribuição de tono em MS e MI nos dois grupos. Comparando os MS e MI de sujeitos do mesmo grupo, os MI apresentaram mais assimetrias e maior intensidade do tono do que os MS. Conclusão: Neste estudo, crianças com PC devido a lesões predominantemente corticais ou subcorticais apresentam déficit semelhante na modulação de tono, ocasionando distribuição simétrica e homogênea de hipertonia que predomina em MI.
+
+Brouwer e Ashby1 designam paralisia cerebral (PC) como um grupo de distúrbios cerebrais de caráter estacionário, devido a lesão ou anomalia do desenvolvimento cerebral, ocorridas durante a vida fetal ou durante os primeiros meses de vida. Tais distúrbios caracterizam-se pela falta de controle sobre os movimentos, pelas modificações adaptativas do comprimento do músculo e também pelas deformidades ósseas. O tono muscular é caracterizado pelo grau de resistência ao alongamento passivo, apre - sentando componentes distintos, como a inércia da extremidade, as propriedades mecânicas elásticas dos tecidos musculares e conjuntivas e o reflexo de contração muscular2, sendo modulado apropriadamente para a manutenção da postura e dos movimentos voluntários3. O circuito neural básico para a modulação do tono muscular é o arco reflexo, consistindo dos receptores musculares, conexão central com os neurônios medulares e motoneurônios. Este circuito é influenciado por fatores modulatórios que
+
+618Arq Neuropsiquiatr 2003;61(3-A) associados aos tratos neurais originados de estruturas supra-segmentares e formações situadas no tronco encefálico exercem a modulação do comportamento do tono muscular2. O trato córtico-espinhal e o retículo-espinhal bulbar exercem influência inibitória sobre os motoneurônios destinados aos músculos anti-gravitários; os tratos vestíbulo-espinhal e retículo-espinhal pontino exercem intensa ação facilitatória sobre os motoneurônios destinados aos músculos anti-gravitários 3,4. O equilíbrio das influências facilitatórias e inibitórias permite a modulação adequada e controle do tono muscular. Lesões no sistema nervoso central (SNC) interferem neste equilíbrio do controle do tono muscular. Na PC espástica, os circuitos neurais que modulam o tono estão cronicamente comprometidos, levando a mudanças nas propriedades elétricas intrínsecas dos neurônios. Isto se deve a alteração na condutância da membrana, mediada por aumento da concentração de moduladores neurais, como a serotonina, que provocariam um pulso despolarizante prolongado.
+
+Outra hipótese para explicar a alteração progressiva do tono muscular seria as alterações estruturais permanentes nas propriedades mecânicas intrínsecas dos tecidos musculares2.
+
+Estudos recentes valorizam a importância da neuroimagem associada à avaliação clinica e ao prognóstico da PC5-7. Porém, não encontramos pesquisas relacionando as lesões cerebrais e o tono muscular. Nosso objetivo é aprofundar o conhecimento sobre a avaliação do tono muscular na PC tetraparética (PC-T), correlacionando com a lesão cerebral.
+
+MÉTODO Foram incluídas 12 crianças na faixa etária de dois a quatro anos de idade, com diagnóstico de PC-T devida a etiologia perinatal, selecionadas no Ambulatório de Fisioterapia Aplicada à Neurologia Infantil da UNICAMP a partir de exames de tomografia computadorizada (TC). Constituíram-se dois grupos: G1 - lesões de predomínio cortical (seis crianças) e G2 - lesões de predomínio subcortical (seis crianças). Foram excluídas crianças com malformações ou
+
+Arq Neuropsiquiatr 2003;61(3-A)619 teste exato de Fisher para comparação de proporções, o teste Mann-Whitney para comparação de variáveis contínuas ou ordenáveis entre os grupos e o teste de Wilcoxon para comparação das variáveis entre os dimídios de cada grupo. O nível de significância adotado foi 5% (p &lt; 0,05).
+
+Este estudo foi aprovado pelo Comitê de Ética em Pesquisa da FCM / UNICAMP. Todos os responsáveis pelas crianças assinaram termo de consentimento livre e esclarecido.
+
+RESULTADOS Na análise da assimetria de cada grupo muscular nos membros inferiores (MI), comparando G1 e G2, observou-se no G1 tendência a apresentar maior assimetria de tono muscular em relação aos extensores de quadril e no G2 nos inversores de tornozelo. Não houve diferença significante quanto à comparação da assimetria do tono muscular de MI, quando foi realizada a somatória da distribuição de intensidade do tono de cada grupo (G1 e G2) (p &gt; 0,05). Nos membros superiores (MS) constatou-se maior assimetria nos adutores de ombro (p=0,01) no G2 (Tabela 2).
+
+Na pesquisa da assimetria do tono muscular associando os MS e MI, não houve diferença significante, considerando a somatória da distribuição de intensidade do tono de cada grupo (G1 e G2) (p &gt; 0,05).
+
+Analisando a intensidade do tono muscular nos dimídios direito e esquerdo, tanto nos MI quanto nos MS, não houve diferença significante intragrupo e intergrupos (G1 e G2) (p &gt; 0,05).
+
+Em relação à comparação da assimetria de distribuição da intensidade de tono muscular entre os MS e MI, em cada grupo de lesão na mesma criança, observaram-se diferenças significantes tanto no G1 quanto no G2 (p &lt; 0,05). Nos dois grupos, os MI apresentaram maiores assimetrias (Tabela 3).
+
+Em relação à comparação da intensidade de tono muscular entre os MS e MI, em cada grupo de lesão na mesma criança, observaram-se diferenças significantes no G1 (p &lt; 0,05) apresentando os MI maiores intensidades. No G2, os MI apresentaram apenas tendência a esta correlação (Tabela 4).
+
+Dentre as principais etiologias da PC, as lesões cerebrais hipóxico-isquêmicas são as mais observadas. As diferentes formas clínicas apresentadas dependem da intensidade dos fenômenos isquêmicos e da época da ocorrência9-1. Quando a criança encontra-se em estado de déficit de oxigenação, desencadeia-se uma série de processos automáticos e defensivos, a fim de reagir contra a agressão hipóxico -
+
+Tabela 2. Níveis descritivos para a comparação da assimetria em cada grupo muscular entre os grupos de lesão (G1 x G2).
+
+Grupo MuscularGrupo de lesão
+
+G1 G2 p-valor Média
+
+Tabela 3. Níveis descritivos para amostras relacionadas, comparando a assimetria muscular de distribuição de tono muscular entre os MS e MI para cada grupo de lesão na mesma criança.
+
+Tabela 4. Níveis descritivos para amostras relacionadas, comparando a intensidade muscular de tono muscular entre os MS e MI para cada grupo de lesão na mesma criança.
+
+Grupo MuscularGrupo de lesão G1 G2 Média p-valor 0,03* 0,06* *diferença significante infecções do SNC, síndromes genéticas, uso de toxina botulínica há menos de seis meses, deformidades estruturadas, deficiência mental grave (Tabela 1).
+
+O protocolo de avaliação utilizado foi o proposto por
+
+Durigon e Piemonte8, fundamentado em princípios neurofisiológicos associados à observação clínica, considerando três aspectos: capacidade de adaptação do fuso muscular ao movimento, intensidade da reação ao alongamento e variação da hipertonia em relação à velocidade do movimento.
+
+As crianças foram avaliadas em decúbito dorsal com cabeça e tronco alinhados, realizando a mobilização passiva de todas as articulações individualmente, em todos os arcos de movimento, registrando a reação ao alongamento dos vários grupos musculares.
+
+Os resultados foram analisados pela Comissão de Pesquisa – Estatística da FCM / UNICAMP e foram utilizados o
+
+No início deste estudo, partiu-se da hipótese de que lesões cerebrais ocasionassem comprometimento assimétrico do tono muscular, baseada no enunciado de Volpe10: “ As lesões vasculares corticais próprias do recém nascido a termo tendem a apresentarem-se assimétricas, assim como as lesões subcorticais do prematuro, principalmente na porencefalia póshemorrágica subcortical ”. Nesta casuística, predominou simetria na maioria dos grupos musculares estudados, tanto entre MI e MS quanto nos dimídios esquerdo e direito, concordando com Greisen12 que afirma serem as lesões cerebrais hipóxico-isquêmicas sistematicamente bilaterais e simétricas.
+
+Consideramos que, apesar de algumas lesões cerebrais apresentadas pelos sujeitos com PC-T serem relativamente extensas, as lesões de predomínio subcortical dos nossos sujeitos interferiram principalmente com a trajetória do feixe piramidal destinado aos MMII10, resultando no maior comprometimento crural embora de intensidade assimétrica. Outra explicação consideraria que no grupo G1, as colunas corticais mais envolvidas seriam as responsáveis pelos movimentos dos MI baseando-se no princípio de que o córtex cerebral possui organização colunar, no qual cada coluna controla um mesmo músculo, relacionado a determinado movimento funcional13.
+
+Estudos com neuroimagem funcional têm proporcionado avanços no entendimento das correlações entre o momento e o local das lesões cerebrais com a evolução clínica14-16. Porém, não foram evidenciadas correlações com o comprometimento específico do tono muscular, embora Yim et al.17 referissem na PC-T a correlação entre o grau do comprometimento motor e a hipoperfusão do tálamo.
+
+CONCLUSÃO Tanto as lesões corticais quanto as subcorticais ocasionam quadros motores característicos, dependendo, entre outros, do local e da extensão da lesão. Dentre as disfunções observadas, a alteração de tono muscular é um dos sinais mais freqüentes nas crianças com PC. Comparando assim os dois grupos de estudos especificados, as crianças apresen - taram deficiências semelhantes na modulação do tono muscular, distribuído nos dois dimídios de modo simétrico e homogêneo, embora com maior intensidade nos MI. Estas lesões alteram tanto a qualidade como a quantidade dos movimentos a serem executados, exigindo estratégias compensatórias para aumentar a estabilidade articular, limitar os graus de liberdade, ou permitir que o sistema motor responda mais prontamente a perturbações do meio. Por outro lado, deve-se considerar que esta casuística foi composta por sujeitos com boa “ performance ” cognitiva, que por si só impõe um trabalho de autoreabilitação e maior funcionalidade dos MS, o que pode interferir na evolução do tono muscular e da função motora. Pelo fato de nossas hipóteses não estarem confirmadas, torna-se necessária a continuidade deste estudo com a ampliação do número de sujeitos, associação com a performance da função motora e neuroimagem funcional. Acreditamos que aprofundar o conhecimento destes aspectos poderá trazer novos esclarecimentos, a fim de otimizar a intervenção terapêutica.

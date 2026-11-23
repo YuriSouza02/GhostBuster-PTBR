@@ -1,0 +1,77 @@
+teoria e semiótica contábil
+
+Para materializar o conceito de dimensões da semiosis e sua aplicação à contabilidade, complementamos o exemplo anterior. A dimensão sintática se dá na relação entre signos, por exemplo, ativos disponíveis e conta bancária. A dimensão semântica se dá na relação entre o signo e seu significado, por exemplo, ativos disponíveis são os recursos que estão em condições de serem usados imediatamente, um deles seria os fundos depositados em conta corrente. Já, a dimensão pragmática se dá na relação dos signos com seus intérpretes, por exemplo, para um contador os ativos disponíveis representam os ativos mais líquidos da empresa, enquanto que para um gerente de finanças esses ativos representam a possibilidade de realizar investimentos ou quitar dívidas.
+
+Sem dúvidas, relacionar a semiótica à contabilidade instrumentaliza enormemente o contador a participar e adaptar a informação contábil no âmbito da dimensão pragmática segundo as demandas dos diferentes usuários que se servem da contabilidade para tomar decisões. Se acrescentarmos a isso um bom manejo dos processos comunicacionais, a profissão contábil conseguiria dar um novo valor agregado a seus serviços, que teriam uma valorização de incalculáveis proporções.
+
+Incorporar os conceitos anteriores ao perfil do profissional contábil, indubitavelmente, passa por um processo de formação, capacitação e / ou aperfeiçoamento.
+
+Para responder a esta pergunta elaborou-se uma pesquisa de caráter exploratório que teve as seguintes características:
+
+A. - Objetivo da pesquisa
+
+A pesquisa tem como objetivo geral determinar o grau de incorporação da Teoria da Comunicação e da Teoria da Semiótica à formação universitária do contador no Chile. Para alcançar esse objetivo mais geral colocam-se dois objetivos específicos: i) determinar o grau de incorporação da Teoria da Comunicação e da Teoria da Semiótica às grades curriculares; i) determinar o grau de incorporação da Teoria da Comunicação e da Teoria da Semiótica às disciplinas ministradas pelos docentes da área de contabilidade.
+
+B. - Definição da população e amostra
+
+Das 6 universidades que existem no Chile, foram escolhidas aquelas que tem uma trajetória mais longa, isto é, as oito universidades tradicionais, das quais seis oferecem o curso de contador auditor-contador público1. Portanto, utilizou-se uma amostra dirigida.
+
+C. - Alcance e limitação da pesquisa
+
+Este trabalho apresentou limitações determinantes, a primeira delas foi o tempo disponível para desenvolvê-la, e a segunda foi a carência de bibliografia que analisasse os temas em questão do ponto de vista da contabilidade.
+
+D. - Instrumentos da pesquisa
+
+D.1. Tipo de Instrumento
+
+Para coletar os dados relacionados ao tema aplicou-se um questionário via correio eletrônico aos responsáveis por coordenar o curso em questão e aos docentes da área de contabilidade nas universidades selecionadas na amostra. As perguntas utilizadas no questionário são diretas, o que facilita o processamento e análise posterior da informação. O instrumento contempla questões de múltipla escolha, dicotômicas e abertas. (Ver Anexos 1 e 2).
+
+Os dados obtidos mediante essa modalidade oferecem a vantagem de serem de fácil registro, tabulação e análise, pois a informação recebida permite a codificação, e seu alto grau de padronização tende a dar resultados confiáveis.
+
+O número de questionários enviados aos responsáveis por coordenar o curso de contador chegou a oito, enquanto, os docentes pesquisados chegaram a quarenta e nove.
+
+O questionário aplicado aos responsáveis por coordenar o curso de contador auditor-contador público teve como propósito saber: 1.o número de disciplinas que conformam a grade curricular;
+
+2.o número de disciplinas relacionadas à área de contabilidade (contabilidade, custos, sistemas de informação, auditoria) contidas na grade curricular;
+
+3.o número de disciplinas relacionada à área de contabilidade que tratam do tópico da teoria da comunicação; 4.o número de disciplinas relacionada à área de contabilidade que contenham ou que apliquem o conceito de semiótica;
+
+5.se os coordenadores acham importante incorporar à grade curricular disciplinas ou tópicos nos quais se desenvolve o conceito de semiótica aplicada à contabilidade;
+
+O questionário aplicado aos docentes da área de contabilidade teve como objeto saber: 1.a formação dos docentes (graduação, mestrado, doutorado etc.); 2.o número de disciplinas que cada docente oferece; 3.o número de disciplinas nas quais desenvolvem o tópico teoria da comunicação; 4.o número de disciplinas que contenham ou apliquem o conceito de semiótica;
+
+5.se os docentes acham importante incorporar à grade curricular disciplinas ou tópicos nos quais se aborde o conceito de semiótica aplicada à contabilidade.
+
+D.3. - Tabulação e análise dos resultados
+
+Antes de realizar a tabulação e análise dos resultados julga-se conveniente apresentar algumas considerações a respeito do processo de coleta dos dados:
+
+1 Os profissionais de contabilidade são formados nas universidades chilenas pelo curso de contador auditor-contador público.
+
+1.Foi impossível conseguir a lista de nomes e endereço eletrônico dos docentes da Universidad Austral de Chile, motivo pelo qual se excluiu esta instituição da análise;
+
+2.Dos doze diretores pesquisados apenas um respondeu. Para cumprir os objetivos colocados na enquête recorreu-se a um processo alternativo como a análise das grades curriculares, não foi possível, no entanto, obter esta informação das universidades de Santiago do Chile e da Pontifícia Universidade Católica de Valparaíso. Assim, apesar desse esforço adicional não poderemos cumprir os objetivos 3, 4 e 5 da enquête.
+
+3.Dos quarenta e nove docentes pesquisados somente treze responderam.
+
+4.Não existe possibilidade de correlacionar as informações obtidas, já que da enquête aos coordenadores de curso obteve-se informação de três universidades, enquanto que da enquête aos docentes se conseguiu informação de cinco universidades.
+
+D.3.1. Tabulação e análise da enquête realizada com os coordenadores de curso
+
+A única conclusão que se pode obter é que 39% das disciplinas que conformam a grade curricular dos cursos universitários no Chile estão em relação direta com o desenvolvimento da área de contabilidade.
+
+D.3.2. - Tabulação e análise da enquête realizada com os docentes vinculados à área de contabilidade
+
+G = Graduação M = Mestrado E = Especialização DR = Doutorado
+
+Quanto à formação dos docentes, podemos inferir que 85% tem um nível de aperfeiçoamento, dos quais 8% possui especialização, 8% possui grau de doutor, 69% possui o grau de mestre e somente 15% dos docentes possui apenas o título de graduação.
+
+Das disciplinas oferecidas pela área de contabilidade uma alta porcentagem de 71% relaciona a Teoria Contábil à Teoria das Comunicações, enquanto apenas 36% relaciona a Teoria Contábil com a Teoria da Semiótica, o que não deixa de ser significativo, na medida em que as tendências que contemplam a contabilidade a partir da semiótica são recentes.
+
+Um total de 85% dos docentes considera importante incluir no estudo da contabilidade o olhar da semiótica enquanto ciência da linguagem. Somente os docentes com graduação na área não consideram esse aspecto relevante, o que equivale a 15%.
+
+As transformações sociais, econômicas e tecnológicas demandam uma modificação do objetivo da contabilidade, já que nos dias atuais não basta que o profissional de contabilidade apenas informe os fatos econômicos, mas sim, constitui uma real exigência que este deva comunicar sobre tais fatos. Para dar conta da transformação do objetivo da contabilidade, o contador deverá incorporar ao seu desenvolvimento profissional conhecimentos associados à Teoria da Comunicação e à Teoria da Semiótica, rompendo dessa forma com o paradigma segundo o qual a contabilidade deve centrar-se na informação e deslocando o foco para o usuário da informação contábil. Para elaborar estratégias que tendem a modificar a orientação da contabilidade podemos tomar como exemplo o que ocorre na área de marketing, onde as empresas deslocaram sua atenção do produto para as necessidades dos seus clientes. O que está em questão, portanto, é uma mudança na definição do perfil profissional do contador, sendo necessário que as grades curriculares das universidades que formam esses profissionais incorporem e apliquem a teoria da comunicação e a teoria da semiótica.
+
+Quanto ao estudo de campo, é possível deduzir que as universidades chilenas incorporaram fortemente a teoria da comunicação aplicada ao processo contábil, no entanto, não ocorre o mesmo com a teoria da semiótica.
+
+Finalmente, é pertinente ressaltar a importância da semiótica no processo de formação do profissional de contabilidade, posto que esta possibilitaria ao contador participar com mais eficiência na comunicação da dimensão pragmática da informação contábil. Isso permitiria centrar o processo de comunicação contábil no usuário, o que contribuiria enormemente para conseguir uma verdadeira valorização da contabilidade enquanto ferramenta estratégica de gestão, tanto no plano empresarial, quanto governamental. Isso possibilitaria ao profissional de contabilidade cumprir cabalmente seu papel de fiador de fé pública e privada com relação à informação econômica e financeira das empresas.

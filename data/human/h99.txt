@@ -1,0 +1,67 @@
+O objetivo deste trabalho foi avaliar a influência de três diferentes solos superficiais na germinação e desenvolvimento de alface. Foi utilizado delineamento experimental inteiramente casualizados (DIC), com três tratamentos e quatro repetições. Os tratamentos são: T1 - Solo superficial de eucalyptus urophylla, T2 - Solo superficial de eucalyptus camaldulensis e T3 – Solo superficial de Latossolo vermelho de pastagem. Realizou-se a semeadura direta nos recipientes, colocando-se três sementes de alface Regina (Horticeres Sementes), com 98% de taxa de germinação, tratadas com 0,15% de Captan. Os recipientes foram colocados em ambiente com luminosidade controlada, utilizando-se sombrete 50%. Após a germinação, as plântulas foram desbastadas deixando somente uma planta central por recipiente. Aos 24 dias após o plantio, foram mensurados o número de folhas, desconsiderando-se apenas os pares cotiledonares na contagem. Os tratamentos apresentaram diferenças estatisticamente significativas entre si, porém a alface apresentou melhor desenvolvimento nos tratamento com solo superficial de eucalyptus camaldulensis e eucalyptus urophilla, que não apresentaram efeito alelopático na cultura, porém no tratamento com solo superficial de um Latossolo Vermelho cultivado com pastagem, a cultura apresentou um desenvolvimento muito inferior quando comparado às médias dos demais tratamentos. Palavras-Chave: Alelopatia, Lactuca sativa, Eucalyptus, Brachiaria sp.
+
+Evaluation of the allelopathics effects of diferents soils in germination of the lettuce
+
+A alelopatia pode ser definida como a interferência positiva ou negativa de compostos metabólicos secundários produzidos por uma planta ou microorganismos e lançados no meio atuando sobre o desenvolvimento de outra planta (MOLISCH, 1937; RICE, 1984; FERREIRA e BORGHETTI, 2004). Geralmente, ocorre alteração no padrão e na densidade, sendo um fenômeno comum que ocorre largamente em comunidades de plantas.
+
+Severino et. al (2007), afirmam que a alelopatia não se caracteriza como uma competição, pois não ocorre uma disputa de recursos limitados como luz, água, nutrientes e espaço físico. A alelopatia trata-se de um efeito tóxico de substâncias produzidas por outras plantas.
+
+A alelopatia pode ser uma estratégia ecológica de competição, pois através desse mecanismo, uma planta pode interferir no crescimento da outra, reconhecida como um importante mecanismo ecológico que influencia a dominância vegetal, a sucessão, a formação de comunidades vegetais e de vegetação clímax, bem como a produtividade e manejo de culturas.
+
+Algumas leguminosas, gramíneas e hortaliças são comumente utilizadas em ensaios de alelopatia, uma vez que são de fácil estudo e muitas das vezes são implantadas em áreas próximas a florestas de Eucalipto ou em áreas anteriormente cultivadas com esta espécie. Uma das hortaliças mais comum é alface.
+
+Segundo Figueira (2005), caracteriza-se por ser uma planta herbácea, muito delicada, com caule diminuto não ramificado. As folhas são muito grandes, lisas ou crespas, fechando-se ou não na forma de “ cabeça ”, estando presas ao caule.
+
+A principal vantagem do uso de Lactuca sativa como alvo nos estudos alelopáticos reside na sensibilidade da espécie, mesmo em baixas concentrações de aleloquímicos. Além disso, de acordo com Souza (2005), a espécie apresenta outras peculiaridades que favorecem sua utilização, como germinação rápida, crescimento linear insensível às diferenças de pH em ampla faixa de variação e insensibilidade aos potenciais osmóticos.
+
+Visto a importância do estudo de plantas com possíveis efeitos alelopáticos é justificado pela necessidade do desenvolvimento de uma agricultura sustentável. O objetivo deste trabalho foi avaliar a influência de três diferentes solos superficiais (solo de eucalyptus urophylla, solo de eucalyptus camaldulensis, e Latossolo vermelho de pastagem) na germinação e desenvolvimento de alface em condições de campo.
+
+Federal Minas Gerais – Campus Bambuí, próximo a Unidade Educativa de Produção Agricultura I, retirando-se manualmente a camada superficial próximo ao colo da planta. Realizou-se a desintegração e homogeneização do solo, acondicionando-os em recipientes de aproximadamente 1 dm³.
+
+A semeadura direta nos recipientes foi realizada no dia 10 de novembro de 2009, colocando-se três sementes de alface Regina (Horticeres Sementes), com 98% de taxa de germinação, tratadas com 0,15% de Captan. Os recipientes foram colocados em ambiente com luminosidade controlada, utilizando-se sombrete 50%.
+
+Não foram realizados nenhum tipo de correção química ou fertilização do solo coletado para o cultivo de alface. As irrigações eram feitas diariamente com aproximadamente 2 litros de água em todos os tratamentos.
+
+Após a germinação, as plântulas foram desbastadas deixando somente uma planta central por recipiente. Aos 24 dias após o plantio, foram mensurados o número de folhas, desconsiderando-se apenas os pares
+
+TAB folhas solos.Bambuí, 2009.
+
+** Significativo lidade observado sobre (T1), desenvolvimento demais média dias após o plantio (Figura 2).
+
+cultivado estatisticamente superficial pastagem (T3), como m
+
+F em diferentes solos.Bambuí, 2009 volatilização pelas cotiledonares na contagem.
+
+Os dados foram submetidos à análise de variância e testes de comparações de médias, através do Teste de Tukey a 5% de probabilidade, pelo programa estatístico SISVAR 5.0 (FERREIRA, 2007).
+
+A sementes de alface germinaram normalmente nos solos cultivados por E. urophylla e E. camaldulensis, já no Latossolo vermelho de pastagem a germinação foi retardada, possivelmente devido ao alto teor de argila deste solo, que se mostrou propício à compactação desde as primeiras irrigações (Figura 1).
+
+Figura 1 – Alface submetida a diferentes tratamentos
+
+Na tabela 1 são apresentados os dados referentes à análise da variância, pode-se observar que entre os tratamentos houve diferenças estatisticamente significantes, podemos avaliar esta diferença analisando o nível do valor Pr, gerado pelos programas estatísticos em relação ao Fc (Valor de F calculado), se o valor Pr é menor que o nível de significância do teste, indica diferença estatística entre os tratamentos.
+
+Este método equivale à comparação do
+
+Fc com o Ft (Valor F tabelado), neste caso, Pr equivale a 0,0222 para a fonte de variação (FV) tratamento, sendo menor que 0,05 (nível de significância do teste F), já no caso da repetição, não houve diferenças estatísticas entre si, pois Pr é 0,9263 &gt; 0,05; o que é desejável para um experimento.
+
+REVISTA AGROGEOAMBIENTAL - ABRIL 2010
+
+TABELA 1. Análise da Variância do Número de folhas de Lactuca sativa cultivada em diferentes solos.Bambuí, 2009.
+
+FVGLSQQMFCPr &gt; Fc
+
+CV (%)38.20
+
+** Signifi cativo ao nível de signifi cância de 0,05 de probabilidade
+
+Na avaliação do número de folhas foi observado que para as plantas semeadas diretamente sobre solo superfi cial cultivado com E. urophylla (T1), obteve-se boa taxa de germinação, com desenvolvimento estatisticamente semelhante aos demais tratamentos, porém sobressaindo-se com média de seis folhas totalmente formadas aos 24 dias após o plantio (Figura 2).
+
+Já as alfaces semeadas em solo superfi cial cultivado com E. camaldulensis (T2), foi estatisticamente diferente em relação ao solo superfi cial de Latossolo vermelho, cultivado com pastagem (T3), como mostra a Figura 2.
+
+N° Folhas de Lactuca sativa em diferentes solos ab b
+
+FIGURA 2 – Número de folhas de alface cultivada em diferentes solos.Bambuí, 2009
+
+A alelopatia pode ser ocasionada por volatilização de compostos, liberação de compostos pelas folhas, lixiviação, biodegradação de folhas no solo por microorganismos e exudação das raízes. Segundo Ferreira e Borghetti (2004), esta interferência sobre o desenvolvimento de outra planta pode ser indireta, por meio de transformação destas substâncias no solo pela atividade de microorganismos.
+
+O E. camaldulensis é uma espécie que possui alelopatia sobre algumas culturas, interferindo no seu desenvolvimento, assim como outras espécies fl orestais. Souza et. al (2007), ao analisarem o comportamento da alface germinada em diferentes concentrações do extrato aquoso de Aroeira (Schinus terebinthifolius), observaram que houve um efeito alelopático desta espécie sobre a germinação da alface na concentração de 100% do extrato. Indicando a possível presença de um composto inibidor do desenvolvimento desta cultura em áreas anteriormente cultivadas com aroeira.

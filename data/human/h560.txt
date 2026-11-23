@@ -1,0 +1,73 @@
+4(UFSCar-SP) Seja a matriz M = (mij)2 Ο 3, tal que b)Sendo Mt a matriz transposta de M, calcule o produto M 9 Mt.
+
+Matemática 4
+
+6(UFMT) Uma empresa fabrica três produtos. Suas despesas de produção estão divididas em três categorias (Tabela I). Em cada uma dessas categorias, faz-se uma estimativa do custo de produção de um único exemplar de cada produto. Faz-se, também, uma estimativa da quantidade de cada produto a ser fabricado por estação (Tabela I).
+
+Tabela I
+
+Custo de produção por item (em dólares)
+
+Matéria-prima Pessoal Despesas gerais
+
+Categorias Produto
+
+As tabelas I e I podem ser representadas, respectivamente, pelas matrizes a) Verdadeiro b) Verdadeiro c) Falso
+
+O custo com despesas gerais para o outono é representado pelo produto da 3 linha de M pela 2 coluna de P, isto é, o elemento a de MP, cujo valor é 1900 dólares.
+
+A empresa apresenta a seus acionistas uma única tabela mostrando o custo total por estação de cada uma das três categorias: matéria-prima, pessoal e despesas gerais. A partir das informações dadas, julgue os itens:
+
+a)A tabela apresentada pela empresa a seus acionistas é representada pela matriz MP de ordem 3 Ο 4.
+
+b)Os elementos na 1a linha de MP representam o custo total de matéria-prima para cada uma das quatro estações.
+
+c)O custo com despesas gerais para o outono será 2 160 dólares.
+
+A matriz produto M 9 N representa o custo da produção de: a)1 diac)3 diase)5 dias b)2 diasd)4 dias
+
+A matriz que mostra a quantidade diária mínima (em gramas) de proteínas, gorduras e carboidratos fornecida pela ingestão daqueles alimentos é:
+
+1(UEL-PR) Uma nutricionista recomendou aos atletas de um time de futebol a ingestão de uma quantidade mínima de certos alimentos (fruta, leite e cereais) necessária para uma alimentação sadia. A matriz D fornece a quantidade diária mínima (em gramas) daqueles alimentos. A matriz M fornece a quantidade (em gramas) de proteínas, gorduras e carboidratos fornecida por grama ingerido dos alimentos citados.
+
+A matriz que mostra a quantidade diária mínima (em gramas) de proteínas, gorduras e carboidratos é dada pelo produto:
+
+c)a soma das quantidades de produtos do tipo P3 vendidos pelas três lojas é 40.
+
+d)a soma das quantidades de produtos do tipo Pi vendidos pelas lojas Li, i = 1, 2, 3 é 52.
+
+e)a soma das quantidades dos produtos dos tipos P1 e P2 vendidos pela loja L1 é 45.
+
+tipos de produtos, P1, P2 e P3. A matriz a seguir descreve a quantidade de cada produto vendido por cada loja na pri - meira semana de dezembro. Cada elemento aij da matriz indica a quantidade do produto Pi vendido pela loja Lj, i, j = 1, 2, 3.
+
+(08)Se A = [aij]4 Ο 4 em que aij =, então um aluno acertou todas as questões.
+
+13(UFG) Após uma prova de 4 questões aplicada a 4 alunos, o professor construiu uma matriz (A) em que cada linha corresponde a um aluno e cada coluna às questões da prova, colocou 0 (zero) se o aluno errou a questão e 1 (um) se acertou. Com base nesse enunciado podemos afirmar:
+
+(01)Se cada aluno acertou apenas 1 questão, a matriz pode ser a matriz identidade se as questões acertadas são distintas.
+
+(02)Se um aluno tirou zero na prova, o determinante da matriz é zero.
+
+(04)A única situação em que A2 = 0 é se todos os alunos tirarem zero na prova.
+
+1 se i &gt; j
+
+32.É incorreta. A seria uma matriz com pelo menos duas linhas iguais. Então, det A = 0.
+
+2(ENEM) Uma companhia de seguros levantou dados sobre os carros de determinada cidade e constatou que são roubados, em média, 150 carros por ano. O número de carros roubados da marca X é o dobro do número de carros roubados da marca Y, e as marcas X e Y juntas respondem por cerca de 60% dos carros roubados. O número esperado de carros roubados da marca Y é:
+
+Substituindo em, obtemos: 2y 0 y = 90 Θ 3y = 90 Θ y = 30
+
+Pelos dados do problema, temos:
+
+3(Unesp-SP) A agência Vivatur vendeu a um turista uma passagem que foi paga, à vista, com cédulas de 10, 50 e 100 dólares, num total de 45 cédulas. O valor da passagem foi 1950 dólares e a quantidade de cédulas recebidas de 10 dólares foi o dobro das de 100. O valor, em dólares, recebido em notas de 100 pela agência na venda dessa passagem foi:
+
+O valor, em dólares, recebido em notas de 100 pela agência, na venda da passagem, foi 10 9 100 = 1000.
+
+Se x for o número de notas de 50 dólares e y o número de notas de 100 dólares, então 2y será o número de notas de 10; portanto:
+
+4(UFC) Se um comerciante misturar 2 kg de café em pó do tipo I com 3 kg de café em pó do tipo I, ele obterá um tipo de café cujo preço é R$ 4,80 o quilograma. Mas, se misturar 3 kg de café em pó do tipo I com 2 kg de café do tipo I, a nova mistura custará R$ 5,20 o quilograma. Os preços do quilograma do café do tipo I e do quilograma do café do tipo I são, respectivamente:
+
+Em um certo dia, ele deu uma volta completa no muro externo, atravessou a ponte e deu uma volta completa no muro interno. Esse trajeto foi completado em 5320 passos. No dia seguinte, ele deu duas voltas completas no muro externo, atravessou a ponte e deu uma volta completa no muro interno, completando esse novo trajeto em 8120 passos. Pode-se concluir que a largura σ do fosso, em passo, é:
+
+1(Fuvest-SP) Um caminhão transporta maçãs, peras e laranjas, num total de 10000 frutas. As frutas estão acondicionadas em caixas (cada caixa só contém um tipo de fruta), sendo que cada caixa de maçãs, peras e laranjas tem, respectivamente, 50 maçãs, 60 peras e 100 laranjas e custa, respectivamente, 20, 40 e 10 reais. Se a carga do caminhão tem 140 caixas e custa 30 reais, calcule quantas maçãs, peras e laranjas estão sendo transportadas.

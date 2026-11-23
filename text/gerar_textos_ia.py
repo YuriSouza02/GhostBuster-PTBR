@@ -105,7 +105,7 @@ DIRETRIZES:
 
         except Exception as e:
             tentativas += 1
-            print(f"Erro no texto i{i}: {e}. Tentando novamente em 5 segundos...")
-            time.sleep(5)
+            print(f"Erro no texto i{i}: {e}. Tentando novamente em 60 segundos...")
+            time.sleep(60)
 
 print(f"\nEtapa 2 concluída! Todos os {total_arquivos} textos de IA foram salvos em '{pasta_ia}/'.")

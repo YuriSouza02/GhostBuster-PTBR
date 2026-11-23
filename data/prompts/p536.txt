@@ -1,0 +1,1 @@
+Analise a relevância das normas e convenções para a representação de projetos arquitetônicos, considerando as divergências entre a NBR 6492/94 e as práticas profissionais, bem como os desafios da padronização diante do uso de ferramentas computacionais.

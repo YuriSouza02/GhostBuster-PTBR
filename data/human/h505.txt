@@ -1,0 +1,155 @@
+Informamos que é de inteira responsabilidade do autor a emissão de conceitos.
+
+Nenhuma parte desta publicação poderá ser reproduzida por qualquer meio ou forma sem a prévia autorização da Editora Sociesc.
+
+A violação dos direitos autorais é crime estabelecido na Lei nº 9.610/1998 e punido pelo art. 184 do Código Penal.
+
+Neste livro, apresentamos as noções básicas e os principais conceitos estatísticos. Essas primeiras noções auxiliarão nas demais disciplinas do curso que também são vinculadas, especialmente, na compreensão da estrutura e do conjunto de operações estatísticas e análise de dados.
+
+No primeiro capítulo, vamos estudar os conceitos gerais desde a definição do problema até a coleta de dados, definição de população, amostra e tipos de variáveis. Na sequência, conheceremos um pouco da distribuição de frequências, síntese de dados qualitativos e quantitativos com e sem intervalo de classe. Já no terceiro capítulo, compreenderemos as medidas de posição, tendência central e separatrizes de uma distribuição de dados. No quarto capítulo, estudaremos as medidas de dispersão tais como amplitude, variância, desvio padrão e coeficiente de variação. No quinto capítulo, vamos compreender a teoria básica de probabilidades, espaço amostral, evento e tipos de probabilidades. Na sequência, veremos modelos de distribuições contínuas de probabilidades como qui-quadrado e “ t ” de student. No sétimo capítulo, compreenderemos os intervalos de confiança para cada conceito estatístico e, por fim, no último capítulo, estudaremos teste de hipóteses, conceitos fundamentais e testes de significância.
+
+A importância do conhecimento dos conceitos estatísticos para o gestor é percebida no seu cotidiano, já que suas tarefas dependem de atividades como a leitura de gráficos, gerenciamento de dados, análise de processos e tomada de decisão. Portanto, os profissionais devem buscar conhecer métodos estatísticos que venham a contribuir para o desempenho de suas funções, com segurança e integração.
+
+Lembre-se de que a sua passagem por esta disciplina será também acompanhada pelo Sistema de Ensino UniSociesc, seja por correio postal, fax, telefone, e-mail ou Ambiente Virtual de Aprendizagem. Entre sempre em contato conosco quando surgir alguma dúvida ou dificuldade.
+
+Toda a equipe terá satisfação em atendê-lo(a), pois seu desenvolvimento intelectual e profissional, nesta jornada, é o nosso maior objetivo.
+
+Acredite no seu sucesso e tenha bons momentos de estudo!
+
+Equipe EaD UniSociesc
+
+Organização didático-pedagógica
+
+Capítulo 1 Conceitos Gerais
+
+8. Tipos de Váriaveis Em síntese Atividades de autoaprendizagem
+
+Capítulo 2 Distribuição de Frequência
+
+1. Conceitos Gerais 2. Elementos de uma Distribuição de Frequência
+
+4.1 Distribuição de Frequência sem Intervalos de Classe 4.2 Distribuição de Frequência com Intervalos de Classe 4.3 Diagrama de Pareto e Diagrama de Pontos
+
+1.4.1 Níveis de Confiança e Valores Críticos 2. Intervalo de Confiança para a Média 2.1 Quando a Variância é Conhecida 2.2 Quando a Variância é Desconhecida 2.3 Usando a Distribuição T, de Student 2.4 Intervalo de Confiança para a Diferença de Duas Médias 3. Intervalos de Confiança para Proporção
+
+3.1 Intervalo de Confiança para a Diferença de duas Proporções 4. Tamanho Mínimo da Amostra 5. Intervalo de Confiança para a Variância 6. Intervalo de Confiança para o Desvio Padrão 7. Intervalo de Confiança para a Proporção
+
+Em síntese Atividades de autoaprendizagem
+
+Capítulo 7 Testes de Hipóteses
+
+1. Introdução 2. Conceitos Fundamentais
+
+2.1 Hipótese Estatística 2.2 Tipos de Hipótese 2.3 Hipóteses Relativas a uma Média
+
+2.3.1 Estatística para Testes Determinando Hipóteses
+
+Relativas à Média 2.4 Inferências Envolvendo Duas Médias 3. Testes de Significância 3.1 Teste de Significância para Médias 3.2 Teste de Significância para Variâncias
+
+3.2.1 Estatística para Teste de Determinação da Variância 3.2.2 Estatística para Teste de Determinação da Variância
+
+3.2.3 Hipóteses Envolvendo Duas Variâncias 3.3 Teste de Significância para Proporções 3.4 Teste de Significância para a Igualdade de Duas Médias 3.5 Teste de Significância para a Igualdade de Duas Variâncias 3.6 Teste de Significância para a Igualdade de Duas Proporções
+
+Em síntese Atividades de autoaprendizagem
+
+Referências Anexos Respostas Sobre o autor
+
+UNISOCIESC - CENTRO UNIVERSITÁRIO SOCIESC9
+
+Glossário
+
+Apresenta o significado de uma palavra ou expressão, auxiliando no entendimento do conteúdo. Esse significado fica bem próximo da palavra a qual se refere, para facilitar a dinâmica da leitura.
+
+Pense a respeito
+
+São questionamentos ou citações que têm o intuito de provocar uma reflexão, estimulando seu senso crítico.
+
+10ESTATÍSTICA I
+
+Tenha em mente
+
+São os conceitos-chave, do assunto que se está estudando, destacados.
+
+Na prática
+
+Traz situações que vão exemplificar os assuntos estudados, demonstrando de que forma você pode agir na sua prática profissional.
+
+UNISOCIESC - CENTRO UNIVERSITÁRIO SOCIESC11
+
+Em síntese
+
+É a conclusão do capítulo. Retoma os principais conteúdos abordados, para que você relembre o que é essencial ao seu conhecimento.
+
+Saiba mais
+
+São indicações comentadas de livros, filmes e sites que podem ajudar você a aprofundar e contextualizar os conteúdos apresentados.
+
+Atividade de autoaprendizagem
+
+São questões que buscam testar seu conhecimento sobre os conteúdos estudados.
+
+Capítulo 1
+
+14ESTATÍSTICA I
+
+Todas as ciências têm suas raízes na história do homem. A
+
+Matemática, considerada como “ a ciência que une a clareza do raciocínio à síntese da linguagem ”, teve origem no convívio social, das trocas, da contagem, com caráter prático, utilitário, empírico. A Estatística, ramo da Matemática Aplicada, teve origem semelhante.
+
+Desde a antiguidade vários povos já registravam o número de habitantes, nascimentos, óbitos, faziam estimativas da riqueza individual e social, distribuíam equitativamente terras ao povo, cobravam impostos e realizavam inquéritos quantitativos por processos que hoje chamaríamos “ estatísticas ”.
+
+Na Idade Média, colhiam-se informações, geralmente com finalidades tributárias ou bélicas. A partir do século XVI, começaram a surgir as primeiras análises sistemáticas de fatos sociais (batizados, casamentos, funerais), originando as primeiras tábuas e tabelas.
+
+No século XVIII, o estudo de tais fatos foi adquirindo uma feição verdadeiramente científica. Godofredo Achenwall batizou a nova ciência com o nome de Estatística, determinando o seu objetivo e suas relações com as ciências. As tabelas tornaram-se mais completas, surgiram as representações gráficas e o cálculo de probabilidades. A Estatística deixou de ser uma atividade de simples catalogação de dados numéricos coletivos para se tornar o estudo de como chegar a conclusões sobre o todo (população) partindo de observações de parte deste todo (amostras).
+
+Atualmente, o público leigo posiciona-se em dois extremos divergentes e igualmente errôneos quanto à validade das conclusões estatísticas: ou crê em sua infalibilidade ou afirma que elas nada provam. Quem pensa assim ignora os objetivos, o campo e o rigor do método estatístico; ignora a Estatística, quer teórica, quer prática, ou a conhece muito superficialmente. Na era da energia nuclear, os estudos estatísticos têm avançado rapidamente e, com seus processos e técnicas, têm contribuído para a organização dos negócios e recursos do mundo moderno.
+
+UNISOCIESC - CENTRO UNIVERSITÁRIO SOCIESC15
+
+Em geral, quando as pessoas se referem ao termo estatística o fazem no sentido da organização e descrição dos dados (estatística do Ministério de Educação e outras), de modo que desconhecem que o aspecto essencial da Estatística é o de proporcionar métodos inferenciais, que permitam conclusões que transcendam os dados obtidos inicialmente.
+
+Assim, a análise e a interpretação dos dados estatísticos tornam possível o diagnóstico de uma empresa, o conhecimento de seus problemas, condições de funcionamento e da produtividade, bem como a formulação de soluções apropriadas e um planejamento objetivo de ação.
+
+No mundo atual, a empresa é uma das vigas-mestra da Economia dos povos. A direção de uma empresa, de qualquer tipo, incluindo as estatais e governamentais, exige de seu administrador a importante tarefa de tomar decisões, e o conhecimento e o uso da estatística facilitarão o trabalho de organizar, dirigir e controlar a empresa.
+
+Por meio de sondagem, coleta de dados e recenseamento de opiniões podemos conhecer a realidade geográfica e social, os recursos naturais, humanos e financeiros disponíveis, as expectativas da
+
+DEFINIÇÃO2
+
+A Estatística é uma parte da Matemática Aplicada que fornece métodos para a coleta, organização, descrição, análise e interpretação de dados e para a utilização dos mesmos na tomada de decisões. A parte que trata da coleta, organização e descrição dos dados é denominada Estatística Descritiva; já a parte que lida com a análise e interpretação dos dados chama-se Estatística Indutiva ou Inferencial.
+
+ESTATÍSTICA NAS EMPRESAS3
+
+16ESTATÍSTICA I comunidade sobre a empresa, e estabelecer suas metas e seus objetivos, com maior possibilidade destes serem alcançados a curto, médio e longo prazo.
+
+A Estatística ajudará em tal trabalho, na seleção e organização da estratégia a ser adotada no empreendimento e, ainda, na escolha de técnicas de verificação e avaliação da quantidade e da qualidade do produto e mesmo dos possíveis lucros e perdas.
+
+Hoje, o homem, em suas múltiplas atividades, lança mão de processos e técnicas estatísticas, e estudando-as pode evitar o erro das generalizações apressadas a respeito de tabelas e gráficos apresentados em jornais, revistas e televisão, frequentemente cometido quando se conhece apenas “ por cima ” um pouco de Estatística.
+
+Tendo em vista os tópicos abordados até o momento, precisamos, também, ter em mente algumas razões que nos levam a estudar estatística:
+
+Tudo o que foi pensado e planejado precisa ficar registrado e documentado para evitar esquecimentos, garantir o bom uso do tempo, da energia e do material e, ainda, ter um controle eficiente do trabalho. O esquema do planejamento é o plano, que pode ser resumido, com o auxílio da Estatística, em tabelas e gráficos capazes de facilitar a compreensão visual dos cálculos matemático-estatísticos que lhes deram origem.
+
+APLICAÇÕES4
+
+UNISOCIESC - CENTRO UNIVERSITÁRIO SOCIESC17 comunidade sobre a empresa, e estabelecer suas metas e seus objetivos, com maior possibilidade destes serem alcançados a curto, médio e longo prazo.
+
+A Estatística ajudará em tal trabalho, na seleção e organização da estratégia a ser adotada no empreendimento e, ainda, na escolha de técnicas de verificação e avaliação da quantidade e da qualidade do produto e mesmo dos possíveis lucros e perdas.
+
+Hoje, o homem, em suas múltiplas atividades, lança mão de processos e técnicas estatísticas, e estudando-as pode evitar o erro das generalizações apressadas a respeito de tabelas e gráficos apresentados em jornais, revistas e televisão, frequentemente cometido quando se conhece apenas “ por cima ” um pouco de Estatística.
+
+Tendo em vista os tópicos abordados até o momento, precisamos, também, ter em mente algumas razões que nos levam a estudar estatística:
+
+Tudo o que foi pensado e planejado precisa ficar registrado e documentado para evitar esquecimentos, garantir o bom uso do tempo, da energia e do material e, ainda, ter um controle eficiente do trabalho. O esquema do planejamento é o plano, que pode ser resumido, com o auxílio da Estatística, em tabelas e gráficos capazes de facilitar a compreensão visual dos cálculos matemático-estatísticos que lhes deram origem.
+
+APLICAÇÕES4
+
+• O raciocínio estatístico é amplamente utilizado no governo e na administração;
+
+• A estatística é uma ferramenta para tomada de decisões;
+
+• O conhecimento de estatística auxilia na leitura crítica de jornais, revistas, artigos e outros.
+
+Atualmente, quase todo acréscimo de conhecimento resulta da observação e do estudo. Embora muito desse conhecimento, inicialmente, tenha sido observado por acaso, a verdade é que desenvolvemos processos científicos para seu estudo e para adquirirmos tais conhecimentos. Sendo assim, o método é um conjunto de meios dispostos convenientemente para se chegar a um fim.
+
+Dos métodos científicos, vamos destacar o método experimental e o estatístico. O método experimental consiste em manter constantes todas as causas (fatores), menos uma, e variar esta causa de modo que o pesquisador possa descobrir seus efeitos, caso existam. É o método preferido no estudo da Física e da Química. O método estatístico, diante da impossibilidade de manter as causas constantes, admite todas essas causas presentes variando-as, registrando essas variações e procurando determinar, no resultado final, a influência que cabe a cada uma delas. É amplamente aplicado nas Ciências Sociais. Um exemplo é a determinação das causas que definem o preço de uma mercadoria.

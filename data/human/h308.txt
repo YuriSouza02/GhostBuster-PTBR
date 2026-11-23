@@ -1,0 +1,45 @@
+sangue de peixe
+
+O monitoramento do estado de saúde dos peixes é imprescindível para o manejo sanitário da produção, seja de grande ou pequeno porte. A hematologia clínica é uma ferramenta que permite a realização de diagnóstico de patologias e pode atuar como um indicador prognóstico das condições patológicas, especialmente quando se considera as alterações morfológicas nas células sanguíneas (SATAKE et al., 2009). Estas avaliações permitem identificar a resposta dos peixes, quando doentes, de maneira rápida, prática e de baixo custo.
+
+No entanto, para utilizar a hematologia no monitoramento sanitário de uma piscicultura é necessário investir no treinamento de pessoal especializado, tanto para a colheita quanto para o processamento e a interpretação dos resultados. O exame hematológico exige que a colheita sanguínea seja realizada de forma rápida e sem causar estresse adicional aos animais, pois a captura, a contenção e a punção do animal realizadas de formas inadequadas podem ocasionar alterações nos parâmetros sanguíneos avaliados.
+
+Este documento tem por objetivo apresentar os procedimentos básicos para colheita sanguínea em peixes, pois constitui o primeiro passo para o sucesso no estudo hematológico. A colheita é composta, basicamente, por quatro procedimentos, que são: captura do animal; contenção, que pode ser química ou mecânica; punção do vaso sanguíneo ou coração e acondicionamento do sangue.
+
+Os animais devem ser capturados dos viveiros ou tanques com auxílio de redes ou puçás. Não é necessário fazer a despesca total para a colheita de sangue; é realizada com uma amostra que pode ser de dois, cinco, dez ou quantos exemplares forem necessários para o trabalho. A colheita pode ser feita em peixe saudável ou doente, dependendo do objetivo do estudo. Este procedimento exige uma certa habilidade do operador, mas não requer capacitação específica. O peixe deve ser capturado considerando condições adequadas, tanto do ambiente como do animal, ou seja, a temperatura da água não deve estar muito baixa e os peixes devem estar em jejum por pelo menos 12 horas. Deve-se evitar o estresse e cuidar para evitar traumas e retirada do muco do peixe em excesso. Dessa forma, o animal poderá ser reintroduzido ao cultivo após a colheita, sem o risco de morrer.
+
+Para a colheita correta do sangue, o peixe deve estar contido adequadamente, de preferência com um pano úmido sobre os olhos (Figura 1). Em alguns casos é indicado o uso de anestésicos para diminuir o estresse nos peixes, mas estes também podem ocasionar alterações hematológicas e, portanto, devem ser utilizados com algumas restrições e na dosagem indicada para cada espécie e idade (BOLASINA, 2006; INOUE et al., 2004; SUDAGARA et al., 2009; VELISEK et al., 2007). Por isso, a contenção mecânica é a mais adequada e prática para este procedimento, sendo necessárias habilidade e rapidez para ser eficiente.
+
+Captura dos Peixes Contenção dos Peixes
+
+Punção do Vaso Sanguíneo ou Coração
+
+Entre os acessos existentes para realizar a punção sanguínea, a venopunção de vasos localizados na região caudal tem sido mais explorada. Este método proporciona uma colheita rápida, mas é necessário acertar a localização do vaso corretamente, para que este seja canulado de forma adequada, sem ocasionar muitas lesões no animal. A coluna vertebral facilita a utilização desse acesso, pois a artéria e a veia caudal situam-se em sua face ventral. Utiliza-se, portanto, a coluna vertebral para orientar a localização do vaso sanguíneo.
+
+É necessário utilizar uma seringa com agulha, geralmente banhada em anticoagulante (EDTA 3%). Ela deve ser inclinada em torno de 45° e realizada a penetração em direção à região ventral da coluna vertebral, local onde se localizam a artéria e a veia caudal. A inclinação mais apropriada para realizar esta técnica pode variar de acordo com a espécie, podendo ser realizada até com 90°, orientando-se pela linha medial da região ventral, utilizada principalmente em peixes siluriformes como os surubins (Pseudoplatystoma spp.).
+
+Não se deve exercer pressão negativa desnecessária após a canulação do vaso sanguíneo, pois este procedimento implica na ruptura das células vermelhas do sangue, apresentando-se como discreta hemólise após a sedimentação das células sanguíneas.
+
+Esta técnica pode não ser eficiente em peixes ornamentais de pequeno porte e alevinos em geral. Nestas situações, recomenda-se a indução anestésica até o estágio de anestesia cirúrgica e corte completo do pedúnculo caudal com auxílio de bisturi (Figura 2a).
+
+Procedimentos Básicos para Colheita de Sangue em Peixes Foto: Santiago Benites de Pádua
+
+O sangue deverá ser colhido em um capilar para dosagem do percentual de hematócrito (Figura 2b) e extensões sanguíneas deverão ser confeccionadas a partir do sangue contido no capilar. Na primeira gota de sangue, que flui logo após o corte, pode-se realizar a pipetagem de sangue para realizar a contagem de eritrócitos, imprescindível para leucometria e trombometria global realizada por métodos indiretos em peixes. A principal desvantagem desta técnica é a necessidade do sacrifício dos peixes, além da contaminação do sangue com fluidos extracelulares dos tecidos próximos aos que foram cortados.
+
+Entre outros acessos, a punção branquial e a punção intracardíaca também são utilizadas, principalmente em situações em que a venopunção caudal não pode ser realizada ou as peculiaridades anatômicas dos peixes não permitem e / ou dificultam a realização desta técnica.
+
+A punção branquial e a punção intracardíaca têm sido utilizadas em algumas espécies de peixes. Quando realizada a punção cardíaca em surubim híbrido, após penetrar a agulha na região da linha média caudal às brânquias, deve-se inclinar a seringa para o sentido
+
+Figura 2. Colheita sanguínea em juvenil de surubim híbrido (Pseudoplatystoma reticulatum x P. corruscans) por meio do corte do pedúnculo caudal após estágio de anestesia cirúrgica com óleo-de-cravo (50 mg L). a) Corte do pedúnculo caudal com auxílio de bisturi; b) colheita de sangue utilizando um capilar de microhematócrito.
+
+a b sanguíneas e também para pesquisa de hemoparasitos. Para este procedimento pode-se utilizar o sangue que restou na agulha, o qual encontra-se isento de anticoagulante. Dessa forma, as extensões serão de boa qualidade e as células sanguíneas estarão isentas de alterações determinadas pelos anticoagulantes, bem como pelo armazenamento.
+
+Para que seja realizado este tipo de acesso na colheita sanguínea, a utilização de anestésicos torna-se fundamental, a fim de reduzir o sofrimento animal. Por se tratar de um órgão vital, este tipo de colheita sanguínea deve ser realizada de forma correta, para que não resulte em áreas de degeneração e necrose no miocárdio, que pode ser fatal, principalmente em peixes de pequeno porte.
+
+Após o procedimento da punção sanguínea utilizando seringas, o sangue deve ser homogeneizado por inversão e acondicionado em tubos apropriados; geralmente empregando-se microtubos de polipropileno. Para a transferência do sangue contido na seringa, a agulha deve ser retirada e o bico da seringa levado próximo à superfície interna do microtubo; em seguida, deve ser exercida leve pressão sobre o êmbolo para que o sangue seja transferido sem causar turbilhonamento do mesmo, escorrendo pela parede do microtubo (Figura 4).
+
+Logo após a colheita do sangue recomenda-se a confecção das extensões sanguíneas (Figura 5). Estas extensões serão fixadas, coradas e utilizadas posteriormente para contagem diferencial de células
+
+Acondicionamento do Sangue após Colheita Sanguínea
+
+Figura 4. Acondicionamento do sangue em um microtubo de polipropileno.

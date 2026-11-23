@@ -1,0 +1,113 @@
+eXERCÍCIOS DE mECANIZAÇÃO AGRÍCOLA ufv prova 2
+
+1) Um agricultor tem em sua propriedade um trator de pneus de potência nominal igual a 65 cv. Ele está interessado em adquirir um arado de discos (4 x 28 ”). Sabendo que o solo predominante em sua região é de textura arenosa e velocidade de aração de 6,0 Km / h e profundidade de 20 cm, pergunta-se se o agricultor poderá comprar este arado para trabalhar nessas condições.
+
+2) Qual o maior arado de discos que pode ser tracionado por um trator de pneus de potência nominal igual a 65 cv, trabalhando num solo Franco-Arenoso (a = 2,4; b=0,045; nb = 0,65), com uma velocidade = 6,0 km / h e profundidade de trabalho = 30 cm. (nº máximo de discos = 5).
+
+3) Selecionar um arado de discos, determinando:
+
+largura de trabalho
+
+capacidade de trabalho efetiva
+
+área trabalhada por dia (8 h / dia)
+
+Dados: Trator = Pot. Nominal de 80 cv; solo de textura média (franco); b de 60%; velocidade de trabalho de 6,5 Km / h; profundidade de corte de 25 cm e fator de campo de 0,75.
+
+5) Um agricultor tem em sua propriedade um trator de pneus de potência nominal igual a 80 cv. Ele está interessado em adquirir um arado de 5 x 26 ”. Sabendo-se que o solo predominante em sua região é de textura média, b = 65%; a velocidade normal de aração é de 6,0 Km / h e profundidade de 25 cm, pergunta-se se o agricultor poderá comprar este arado para trabalhar nestas condições. E se o solo fosse de textura argilosa?
+
+6) Dimensionar a grade mais indicada para ser tracionada por um trator de pneus de 85 cv de potência nominal, num solo Franco - Argiloso a 7,0 Km / h.
+
+7) Poderá o trator de pneus VALMET 138.4, 140 cv de potência nominal, tracionar uma grade pesada (aradora) modelo TRCH 12 X 32 ” da NICHOLA - ROME de massa igual a 3825 kg, num solo Franco - Arenoso a uma velocidade de 7,0 Km / h? E se o solo fosse de textura Franco-Argilosa?
+
+8) Um trator de pneus de potência nominal igual a 80 cv poderá tracionar um subsolador de 3 hastes num solo de textura média (b = 65%, a = 200) com uma velocidade de 6,0 Km / h e profundidade de trabalho igual a 45 cm? Caso não possa tracionar e o produtor já tiver comprado o referido subsolador, que recomendação você daria para que ele possa trabalhar com este trator?
+
+9) Explique as regulagens possíveis de serem feitas nos arados de discos e nas grades indicando como elas afetam a largura e a profundidade de trabalho.
+
+10) Como você poderia detectar uma possível presença de camadas compactadas em uma determinada área? Qual o procedimento mais recomendável para que o solo retorne ao seu estado original?
+
+11) Com relação à função a ser executada, caracterize as grades.
+
+12) Considerando um conjunto trator-arado de 3 discos de 28 ”, trabalhando a uma velocidade de 6,0 Km / h, determinar:
+
+a) Capacidade de trabalho efetiva (f = 0,7)
+
+b) Tempo gasto para preparar 1,0 ha.
+
+c) Número de dias a serem gastos trabalhando 10 h / dia.
+
+13) Conjunto Trator – Grade
+
+Grade de 36 discos de 18 ” (Tandem) = 2 passadas
+
+Velocidade = 2 m / s
+
+a) CTe =?
+
+b) Tempo gasto para 100 ha?
+
+f = 0,7
+
+14) Quanto tempo será necessário para o preparo de 80 ha de terreno com um arado de aiveca de 5 aivecas (30 cm cada) e uma grade de discos de dupla ação de 28 discos, tracionadas por um trator nas seguintes velocidades: aração = 6,5 Km / h; gradagem = 7,5 Km / h e f(arado) = 0,7; f(grade) = 0,75.
+
+15) Quanto dias úteis (10 h / dia) serão necessários para preparar 250 ha de terreno destinados a implantação de uma nova cultura, com 02 arados de discos de 4 x 30 ” e com 02 grades em Tandem de 48 discos, tracionados por um trator nas seguintes velocidades:
+
+16) Dimensione os implementos a serem utilizados (arado de discos e grade de dupla-ação) para preparar uma área de 300 ha, com o prazo máximo 35 dias úteis, trabalhando 8 h / dia. Sabe-se que será utilizado o preparo convencional (01 aração e 02 gradagens), nas seguintes condições:
+
+17) Quantos dias serão necessários para preparar o solo e efetuar o plantio de soja numa área de 30 ha com os seguintes implementos:
+
+Arado: 1 arado de discos de 3 x 26 ”, V = 6,0 Km / h e f = 0,7
+
+Grade: Dupla ação em Tandem de 28 discos, V = 7,0 Km / h e f = 0,8
+
+Semeadora-adubadora: 10 linhas, L = 4,50 m, V = 5,0 Km / h e f = 0,6
+
+(Considerar uma jornada de trabalho de 10 h / dia).
+
+18) Considerando que um conjunto trator-grade aradora off-set de 20 discos gasta 6 horas (já incluindo as 2 passadas) para gradear uma área de 5,0 ha numa velocidade de trabalho igual a 6,0 Km / h, determinar:
+
+a) A capacidade de trabalho teórica:
+
+b) A capacidade de trabalho efetiva:
+
+c) A eficiência de campo:
+
+19) No manual do motor de um trator encontramos a seguinte informação com relação ao funcionamento de suas válvulas:
+
+Admissão: 100 APMS e 250 DPMI
+
+Descarga: 150 APMI e 150 DPMS
+
+Determinar o número de graus para cada fase e o ângulo em que as duas válvulas ficam abertas simultaneamente
+
+Supondo que este motor esteja trabalhando a 2000 rpm determinar o tempo (minutos) em que as duas válvulas ficam abertas simultaneamente.
+
+b) Calcular o número de graus para cada fase e o tempo em segundos em que as válvulas ficam abertas simultâneamente, fazendo o diagrama com o cruzamento das válvulas.
+
+d) Trace o diagrama termodinâmico (ciclo real) deste motor descrevendo todas as suas etapas bem como as duas principais diferenças para um motor de ciclo Otto.
+
+22) a) Cite as principais partes fixas e móveis de um MCI
+
+b) Que característica principal é alterada em um motor de combustão interna quando está equipado com turbo-compressor, “ intercooler ” e 4 válvulas por cilindro?
+
+23) a) O trator agrícola New Holland, modelo 8430 DT, está equipado com um motor a 4 tempos de 5.861 cm3 de cilindrada e o seu pistão tem 104 mm de diâmetro percorrendo um curso de 115 mm. Quantos cilindros tem o motor?
+
+24) a) Qual a função do conjunto pistão, biela e virabrequim em um motor de combustão interna?
+
+b) – Complete o quadro abaixo, considerando as diferenças básicas entre os motores de combustão interna de ciclo Otto e Diesel.
+
+Operações
+
+Ciclo Otto
+
+Ciclo Diesel
+
+Admissão
+
+Compressão
+
+Expansão (ignição)
+
+Descarga
+
+25) Quais as regulagens que podem ser feitas em uma enxada rotativa para se obter agregados maiores?

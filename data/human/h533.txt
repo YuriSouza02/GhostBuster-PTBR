@@ -1,0 +1,117 @@
+Este texto fornece indicações a serem seguidas na elaboração de projeto estrutural de lajes nervuradas. O trabalho foi desenvolvido procurando atender as disciplinas relativas a Estruturas de Concreto, ministradas no Curso de Engenharia Civil da Escola de Engenharia de São Carlos - Universidade de São Paulo.
+
+O capítulo um apresenta a tipologia das lajes nervuradas – moldadas no local e as pré-moldadas; no capítulo dois são estudadas as considerações para consideraremse as vinculações, o pré-dimensionamento das dimensões das lajes, as ações atuantes a serem consideradas no projeto e comportamento estático; o capítulo três analisa as verificações de segurança que precisam ser atendidas no dimensionamento das nervuras e da mesa; no capítulo quatro estudam-se as lajes nervuradas moldadas no local e apresenta-se um exemplo de dimensionamento de laje nervurada de edifício; e, no quinto capítulo discutem-se critérios para as lajes pré-moldadas (pré-fabricadas).
+
+Na elaboração deste trabalho usou-se como referência principal a dissertação de mestrado escrita pelo primeiro autor no ano de 1995 na EESC – USP.
+
+A revisão do texto e os desenhos do capítulo 4 foram feitos pelo Eng. Walter Luiz
+
+Andrade de Oliveira aluno de doutorado no Departamento de Engenharia de Estruturas, EESC – USP, estagiário do Programa de Aperfeiçoamento de Ensino – PAE, no segundo semestre de 2007.
+
+Esta edição contempla as indicações da ABNT NBR 6118:2003 – Projeto de estruturas de concreto, em vigor desde Março de 2003 e com edição revisada em Agosto de 2010 pelo Eng. Rodrigo Barros, aluno de doutorado do Departamento de Engenharia de Estruturas – EESC – USP, estagiário do Programa de Aperfeiçoamento de Ensino, no segundo semestre de 2010, junto a disciplina SET 410 – Estruturas de Concreto Armado I.
+
+Atualmente os projetos estão sendo feitos pelos escritórios com assistência de programas computacionais que, a partir do projeto arquitetônico, permitem o estudo da forma estrutural, determinação das ações a considerar, análise estrutural, dimensionamento, verificação dos estados limites de serviço e detalhamento.
+
+Este texto tem, portanto, a finalidade de introduzir o estudante de engenharia civil à arte de projetar as estruturas de concreto armado.
+
+3 VERIFICAÇÃO DA SEGURANÇA COM RELAÇÃO AOS ESTADOS LIMITES 17 3.1 Verificações pertinentes às nervuras 17 3.1.1 Verificação da resistência à ação de momento fletor 17 3.1.2 Verificação da resistência à ação de força cortante 19 3.2 Verificação da resistência da mesa 19 3.2.1 Verificação da segurança com relação ao momento fletor atuante na mesa 19 3.2.2 Verificação da segurança com relação à força cortante na mesa 21 3.3 Verificação das tensões de cisalhamento nas ligações mesa-nervura 21 3.4 Verificação do estado limite de serviço 27
+
+As lajes nervuradas são constituídas por vigas (nervuras) solidarizadas por uma mesa de concreto (Figura 1.1), sendo que as nervuras podem ser moldadas no local ou terem parte das vigas (nervuras) pré-moldadas, com moldagem no local da parte faltante da nervura e da mesa (Figuras 1.1 e 1.12).
+
+Existem algumas particularidades para o cálculo dos esforços solicitantes, no dimensionamento das armaduras longitudinais e transversais e na construção. O conhecimento dessas particularidades, bem como a análise correta desde o projeto até a construção das lajes nervuradas é fundamental para o bom desempenho das mesmas, de maneira segura e econômica.
+
+A crescente necessidade de racionalização na construção civil com a minimização dos custos e prazos vem fazendo das lajes nervuradas uma opção cada vez mais difundida.
+
+Entende-se por lajes nervuradas aquelas que a mesa de concreto resiste às tensões de compressão e as barras das armaduras as tensões de tração, sendo que uma nervura de concreto faz a ligação mesa-armadura, podendo, também absorver tensões de compressão, conforme pode ser visto na figura 1.1 e seguintes. Portanto, o comportamento do conjunto nervura (viga) e mesa (laje) é semelhante ao de uma viga de seção T.
+
+O presente trabalho tem por objetivo servir como roteiro de projeto, desde os processos empregados no cálculo dos esforços solicitantes, verificação quanto à segurança (estado limite de serviço e último), diferenciação entre os diversos tipos de lajes nervuradas, detalhamento do projeto até as recomendações pertinentes à construção. Com este texto pretende-se:
+
+- apresentar os diferentes tipos de lajes nervuradas de concreto armado, hoje empregadas;
+
+- verificações quanto à segurança das lajes nervuradas para os estados limites último e de serviço;
+
+- análise de lajes nervuradas pré-moldadas, incluindo-se a fabricação do elemento pré-moldado e o projeto executivo para a construção;
+
+- servir como roteiro de projeto para as lajes nervuradas, inclusive com exemplos de aplicação.
+
+1.2. TIPOLOGIA DAS LAJES NERVURADAS DE CONCRETO ARMADO
+
+Entende-se por tipologia das lajes nervuradas as várias modalidades de lajes nervuradas encontradas no mercado da construção civil. Neste trabalho consideram-se dois grandes grupos:
+
+- lajes nervuradas moldadas no local;
+
+- lajes nervuradas pré-moldadas.
+
+Capítulo 1 - Introdução 2
+
+Embora o funcionamento estático dos dois grupos seja semelhante, existem algumas diferenças principalmente quanto à construção.
+
+1.2.1 Lajes Nervuradas moldadas no local
+
+As lajes nervuradas moldadas no local são aquelas construídas em toda sua totalidade na obra e na posição definitiva. Existem várias classificações para este tipo de lajes, tanto quanto à forma como quanto aos materiais empregados, conforme podem ser vistos nas figuras seguintes.
+
+Na figura 1.1a mostra-se parte de uma laje nervurada moldada no local, representada no desenho por um corte transversal, de tal modo que para se obter a forma indicada são necessárias fôrmas, posicionadas sobre tablado de madeira, convenientemente apoiado em cimbramento e espaçadas segundo projeto estrutural. Estas fôrmas podem ser em madeira, metálica, fibras de vidro ou plásticas recuperáveis e, portanto, reutilizáveis. Para facilitar a retirada das fôrmas entre as nervuras é conveniente aplicar produto desmoldante antes de posicionarem-se as barras das armaduras. Ainda é possível adotarem-se fôrmas com os planos verticais inclinados, conforme figura 1.1b, facilitando a retirada das fôrmas, por conta da inclinação.
+
+A fôrma inferior (tablado) constituída por madeira compensada, com película plástica para evitar a absorção da água de amassamento do concreto, é apoiada em vigas de madeira ou metálicas que por suas vezes são apoiadas em cimbramento que pode ser em escoras metálicas ou de madeira.
+
+Com a finalidade de evitar o uso de fôrmas entre as nervuras e a face inferior da mesa, é possível usar elementos inertes, sem finalidade estrutural, constituídos por blocos que podem ser cerâmicos, de concreto celular, de poliestireno expandido (isopor), ou de outros materiais, conforme a figura 1.2. Esses elementos ficam incorporados na laje e para posicioná-los há necessidade do tablado inferior. A face inferior da laje coincide com as faces inferiores das nervuras e dos blocos, assim o acabamento arquitetônico em argamassa de cimento, cal e areia ou em gesso pode ser aplicado sem prejuízo da aderência.
+
+Figura 1.2 - Laje nervurada, normal, com as células não aparentes.
+
+A laje nervurada da figura 1.3 é em caixão perdido, pois o projeto arquitetônico prevê forro em concreto aparente, assim, o processo construtivo tem que considerar a construção da mesa inferior, depois do processo de cura são colocados os blocos cerâmicos, com posterior moldagem das nervuras e mesa superior. Os estribos das nervuras, se necessários, precisam ser posicionados junto com as armaduras da mesa inferior.
+
+(argila expandida ou concreto celular) h hf
+
+Figura 1.3 - Laje nervurada, normal, com forro em concreto aparente.
+
+A laje mostrada na figura 1.4, usada para pequenas alturas, é constituída por lajota cerâmicas, com aba (ou, abas laterais) de pequena espessura, sobre a qual é posicionada a armadura longitudinal.
+
+h hf
+
+Figura 1.4 - Laje nervurada, normal, com fôrma em material cerâmico.
+
+Capítulo 1 - Introdução 4
+
+As seções transversais de lajes nervuradas indicadas nas figuras 1.1 a 1.4 são ditas normais, pois são projetadas para absorver tensões de tração junto à face inferior causadas por ação de momentos fletores positivos.
+
+Nos casos de lajes submetidas à ação de momento fletor negativo que provoca tração na face superior, tem-se a necessidade de mesa junto à face inferior, para absorver as tensões de compressão. Portanto, as barras da armadura de tração ficam na região tracionada. A figura 1.5 apresenta uma laje nervurada com nervuras invertidas, isto é, a face inferior da nervura coincide com a face inferior da mesa. Junto a face superior, se o projeto arquitetônico não previr piso, as nervuras podem ficar aparentes. No caso da figura 1.6 quando o piso é necessário para o uso da construção, pode-se projetá-lo em placas pré-fabricadas em concreto armado, ficando as células, após as retiradas das fôrmas, vazias.
+
+hf Figura 1.5 – Laje nervurada, invertida, com nervuras aparentes.
+
+hf h
+
+Figura 1.6 - Laje nervurada, invertida, com piso pré-fabricado.
+
+Nos projetos de edifícios em que há necessidade de adotar lajes nervuradas contínuas é viável considerá-las com mesa inferior, para absorver a tensão de compressão oriunda de momento fletor negativo, figura 1.7, e, com mesa superior para absorver tensão de compressão por causa da ação de momento fletor positivo, conforme figura 1.8.
+
+Neste caso as células são preenchidas com fôrmas perdidas ou blocos de material inerte.
+
+Por questões arquitetônicas as faces das nervuras podem ser curvas como indicadas na figura 1.9. Assim, o projeto das fôrmas precisa prever essa particularidade. Nessa figura a seção transversal da célula é em meio tubo, ou seja, a célula é representada em corte por uma meia circunferência, que após a retirada da fôrma fica vazia.
+
+hfh hf bwa
+
+Figura 1.9 - Laje nervurada com as faces das nervuras curvas.
+
+A industria da construção civil desenvolveu fôrmas para colunas, que são pilares de seção transversal circular, em papelão rígido, encapado com filme plástico, que podem ser usadas em lajes nervuradas, conforme seção transversal de laje nervurada mostrada na figura 1.10. A fôrma que é perdida propicia a redução do peso próprio da laje e o papelão é um material inerte.
+
+Se os tubos forem deslocados mais para o interior da laje pode-se, à semelhança das lajes nervuradas das figuras 1.7 e 1.8, considerá-la como laje nervurada dupla.
+
+Capítulo 1 - Introdução 6 hfh hf
+
+Figura 1.10 - Laje nervurada com fôrma perdida em forma de tubo.
+
+A tendência atual é para o emprego em maior quantidade do tipo conforme figura 1.2, com blocos, principalmente de blocos constituídos de material com pequena densidade como fôrma perdida, tendo como vantagens a redução do peso próprio da laje, redução da quantidade de fôrmas, agilização da construção da obra com redução no custo da mão-de-obra.
+
+Nos casos de edifícios comerciais as seções transversais indicadas nas figuras 1.1 são consideradas em projetos atuais, construídas com fôrmas plásticas apoiadas em cimbramentos especialmente projetados, porém não são adotadas para projetos de edifícios nos quais os arquitetos prevêem forros com acabamento mais elaborado.
+
+1.2.2 Lajes Nervuradas Pré-Moldadas
+
+Como evolução das lajes nervuradas moldadas no local o meio técnico projetou lajes nervuradas em que partes das nervuras (as inferiores) são pré-moldadas, assim facilitando a construção. O processo de pré-fabricação pode ser ao pé da obra ou em fábricas próprias. As nervuras são posteriormente transportadas para o canteiro e, posteriormente, posicionadas sobre as fôrmas das vigas e os apoios intermediários temporários (cimbramentos).
+
+Uma das principais vantagens em se adotarem essas lajes é que não necessitam de fôrma, junto a face inferior, pois os blocos posicionados entre as nervuras, figura 1.1, não permitem que o concreto recém lançado percole pelas regiões de contato entre nervuras pré-fabricadas e blocos. Os blocos, como já visto, podem ser de material cerâmico, isopor, papelão, concreto celular, etc.
+
+As vigas de madeira ou metálicas que compõem o cimbramento são posicionadas em função da resistência das nervuras pré-fabricadas.
+
+A moldagem (concretagem) da parte das nervuras e da mesa ocorre quando todas as armaduras adicionais e os dutos para passagens de instalações elétricas e hidráulicas estiverem posicionados.
+
+Analisando a figura 1.1 pode-se perceber que o elemento pré-fabricado é constituído em concreto, com as barras da armadura longitudinal posicionada na fôrma antes do lançamento do concreto. A rigidez do elemento pré-fabricado é obtida pela forma do elemento.

@@ -1,0 +1,43 @@
+Departamento de Criminalística, Instituto Geral de Perícias, Secretaria da Justiça e da Segurança, Porto Alegre / RS
+
+Resumo
+
+O exame do mostrador de escala de valores do velocímetro de veículos participantes em acidentes de trânsito pode ser um método simples e válido na determinação da velocidade de tráfego. Em colisões frontais de grande intensidade poderá ocorrer o fenômeno conhecido como needle slap, no qual o material do ponteiro do velocímetro, no momento do impacto, interage com o material do mostrador de escala, produzindo uma marca que poderá ser vista com ou sem o auxílio de equipamento de leitura. Essa metodologia, em alguns casos, poderá ser a única possível para determinar a velocidade do veículo participante do evento. Casos reais são apresentados para a validação das conclusões.
+
+quilometragem percorrida e um indicador de rotações de motor. Atualmente, na maioria dos veículos comerciais, os tipos de velocímetros mais usados são o magnético e o eletrônico (motor de passo). O tipo mais comum de velocímetro é dotado de um ponteiro sobre uma escala circular ou em arco, mas às vezes o indicador é digital.
+
+No Brasil, a Norma NBR 7817, da Associação Brasileira de Normas Técnicas (ABNT), fi xa as condições exigíveis para a aceitação e o recebimento de indicadores de medidores de velocidade (velocímetros), utilizados em veículos rodoviários automotores.
+
+3. Metodologia
+
+Em colisões frontais de grande intensidade ocorrem desacelerações em um curto período de tempo. Nesses casos, os ponteiros do painel de instrumentos, que mostram a velocidade do veículo e a rotação do motor, podem interagir com o material constitutivo do mostrador de escala no momento da colisão, registrando a velocidade com que trafegava o veículo.
+
+As formas encontradas de registros são: depósito de tinta fl uorescente ou outros tipos de fragmentos de material do ponteiro, marcas de abrasão (foto 1) e de deformação da superfície do mostrador de escala (foto 2). Esses registros poderão variar de intensidade e morfologia. Em veículos mais antigos poderá ocorrer o acúmulo de pó no material do mostrador de escala, que servirá como base para o registro do contato do ponteiro do velocímetro.
+
+Como as variáveis envolvidas nos acidentes de trânsito possuem uma diversidade com elevado grau de complexidade, cada evento produzirá fenômeno como o do mostrador do painel de instrumentos.
+
+Como em todas as metodologias forenses, deve-se procurar outros vestígios que auxiliem a confi rmar e validar o valor registrado pelo fenômeno needle slap. A comparação entre a rotação do motor, a marcha utilizada pelo condutor e a velocidade registrada, e a aplicação dos tradicionais métodos de cálculo de velocidade para comparação dos valores deve ser, também, um objetivo sempre presente nos trabalhos periciais4, 7, 8, 9, 10, 1, 12.
+
+A presente metodologia tem sido aceita pelas cortes americanas e utilizada e divulgada por pesquisadores importantes no cenário internacional de trabalhos em acidentes de trânsito como em relatórios da NTSB2 (National Transportation Safety Board dos Estados Unidos) e pelo renomado especialista em reconstrução de acidentes de trânsito John Daily.
+
+4. Casuística
+
+A experiência em realização de perícias em locais de acidente de trânsito tem propiciado encontrar o fenômeno needle slap em mostradores de painéis de instrumentos. A seguir apresentamos dois destes casos.
+
+Estudo da dinâmica do evento: os exames periciais realizados indicam que a ocorrência de tráfego se deu quando o caminhão trafegava no sentido Capital-Interior na rodovia estadual RS 020, no quilômetro 14, no Município de Gravataí, e colidiu contra o automóvel Chevrolet / Chevette, que invadiu a contramão de direção. Os setores anteriores dos veículos foram sedes da colisão. Os vestígios encontrados no local nos levam a inferir que o automóvel perdeu a estabilidade ao retornar da contramão de direção para a sua faixa de tráfego, iniciando
+
+um movimento de derrapagem e adentrando na contramão de direção novamente. O condutor do caminhão percebeu que o automóvel estava adentrando na contramão e utilizou o sistema de frenagem em localização anterior ao sítio de colisão, localizado na faixa de tráfego de sentido Capital-Interior. Após a colisão, o automóvel teve sua estrutura anterior esmagada ao fi car sob a região anterior do caminhão, que ainda arrastou o automóvel por aproximadamente 28 metros na direção do terreno marginal, localizado à esquerda da pista. Considerações sobre a velocidade do Chevrolet / Chevette:
+
+a fi gura 1 – seta (ver item Metodologia) revela que o ponteiro do mostrador de velocidade entrou em contato com o material constituinte das referidas escalas. Destaca-se a nitidez com que o material constituinte das escalas dos mostradores fi cou deformado. Foi possível aplicar outro método para estabelecer um valor comparativo no qual trafegava o veículo, confi rmando o valor estabelecido a partir do fenômeno neelde slap.
+
+Mercedes-Benz e Kia / Besta trafegavam na mesma direção e o veículo Fiat / Ducato na direção contrária. Os vestígios direcionam que a Kia / Besta tenha invadido a contramão de direção, colidindo o seu setor angular anterior esquerdo no setor posterior esquerdo do Fiat / Ducato. Devido à colisão, a Kia / Besta teve a sua roda dianteira esquerda fraturada e a desarticulação da ponta de eixo, não conferindo mais dirigibilidade ao veículo, deixando marcas de pneu e sulcagem no asfalto. O Fiat / Ducato, devido à colisão sofrida próxima ao eixo traseiro esquerdo, saiu da pista, perdeu a dirigibilidade e a estabilidade, e invadiu a pista contrária, indo na direção do caminhão Mercedes-Benz. O caminhão tentou uma manobra evasiva para a direita, invadindo o acostamento, todavia não sendo possível evitar a colisão com o Fiat / Ducato na sua lateral esquerda. Após a colisão, com o movimento dos veículos, o Fiat / Ducato foi projetado para o lado no qual trafegava inicialmente, caindo no barranco ao lado da pista, imobilizando-se apoiado nas árvores.
+
+Considerações sobre a velocidade do Fiat / Ducato: a foto 1 revela que os ponteiros dos mostradores de velocidade e de rotações do motor entraram em contato com o material constituinte das referidas escalas. Existe coerência entre a velocidade registrada (85 Km / h) e a rotação do motor (~2.800 RPM) para uma 5a marcha. Destaca-se a nitidez com que o material de cor vermelha dos ponteiros fi cou depositado no material consti - tuinte das escalas dos mostradores. Não foi possível aplicar outro método para estabelecer um valor comparativo no qual trafegava o veículo.
+
+5. Conclusão
+
+O exame do mostrador de escala de valores do velocímetro de veículos participantes em acidentes de trânsito pode ser um método simples e válido na determinação da velocidade de tráfego. Esta metodologia, em alguns casos, poderá ser a única possível para determinar a velocidade do veículo participante do evento.
+
+A presente metodologia tem sido utilizada e divulgada por pesquisadores importantes no cenário internacional na área de acidentes de trânsito, como em relatórios da NTSB2 (National Transportation Safety Board dos Estados Unidos) e pelo renomado especialista em reconstrução de acidentes de trânsito John Daily.
+
+O autor tem a opinião de que nenhuma metodologia deve ser usada sem critérios responsáveis, nem mesmos as mais tradicionais. Cada local de acidente de trânsito possuirá suas características e peculiaridades. Cabe ao perito, conhecedor das metodologias científi cas de reconstrução em acidentes de trânsito, analisar os problemas que lhe apresentam e decidir aplicar ou descartar as possibilidades existentes.

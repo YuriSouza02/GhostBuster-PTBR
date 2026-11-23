@@ -1,0 +1,351 @@
+“ A soma algébrica das tensões em qualquer laço de um circuito é sempre nula ”.
+
+n nv1
+
+Convenção
+
+Percorrer o caminho fechado no sentido horário, escrevendo a tensão com o primeiro sinal encontrado.
+
+Exemplo:
+
+E1 R1 R2
+
+1. Resistores em série Associação série ⇔ mesma corrente em todos os elementos.
+
+2. Resistores em paralelo Associação paralelo ⇔ todos os elementos sujeitos à mesma tensão.
+
+n n n
+
+)
+
+(
+
+V 1R 2R nR
+
+⇔ V eqR
+
+Observação:
+
+eq n n n neq neq
+
+G ou
+
++ + + =
+
+V 1R 2R nR ⇔ V eqR
+
+I I 1I 2I nI
+
+3. Associação de fontes 3.1. Fontes de tensão em série
+
+3.2. Fontes de Tensão em paralelo
+
+Fontes de tensão em paralelo só podem ser associadas se apresentarem o mesmo valor.
+
+3.3. Fontes de corrente em série
+
+Fontes de corrente em série só podem ser associadas se apresentarem o mesmo valor.
+
+3.4. Fontes de corrente em paralelo
+
+4. Divisão de tensão
+
+De maneira geral
+
+G VGV+=ou
+
+2 5. O circuito divisor de corrente
+
+ou
+
+Mais geral
+
+VRV + + + =
+
+e I R RRV..
+
+ou
+
+1 R 2RI
+
+1 I 2I V nR
+
+R RRRI eq
+
+6. Transformação Δ→Υ ou Υ→Δ
+
+Resistência equivalente entre A e B
+
+(1)
+
+Resistência equivalente entre B e C
+
+(2)
+
+Resistência equivalente entre A e C
+
+(3)
+
+Transformação Υ → Δ
+
+R... + + =
+
+CAPÍTULO 4 – TÉCNICAS
+
+Técnicas de Análise de Circuitos
+
+I. Definições
+
+Ramo: caminho que liga 2 nós.
+
+Circuito planar: circuito que pode ser desenhado no plano sem que dois ramos de cruzem.
+
+Exemplo: Circuitos planares
+
+Circuito não planar
+
+I. Método das tensões de nó (análise nodal)
+
+É baseada na Lei de Kirchhoff para correntes (LCK).
+
+Incógnitas são tensões. No de tensões incógnitas = No de nós – 1.
+
+Roteiro: a. Converter as resistências em condutâncias; b. Escolher o nó de referência, atribuindo-lhe tensão nula; c. Associar a cada nó (exceto o nó de referência, que tem tensão nula) uma tensão incógnita (tensão de nó); d. Aplicar a LCK em cada nó (exceto no nó de referência) considerando todas as correntes saindo do nó (por convenção); e. Resolver o sistema de equações.
+
+1. Fontes do circuito: só fontes de corrente a. Só fontes de corrente independentes
+
+Nó 1
+
+ABV A BGii
+
+() ABA BiG V G V V = = −
+
+2. Fontes do circuito incluem fontes de tensão (dependentes ou independentes) a. Todas as fontes de tensão estão ligadas ao nó de referência
+
+Nó 1
+
+b. Nem todas as fontes de tensão estão ligadas ao nó de referência
+
+Solução: considerar a fonte de tensão e os seus 2 nós como um único grande nó (supernó) ⇔curtocircuitar nós 2 e 3.
+
+Problema: não se conhece a corrente aI na fonte de tensão
+
+Cada fonte de tensão ligada ao nó de referência diminui o número de tensões incógnitas em 1 unidade
+
+I. Método das correntes de malha (análise de malha)
+
+É baseada na Lei de Kirchhoff para Tensões (LTK).
+
+Incógnitas são correntes. No de incógnitas = No de correntes de malha.
+
+x i
+
+V V iA
+
+Roteiro: a. Converter as condutâncias em resistências; b. Associar em cada malha uma corrente de malha no sentido horário; c. Aplicar a LTK em cada malha; d. Resolver o sistema de equações, obtendo o valor das correntes de malha.
+
+1. Fontes do circuito: só fontes de tensão a. Só fontes de tensão independentes
+
+Correntes de ramo, em função das correntes de malha:
+
+iI iI iI iI I iI I
+
+b. Incluindo também fontes de tensão controladas
+
+Malha 1
+
+Mas iI VR I R I I
+
+Usando correntes de ramos, temos 3 incógnitas e 2 equações.
+
+2 equações, 2 incógnitas
+
+3 malhas⇒3 correntes incógnitas
+
+1
+
+2RV1RV 2 malhas⇒2 correntes incógnitas
+
+2. Fontes no circuito: incluindo também fontes de corrente a. Cada uma das fontes de corrente pertence a uma única malha Calcular a potência na fonte de tensão:
+
+Potência na fonte de tensão:
+
+⇒Cada fonte de corrente que pertence a uma única malha diminui o número de incógnitas em 1 unidade.
+
+3 malhas⇒3 incógnitas
+
+Do circuito, obtém-se imediatamente 15IA = e b. Nem todas as fontes de corrente pertencem a uma única malha Calcular 1V:
+
+Existe uma fonte de corrente que pertence a uma única malha⇒2 incógnitas apenas.
+
+Problema: não se conhece a tensão na fonte de corrente (1v não é incógnita principal do sistema).
+
+Solução: considerar a fonte de corrente como um circuito aberto e escrever a LKT na supermalha.
+
+3 malhas⇒3 incógnitas supermalha
+
+36 IV. Análise nodal ou análise de malhas? a) Simplificar o circuito, b) determinar o número de equações necessárias utilizando a tabela abaixo.
+
+Análise Nodal Análise de Malha
+
+Incógnitas Tensões de nó Correntes de malha
+
+Número de incógnitas Número de nós – 1 Número de malhas
+
+Critério para reduzir o número de incógnitas
+
+Fonte de tensão ligada ao nó de referência
+
+Fonte de corrente que pertence a uma única corrente de malha
+
+Caso especial Fonte de tensão não ligada ao nó de referência ⇒ aplicar conceito de supernó
+
+Fonte de corrente que pertence a duas correntes e
+
+malha
+
+⇒ aplicar
+
+conceito de supermalha
+
+Obs.: o nó de referência tem que ser colocado de preferência no nó que tem o maior número de fontes de tensão (dependente ou independente) ligado nele.
+
+O método de análise mais adequado será aquele que leva a escrever o menor número de equações.
+
+Exemplo 1 Determinar a potência na fonte de tensão controlada
+
+Exemplo 2
+
+Determinar 1V e 2V. Ω4
+
+39 V. Transformações de fontes
+
+1. Fonte real de tensão
+
+LsVLVVRI=− 2. Fonte real de corrente
+
+L sL I I IV R
+
+Modelo Característica tensão-corrente sI LV b
+
+IR fonte real fonte ideal de correnteLI
+
+VR sV LV fonte real fonte ideal de tensão
+
+Característica tensão-corrente Modelo
+
+3. Equivalência de fontes
+
+Objetivo: transformar uma fonte real de tensão numa fonte real de corrente ou vice-versa.
+
+• Fonte de tensão Æ fonte de corrente
+
+VR sV LV s R VI =
+
+• Fonte de corrente fonte de tensão
+
+VR sIs IRV = LV
+
+LR⇒sI b
+
+Observações:
+
+• A equivalência deve valer para qualquer valor de IR.
+
+• A seta da fonte de corrente sempre aponta do - para + da fonte de tensão equivalente.
+
+VI. Circuitos equivalentes de Thèvenin e Norton
+
+1. Circuito equivalente de Thèvenin
+
+A. Objetivo
+
+Obtenção de circuito equivalente simples (fonte de tensão em série com um resistor) a partir de redes lineares quaisquer.
+
+b LV
+
+Onde
+
+THV é a tensão que aparece entra (a) e (b) com a carga desconectada. THR é a resistência equivalente vista dos terminais (a) e (b).
+
+B. Determinação de THV e THR: 1o método
+
+THV: desconectar a carga e determinar a tensão entre os terminais (a) e (b)
+
+CCi: curtocircuitar os terminais (a) e (b) e determinar a corrente de curto-circuito no sentido (a) Æ (b)
+
+TH i VR =
+
+42 Exemplo: determinar o circuito equivalente de Thèvenin
+
+cargaR
+
+C. Determinação de THR e THV: 2o método
+
+Objetivo: determinar os valores de THR e THV de tal forma que visto dos terminais (a) e (b) os dois circuitos abaixo são equivalentes.
+
+b THV
+
+Rede linear
+
+Então se colocamos nos terminais (a) e (b) uma fonte de corrente de teste com valor TI nos dois circuitos, as tensões abVnos dois circuitos devem ser equivalentes.
+
+Comparando as equações (1) e (2) podemos deduzir que
+
+Observação: se a escolha da direção da corrente na fonte de teste é invertida, b THV
+
+Rede linear ABV TI ABV TI abTVXIY = + (1) abTHTTHVRIV = + (2)
+
+b THV
+
+ABV TIRede linear
+
+ab TH T THVR I V=− + THTH R XVY
+
+45 Exemplo: determinar o circuito equivalente de Thèvenin.
+
+cargaR
+
+D. Caso particular: circuito contendo apenas fontes independentes a cargaRRede linear
+
+• Determinação de THV: desconectar a carga e determinar a tensão vista dos terminais (a) e (b).
+
+• Determinação de THR: desconectar a carga e determinar a resistência equivalente vista dos terminais (a) e (b) com todas as fontes independentes em repouso.
+
+Exemplo: determinar o equivalente de Thèvenin que alimenta a carga LR. a
+
+b LRΩ6
+
+2. Circuito equivalente de Norton
+
+A. Objetivo
+
+Obtenção de circuito equivalente simples (fonte de corrente em paralelo com um resistor) a partir de redes lineares quaisquer.
+
+Rede linear b LV
+
+Onde: NI é a corrente que vai de (a) para (b) através de um curto-circuito; NR é a resistência equivalente vista dos terminais (a) e (b).
+
+B. Determinação de NR e NI: 1o método Idem primeiro do Thèvenin:
+
+CCNiI =
+
+N i VR =
+
+C. Determinação de NR e NI: 2o método
+
+De (1) e (2) ⇒ XRN1 = e YIN =
+
+Rede linear abI TV b NI NR abI TV abTIXVY = + (1)1 ab T N I VIR
+
+D. Caso particular: circuito contendo apenas fontes independentes
+
+Determinação de NR: idem a THR
+
+Determinação de NI: desconectar a carga, curto-circuitar (a) e (b) e determinar a corrente de curto-circuito que vai do terminal (a) ao terminal (b).
+
+Exemplo: a
+
+b LRΩ6
+
+E. Determinação de NR e NI: 3o método A partir do circuito equivalente de Thèvenin, fazer transformação de fontes.

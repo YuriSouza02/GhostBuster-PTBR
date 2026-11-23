@@ -1,0 +1,1 @@
+Analise a aplicação de matrizes na modelagem e resolução de problemas reais, como o cálculo de custos de produção em empresas e a determinação de necessidades nutricionais para atletas.

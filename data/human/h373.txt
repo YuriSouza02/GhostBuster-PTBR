@@ -1,0 +1,91 @@
+A Deus, por Sua presença constante A Deus, por Sua presença constante A Deus, por Sua presença constante A Deus, por Sua presença constante a cada momentoa cada momentoa cada momentoa cada momento.
+
+Em especial ao professor William Celso Silvestre, pela orientação desta dissertação, sem a qual não seria possível sua realização. Às professoras Dras. Sandra Maria dos Santos e Ana Augusta Ferreira de Freitas, pelas críticas e sugestões para a correção de textos quando do exame de qualificação, contribuindo para o aperfeiçoamento do trabalho. Aos meus pais, pelo esforço desprendido à minha educação. À minha cúmplice e esposa Sulene, pelo incentivo e paciência durante essa caminhada. Aos meus filhos Saulo, Carolina e Mariana, pelas contribuições e pelo carinho. Aos meus irmãos Ana Lúcia, Carlos, Tácito e Sâmya, pelo apoio incondicional à realização do mestrado. A Amauri Carneiro, pela parceria de valor inestimável para a consecução deste trabalho. A Fernando Cavalcante, pelas informações precisas e valiosas sobre os aspectos técnicos da avicultura. Á Escola Agrotécnica Federal de Iguatu, pelo material cedido, o qual somou ao trabalho conhecimentos indispensáveis. À Universidade Federal do Ceará, pela oportunidade de participação neste Mestrado Profissional em Controladoria.
+
+competitiva
+
+O Brasil é hoje o segundo maior produtor e exportador de carne de frango do mundo. Produziu em 2003, 7,6 milhões de toneladas e exportou 1,3 milhões. O consumo interno per capita de frango chegou a 34 quilos no ano de 2.003. A produção de ovos ultrapassou 21 bilhões de unidades e a quantidade consumida por pessoa atingiu 125 unidades. Dado a este crescimento verificado nas mais diversas pesquisas pode-se ressaltar a importância, desta área do sistema produtivo para a população. Neste contexto, este estudo tem como objetivo fazer uma análise comparativa entre o sistema de custeio tradicional e o sistema de custeio ABC (Custeio Baseado em Atividades), no setor de avicultura no estado do Ceará. A relevância do tema decorre da contribuição que ele poderá dar à evolução do setor e também poderá gerar nos gestores deste ramo de negócios, uma reflexão sobre seus atuais modelos de gestão de custos. A pesquisa caracteriza-se como um estudo de caso, do tipo descritivo, pois descreve a aplicação dos sistemas de custeio em uma realidade prática. Para tanto foi realizada uma pesquisa de campo, junto à Indústria avícola escolhida baseado na técnica comparativa da avaliação do sistema tradicional em uso na empresa no ano de 2003 e a implementação do sistema ABC, no ano de 2004. O resultado mostrou que o sistema ABC apresenta melhores condições de gestão, por gerar muitos detalhes de informações relevantes, como, por exemplo, o detalhamento dos custos de produção, dando aos gestores maiores subsídios para gerirem suas organizações de forma mais eficiente e PALAVRAS CHAVE: Custeio – avicultura – sistema de gestão.
+
+FIGURA 1: Quadro da tríplice qualificação 30 FIGURA 2: Classificação dos sistemas, métodos e formas de custeio 31 FIGURA 3: Apropriação de custos pelo método de custeio por absorção 35 FIGURA 4: Vantagens e Desvantagens do Sistema de Custeio por absorção 36
+
+FIGURA 5: Visão geral dos sistemas de custeio pleno e variável 40 FIGURA 6: Vantagens e desvantagens do sistema de custeio ABC 5 FIGURA 7: Visão geral da pesquisa 69 FIGURA 8: Cadeia produtiva da empresa avícola 71 FIGURA 9: Vantagens do sistema tradicional na visão do gestor 79 FIGURA 10: Desvantagens do sistema tradicional na visão do gestor 81 FIGURA 1: Vantagens do sistema ABC na visão do gestor 89 FIGURA 12: Análise dos sistemas de custeio à luz dos indicadores de De Rocchi (1998) 91
+
+5. APLICAÇÃO DO ESTUDO E ANÁLISE DE RESULTADOS 69 5.1 Contextualização do objeto de pesquisa 69 5.2 Estudo do sistema de custeio tradicional da empresa avícola no período produtivo 74
+
+5.3 Apresentação da experiência de aplicação do sistema de custeio ABC na empresa em seu período produtivo. 81
+
+5.4 Análise dos dois sistemas de custeio à luz dos indicadores de
+
+De Rocchi 89
+
+6. CONCLUSÃO 92
+
+7. REFERÊNCIAS BIBLIOGRÁFICAS 96
+
+APÊNDICES 101 1. Roteiro da entrevista aplicada ao técnico para delineamento das atividades a serem usadas na implantação do sistema ABC 102
+
+2. Questionário aplicado ao gestor da empresa avícola para identificação das vantagens do sistema tradicional utilizado e do sistema ABC implementado.
+
+A
+
+Mapa de Produtividade do Galpão 1 109
+
+B
+
+Mapa de Produtividade do Galpão 2 109
+
+C
+
+Mapa de Produtividade do Galpão 3 110
+
+D
+
+Mapa de Produtividade do Galpão 4 110
+
+E
+
+Mapa de Produtividade do Galpão 5 1
+
+F
+
+Mapa de Produtividade do Galpão 6 1
+
+G
+
+Mapa de Produtividade do Galpão 7 112
+
+H
+
+Mapa de Produtividade do Galpão 8 112
+
+I
+
+Mapa de Produtividade do Galpão 9 113
+
+ANEXOS 109 J. Mapa de Produtividade do Galpão 10 113
+
+1 INTRODUÇÃO
+
+Nos últimos 15 (quinze) anos tem ocorrido uma evidente consolidação do movimento de integração da economia mundial. Este movimento tem demonstrado ser irreversível. As empresas têm desenvolvido estratégias globais nas quais os seus produtos e serviços são projetados para o mercado mundial e produzidos onde possam ser encontrados a baixos custos.
+
+Essa tendência de redução de custos não vem ocorrendo por meio de iniciativas isoladas de empresas que querem reduzir custos, mas está sendo desencadeada através da formação de blocos econômicos como a União Européia e a Área de Livre Comércio das Américas (Canadá, Estados Unidos e México).
+
+Tomando como exemplo estes grandes blocos econômicos, todas as empresas, sejam grandes ou pequenas, têm a tendência de adotarem as mesmas estratégias, baseadas na redução de custos.
+
+Porém, isso requer a aplicação de sistemas e métodos bem elaborados e modelos comprovadamente eficazes, que garantam o bom desempenho dos custos relativos aos negócios desenvolvidos, mensurando de forma clara os seus resultados.
+
+À medida que as empresas vêm atuando em ambientes cada vez mais competitivos, torna-se necessário definir melhor e aprimorar seus processos. O bom desempenho destes, vai capacitá-las a conhecer seus custos e buscar otimizá-los, pois estes estão intrinsecamente ligados.
+
+Muitas empresas, apesar de possuírem produtos competitivos para oferecer ao mercado, do ponto de vista tecnológico e de custo, de desenvolverem processos produtivos competentes e marcas sólidas, encontram dificuldades na identificação dos custos relativos a estes processos.
+
+Neste contexto, o setor avícola, até o início da década de 70, era voltado para a subsistência, porém, de lá para cá tem obtido um desenvolvimento sem precedentes com um significante avanço alicerçado na modernização, na busca desta competitividade.
+
+Um aporte tecnológico foi incorporado pelos empresários do setor que o transfiguraram, sendo hoje expressivos os seus resultados dentro do agronegócio nacional.
+
+Avançou também, a partir da década de 80, o consumo per capita de carne de frango, favorecendo o crescimento do setor e até chegando a ser referencial de um plano econômico na década de 90.
+
+Acompanhando essa trajetória, a produção de carne de frango brasileira cresceu, apresentando ganhos de produtividade significativos e com qualidade reconhecida nos mercados interno e externo, segundo informações da ACEAV – Associação Cearense de Avicultura.
+
+O destaque alcançado pela avicultura brasileira nos mercados interno e externo enaltece o trabalho dos diversos profissionais que, com o auxílio de técnicas modernas de administração, têm conseguido obter um produto competitivo, engrandecendo assim o papel da contabilidade de custos.
+
+Callado e Fonseca (2004, p. 83) são incisivos quando afirmam em seu trabalho sobre custos no setor avícola, “ (...) identificamos que a gestão de custos se constitui numa ferramenta crucial, dado o grau de concorrência neste setor. A gestão de custos é decisiva no contexto competitivo da atual conjuntura do mercado consumidor ”.

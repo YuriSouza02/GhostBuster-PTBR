@@ -1,0 +1,433 @@
+sexta-feira, 6 de junho de 2014
+
+PHOTOSHOP 3D:Criar um, Fruit-texturizado, efeito do texto 3D
+
+Texto 3D é muito popular na indústria de publicidade.Efeitos de texto 3D são muitas vezes utilizados em campanhas de impressão ou de televisão e são populares porque eles literalmente se destacam na página ou tela.Criando um efeito realista texto 3D pode ser bastante desafiador para criar, e muitas vezes fazem uso de várias aplicações.Neste tutorial, vamos usar uma combinação de Modo, Photoshop, Illustrator e criar um efeito de texto de frutas textura que se assemelha a uma laranja.Vamos começar!
+
+Velocidade Art Vídeo
+
+Ativos Tutorial
+
+Os seguintes ativos foram utilizados durante a produção deste tutorial.Por favor, baixá-los antes de começar.Se eles não estiverem disponíveis, ou se você não quer pagar por eles, você pode precisar de encontrar alternativas.
+
+Passo 4
+
+Passo 5
+
+Agora você criará resto das letras.Usando o ModoPen Toolé rápido e eficaz.Você terá grande topologia de imediato e seu texto ficará perfeito após a extrusão.
+
+AtividadePen Toolem ferramentas paleta básica.
+
+Certifique-se de quefazer Quadsopção é ligar em propriedades Ferramenta.
+
+Coloque vértices como na tela.(Certifique-se de colocá-los em ordem certa 1, 2, 3, 4 Desta forma Modo vai saber onde colocar quads).
+
+Passo 6
+
+Enquanto a ferramenta estiver activo, você pode reposicionar cada vértice com suas necessidades.Você não tem que fazer geometria densa, basta seguir forma das letras.Pressionebarra de espaçopara soltar a ferramenta.
+
+Passo 7
+
+Depois de largar aferramenta Pennão há nenhuma maneira para desenhar os vértices do lado inferior da carta.Você pode usar a ferramenta diferente para começar a adicionar geometria lá.
+
+Pressione2para ir parao Modo de Borda.
+
+Selecione última borda na parte inferior e pressione(Z)para ativarBorda EstenderTool.
+
+Passo 16
+
+Passo 17
+
+Para acelerar a próxima parte da criação de UVs é melhor usarmarço KIT para Modo.Ele tem muitas ferramentas muito úteis para a criação de visualizações arquitetônicas e outras tarefas de modelagem.Minha ferramenta favorita daquele conjunto émarço:. UV Peeler AlémEle automatiza processo de mapas apropriados de escala UV criados com regularesPeeler Ferramenta UV.Mas você pode fazer o mesmo com as ferramentas Modo regulares, ele apenas torna mais rápido.Para obter instruções de instalação e uso visitarlocal KIT março.
+
+Emmarço FerramentaslocalizarUV Peeler Plus.[1]
+
+Pressione-o e você terá paleta flutuante.
+
+Passo 18
+
+Agora, é necessário dimensionar os polígonos no espaço de UV desta forma que o tamanho em relação à outra vai ser o mesmo que está no espaço 3D.
+
+Selecione uma borda com um duplo clique.[1]
+
+ImprensaUV Peelerna paleta de março.[2]
+
+Clique sobre o espaço de UV para mostrar polígonos.
+
+Passo 19
+
+Selecione duas arestas do lado interior do loop.
+
+Ativeferramenta Scale (R)e escala-lo apenas noeixo Vno espaço UV.[1]
+
+Passo 20
+
+Agora pegue o dimensionamento adequado de UV criado.
+
+Mais uma vez, selecione a mesma vantagem que foi usado como costura UV.[1]
+
+Imprensaobter o caminho (- Auto-Peel).[2]
+
+Agora selecione borda que é perpendicular / circunferência a primeira selecionada borda.[3]
+
+Passo 2
+
+Passo 3
+
+Agora, com a ferramenta de seleção poligonal desenhar seleções rápidas.
+
+Imprensa(J)para criar um novo layer " peel_1 "
+
+Passo 4
+
+Criar poucas peças casca de laranja diferentes.
+
+Passo 5
+
+Máscara partes suculentas.
+
+Passo 6
+
+Grupo(Command / Ctrl-G)em todas as partes da casca de uma pasta e chamá-lo de casca.Altere esta cor pasta paravermelho.
+
+Passo 7
+
+Agora, com aPen Tool (P)criar fatia de uma laranja.
+
+Passo 8
+
+Depois de terminar Path " 1 " deve ser semelhante a este.
+
+Passo 9
+
+Duplicar camada " Orange ".
+
+Selecione caminho comSelection Tool Path.
+
+Em Path Palette criar a seleção a partir dele.
+
+Aplicar esta seleção como máscara sobre nova camada.
+
+Passo 10
+
+Após o corte de laranja para partes menores que você deve ter algo parecido comigo.Pequenas partes de laranja mascarado e agrupados em uma pasta " laranja cortada".Salve estes arquivos como base para criação a textura.
+
+Passo 11
+
+Em Ponte localizar arquivos eps exportados do Modo.
+
+Agarre " O.eps"earrastar e soltar-lo em Photoshop.
+
+Em eps Rasterização de arquivo escolher o tamanho da imagem como na imagem.
+
+Passo 12
+
+Pres(J)algumas vezes para duplicar rapidamente camada Wireframe.[1]
+
+Em seguida, pegue todas as camadas e fundi-los em um só.Use(Command / Ctrl-E)[2]
+
+Passo 29
+
+Ligue " casca de copiar 2 " e defina-Blending ModeparaOverlaypara cerca de 83%.[2]
+
+Você pode salvar imagem como " O_SSS.jpg "
+
+8.Criar textura para letra " A "
+
+Passo 1
+
+Em Ponte localizar arquivos eps exportados do Modo.
+
+Agarre " a.eps " earrastar e soltar-lo em Photoshop.
+
+Em eps Rasterização de arquivo escolher o tamanho da imagem como na imagem.
+
+Passo 2
+
+Pres(J)algumas vezes para duplicar rapidamente camada Wireframe.[1]
+
+Em seguida, pegue todas as camadas e fundi-los em um só.Use(Command / Ctrl-E)[2]
+
+Chamá-lo de " UV "
+
+Defina a suaopacidadepara50%.[3]
+
+Neste novo documento criar camada BG.
+
+UseBucket Tool (B)para preenchê-lo com laranja# ff9200.
+
+Passo 3
+
+Arraste e solte os dois grupos que você criou para o novo documento.
+
+Passo 4
+
+UseTransform Toolpara mover e colocar cortes laranja sobre modelo UV.
+
+Passo 5
+
+AtiveBrush Tool (B)e descobrir a máscara para se misturar peças.
+
+Passo 6
+
+Utilizeurdidura Transformpara ajustar a forma de modelo UV.
+
+Passo 7
+
+ComBrush Tooldescobrir camada de máscara para misturar parte dos frutos.
+
+Passo 8
+
+ComClone Stamp Toolrefinar bordas do albedo para combinar modelo UV.
+
+Passo 9
+
+Mantenha desmascarar cortes de laranja, até que se fundem em uma superfície orgânica.
+
+Passo 10
+
+Na letra " O " eu mostrei como usar o filtro Liquify, mas pode ser mais eficiente usando Puppet Warp.Uma coisa que você precisa se ​ ​ lembrar, aplicar qualquer máscara de camada antes de usar Puppet Warp em qualquer camada, porque ele vai ser aplicado com mais baixas, configurações.
+
+Selecione pedaço da camada de laranja.
+
+Desmascarar comBrush Toolalgumas partes dele.[1]
+
+Imprensa(Shift-Alt-Command/Ctrl-T)para ativar Puppet Warp.
+
+Coloque pinos em lugares desejados, e começar a movimentá-las para combinar forma de modelo UV.[2]
+
+Passo 11
+
+A fim de manter a textura no lugar Coloque pinos em 1, 2, 3, 4, de um lado do patch.
+
+Passo 12
+
+Colocar os pinos 5, 6, 7, por outro lado e começar a movê-los.
+
+Passo 13
+
+Quando você terminar de pinos em movimento, textura fica no lugar.Exatamente onde você quer.
+
+Passo 14
+
+Use todas as peças de casca para adicionar variação a esta parte albedo.[1]
+
+Movê-los e ajustar a posição para combinar modelo UV.[2]
+
+Passo 15
+
+Você pode dice peças casca em pedaços menores para atender a curvatura pouco melhor.
+
+Passo 7
+
+Passo 8
+
+Passo 9
+
+Você pode usar a ferramenta de patch para introduzir mais realismo à sua casca textura laranja.
+
+Imprensa(J)para ativar aferramenta Patch
+
+Desenhe seleções em áreas onde você tem padrão [1] e arraste irregular em áreas com pontos espaçados mais uniformemente.[2]
+
+Repita patch até que você esteja feliz com os resultados e costuras textura são invisíveis.
+
+Depois, você pode salvá-lo como " peel.jpg laranja "
+
+Passo 10
+
+Agora você irá criar um mapa de relevo a partir do mapa de cores.
+
+Imprensa(J)para criar uma outra camada.
+
+Chamá-lo de Colisão
+
+Vá paraImage &gt; Adjustments &gt; Black &amp; White.[1]
+
+Defina a sua localização como em captura de tela.[2]
+
+Salve este mapa Bump como " bump.jpg casca de laranja "
+
+Passo 11
+
+Seus dois mapas prontos deve ser semelhante a este.
+
+11.ajustar o ângulo da câmera final
+
+Passo 1
+
+Na pasta de conteúdo Modo, você vai encontrar muitos recursos úteis.Entre eles está um objeto especial que lhe permitirá tornar sombras sobre fundos transparentes.Esta grande característica ajuda a misturar imagens renderizadas em fotografias, ou apenas mudar o fundo em pós-processamento em Photoshop.
+
+Passo 5
+
+Escolha " Tenda Suave 01 " e clique direito sobre ela e escolhade carga[2].
+
+Selecione o item Ambiente na Árvore de Shader e mudar seu nome para " Env_Light " [3]
+
+Passo 6
+
+Em Shader Árvore ir paraAdicionar camada &gt; Processamento &gt; Constant.
+
+Em suas propriedades mudeBlend ModeparaMultiply 70%.
+
+Mudá-lo de cor para laranja worm.Esta luz maneira ambiente ao redor cartas será um pouco laranja.
+
+Passo 7
+
+Configure ambientes para a pós-produção no Photoshop.
+
+Mude Env_lightIntensity para 2,0 w / srm2e desligueVisível a câmera.[1]
+
+Duplicar ponto Env_light e mudar seu nome para: Env_Cam.
+
+Excluir bitmap e camada constante no seu interior.Defina sua intensidade para 1,0 w / srm2
+
+Desligue Tudo, excetoVisível a câmera.[2]
+
+Selecione o material Ambiente e defina sua cor de constante laranja claro.
+
+Passo 8
+
+Agora iluminar a cena!Selecione luz direcional [1] e definir a posição mostrada na tela.Digite os mesmos valores nele Propriedades.
+
+Passo 9
+
+Na lista de itens de ir aoAdicionar Item &gt; Luzes &gt; Luzes área.[1]
+
+Definir todas as suaspropriedades, como mostrado na tela.
+
+Passo 10
+
+Selecione Material Base em Shader Tree.[1]
+
+Defina o seuValor difusapara:40%.
+
+12.Criar Geometria para Gotas de água
+
+Passo 1
+
+Na lista do item criar nova malha [1] e chamá-lo de água.[2]
+
+AtiveCube ferramentae desenhar pequena caixa para cerca de 1mm em cada eixo.[3]
+
+Pressionebarra de espaçopara soltar a ferramenta.
+
+Passo 2
+
+PressioneTabpara criar esfera.
+
+EmModo de Polígono (3)mover-se esfera
+
+Passo 3
+
+EmModo Vertexselecionar vértices na parte inferior da esfera.(1)
+
+AtiveMove Tool (W)e movê-los para cima.[2]
+
+Passo 4
+
+Ativeferramenta Scale (R)e escala amante emeixo Y.[1]
+
+Em seguida, mova os vértices um pouco para cima.[2]
+
+Passo 5
+
+EmModo de Polígono (3)mover todos os polígonos para baixo como na tela.Bottom of a queda deve tocar origem.
+
+PressioneMpara adicionarmaterial Água
+
+Passo 6
+
+Mudar o modo de seleção para itemMode (5)
+
+Vá paraEditar &gt; Centro de caixa delimitadora &gt; Inferior.Desta forma você controla ponto em geometria bruxa será colocado sobre a superfície da letra.
+
+13.Set Up Materiais Básicos e Geradores de superfície
+
+Passo 1
+
+No modo de item de selecionar todas as letras, exceto proas e folhas.[1]
+
+PressioneMpara adicionar grupo casca de laranja
+
+Mudá-lo de cor para laranja como na tela.[2]
+
+Escolha de materiais dentro deste grupo e definir os seus parâmetros, como mostrado na tela.[3]
+
+Passo 2
+
+Em Shader Árvore ir paraAdd Layer &gt; Gerador Especial &gt; Superfície [2].
+
+Chamá-lo de Surf 2. Deixe suas configurações padrão por enquanto.
+
+Passo 3
+
+Agora você irá criar material para a parte cortada do texto de frutas.
+
+Selecione alguns polígonos em lados de cada letra.[1]
+
+PressioneLpara selecionar malha de polígonos.[2]
+
+Pressione(Shift + seta para cima)para crescer seleção.[3]
+
+Passo 4
+
+Imprensa[para inverter a seleção.[1]
+
+Prima(M)para adicionar o material orange_cut.[2]
+
+Mude sua cor para mais amarela.
+
+Passo 5
+
+Abra orange_cut grupo.[1]
+
+Em Shader Árvore ir paraAdd Layer &gt; Gerador Especial &gt; Superfície [2].
+
+Deixe suas configurações padrão por enquanto.
+
+14.Cover Text com gotas da água
+
+Passo 1
+
+Nas etapas anteriores, você criou Geradores de superfície.Eles são materiais especiais que geram pontos espalhados pela superfície.Você vai usar esses pontos propagar gotas de água sobre a superfície das letras.
+
+Selecione Gerador de Superfície do grupo de materiais orange_cut.
+
+Defina suas paramieters ao mostrado na tela.[1]
+
+Na lista de itens ir paraAdicionar item &gt; Partículas &gt; Replicator.
+
+Selecione esta Replicator e definir seus parâmetros para mostrados na tela ª.[2]
+
+Passo 16
+
+Passo 17
+
+Passo 18
+
+Duplicar camada de ajuste Hue / Saturation sobre as letras R e mascarar parte indesejada com pincel.
+
+Passo 19
+
+Faça a seleção a partir de R canal alfa [1] e adicionar camada de ajuste Brightness / Contrast para equilibrar letras " r " [2].
+
+Passo 20
+
+Para o efeito final duplicado " Cor de saída Final " e mascará-lo com o canal alfa gotas [1]
+
+Mova esta camada em camada pilha [2]
+
+Passo 21
+
+Como antes criar canal alfa para letra " n " e faça uma seleção.
+
+Anúncio
+
+Passo 22
+
+Ajuste de matiz / saturação da carta n.
+
+Conclusão
+
+Isso é que é!Seu fruto textura efeito de texto já está concluído.Espero que vocês tenham gostado deste tutorial e pode usar as técnicas que você aprendeu a criar alguns efeitos 3D incríveis de sua preferência.

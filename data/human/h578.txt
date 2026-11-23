@@ -1,0 +1,83 @@
+Para realizar uma viagem é primordial fazer o seu planejamento. De onde se partirá e qual o destino? Que meios de transporte serão usados, qual o custo e tempo que cada um leva? São necessárias novas roupas? Se mais de um lugar foi visitado no percurso quanto tempo se ficará e o que se visitará em cada um deles? Onde se ficará em cada lugar, em um hotel, uma pousada ou um albergue? Tendo-se essas informações (entre outras) pode-se colocá-las em papel para estimar o custo total e ver a viabilidade da viagem. Mas se imprevistos acontecerem? Uma lista de planos alternativos poderá evitar muitas dores de cabeça.
+
+potenciais para sua realização e documentá-las
+
+Partir de uma receita para se preparar alguma coisa é rotina comum em culinária. Quem escreve tais receitas lista o que é necessário, tanto em ingredientes quanto em utensílios além, claro, nas etapas que devem ser seguidas. Seguir a risca, entretanto, pode às vezes ser inviável por que algum ingrediente poderá não estar disponível (um alternativo poderá ser usado). A boa receita deve prever as faltas
+
+Bicicletas, móveis e alguns brinquedos ilustram bem esta situação
+
+Montar um novo equipamento, que acabou de chegar pelos correios numa grande caixa, pode não ser uma tarefa muito fácil principalmente quando as instruções de montagem não são bem documentadas ou fracamente ilustradas. Boas instruções vêm em passos escritos em blocos separados e ao lado de gravuras legíveis e de fácil compreensão. Em muitos casos o fabricante fornece, para auxiliar seus clientes, uma listagem das ferramentas apropriadas (quando necessárias).
+
+Pessoas que tem pouco tempo a perder precisam de uma agenda (e às vezes também uma secretária) para darem conta de todas as suas obrigações. As tarefas ou compromissos são listados por data e hora. Imprevistos obviamente podem acontecer e desta forma requerem decisões tais como cancelamento de algumas etapas ou remarcação para outro dia. Executivos e homens de negócio conhecem bem a necessidade do agendamento.
+
+As situações descritas ilustram a idéia de algoritmo. Um algoritmo é um conjunto de passos finitos que devem ser seguidos para que certo objetivo seja alcançado. Algoritmos têm natureza teórica e correspondem a planejamentos estruturados (e preferencialmente otimizados) de algo que se deseja realizar, como fazer uma viagem, preparar um prato especial, montar uma bicicleta ou solucionar as pendências de uma empresa. Para cumprir um algoritmo decisões precisam ser tomadas, ações precisam ser realizadas e recursos restritos precisam ser gerenciados. O processo de realização de um algoritmo é conhecido como execução do algoritmo.
+
+O planejamento de uma viagem impresso em papel é seu algoritmo ao passo que a viagem em si é sua execução. Os recursos são dinheiro, transportes, hotéis, roupas, guias e etc. As decisões ocorrem em diversos níveis do processo, como por exemplo, a seqüência de visitas das obras de arte num certo museu.
+
+Algoritmos Ricardo Reis
+
+A receita de um bolo numa sessão culinária de revista é um algoritmo. Os recursos para sua execução são ingredientes, utensílios em geral, forno, etc. A execução é o trabalho do cozinheiro. Decisões diversas podem ser tomadas neste processo como a simples complementação de um ingrediente por um alternativo ou o aumento do tempo em forno devido o bolo não ter alcançado o aspecto ou textura desejados.
+
+As instruções de montagem de uma bicicleta exemplificam outro algoritmo. Neste caso os recursos são peças, ferramentas e etc. A execução é o trabalho do montador. Um exemplo comum de decisão deste processo é abandonar certa etapa somente quando há certeza da fixação mecânica das partes daquela etapa.
+
+executivo é praticamente tomar decisões para cumprimento de seu agendamento
+
+Cada data em uma agenda representa um algoritmo para aquela data. A execução é o cumprimento de todos os compromissos durante o dia. Dependendo do portador da agenda os recursos podem variar (carro, dinheiro, roupas apropriadas, computador portátil, secretária, escritório, celular e etc.). O trabalho de um
+
+Um algoritmo computacional é aquele construído baseado nas capacidades e recursos disponíveis de um computador. Os recursos disponíveis em computadores modernos são representados por seu hardware, ou seja, a CPU, a memória principal, a memória de armazenamento e os periféricos de entrada / saída. Dificilmente estes recursos são acessados diretamente porque um software especial, o sistema operacional, gerencia o uso deles de forma a equilibrar a demanda dos softwares em execução.
+
+Um algoritmo computacional requer a definição de uma linguagem para que possa ser expresso. Essa linguagem consiste em um conjunto relativamente pequeno de regras pré-estabelecidas, denominadas sintaxe da linguagem, que devem ser mantidas em todo o corpo construtivo de um algoritmo computacional. O texto em questão visa apresentar uma sintaxe simples para a criação de algoritmos computacionais baseada em outras metodologias de criação de algoritmos que o autor investigou nos últimos anos. Daqui para frente trataremos algoritmos computacionais simplesmente por algoritmos.
+
+Um algoritmo necessita ser transformado em um programa para que possa ser executado por um computador. Essa transformação consiste numa tradução do algoritmo para uma linguagem de programação. Uma linguagem de programação é, como uma metodologia de ensino de algoritmos, um conjunto de regras. Entretanto a sintaxe de tais linguagens é mais complexa e rígida e requer estudo mais aprofundado (#).
+
+Denomina-se compilador a um software capaz de reconhecer um arquivo de texto contendo um programa escrito numa dada linguagem de programação e traduzi-lo num código em linguagem de máquina para que possa ser finalmente executado pelo computador. Se um algoritmo é expresso numa linguagem X hipotética, então precisa de um compilador X para ser reconhecido e traduzido (processo de compilação). Um compilador hipotético Y, por exemplo, não reconhece códigos escritos na linguagem X. A compilação não é a única metodologia prática para execução de um programa. O leitor ainda pode investigar a interpretação pura e interpretação híbrida em (#). A metodologia preferencial neste texto é a compilação.
+
+Algoritmos Ricardo Reis
+
+Há inúmeras linguagens de programação projetadas para fins diversos que vão entre criação de sistemas operacionais a desenvolvimento de aplicações Web. Bom domínio sobre construção de algoritmos é pré-requisito necessário para o ingresso no estudo de uma linguagem de programação.
+
+1.2. CONSTRUÇÃO DE ALGORITMOS
+
+Há muitas formas de se representar um algoritmo. As mais comuns são por texto livre, por fluxogramas e por pseudocódigos. Num algoritmo em texto livre a idéia é expressa utilizando-se todos os recursos existentes numa linguagem natural específica (português, inglês, etc.). Um exemplo comum desta abordagem são as receitas de bolo normalmente apresentadas em dois parágrafos: aquele com a lista de ingredientes e outro descrevendo a preparação passo a passo. A lista de ingredientes corresponde à fase declarativa do algoritmo, ou seja, a parte que antecede o próprio algoritmo e visa buscar os recursos necessários a sua realização.
+
+Algoritmos representados por fluxogramas utilizam obviamente a estratégia gráfica para se expressarem. Cada uma das etapas (ou grupo de etapas) é representada por um elemento geométrico (retângulo, círculo, etc.). Todos os elementos constituintes são então conectados logicamente por arestas orientadas (setas). Efetuar cada uma das ações requeridas nos elementos geométricos na seqüencia das setas corresponde à execução do algoritmo. O fluxograma a seguir ilustra um algoritmo simples para fazer uma viagem a cidade de Fortaleza (os retângulos representam ações e os losangos decisões).
+
+A construção de algoritmos via pseudocódigos é a preferencial deste texto. Nesta representação são usados recursos de linguagem natural, mas com quantidade bastante reduzida de vocábulos e estruturas para melhor assimilação. Os vocábulos desta metodologia são divididos em duas categorias: de aplicação prédeterminada, chamadas palavras reservadas e de definição customizada (durante criação do algoritmo), mas com regras pré-estabelecidas. Palavras reservadas podem ser comandos ou elementos de estruturas. Os comandos são invocações de tarefas específicas nos algoritmos, por exemplo, um comando de impressão deve imprimir uma mensagem de texto. A invocação de um comando é conhecida como chamada do comando. Os elementos de estruturas associam-se nas estruturas de controle para efetuar decisões ou repetições (dependendo do
+
+Ônibus Carona
+
+Como pagar?
+
+Ônibus ou de carona? Ir à fortaleza
+
+Dividir Gasolina À vista À prazo
+
+Usar cartão Sacar dinheiro Pegar o ônibus Chegar à Fortaleza
+
+Algoritmos Ricardo Reis contexto). Importantes comandos e estruturas de controle serão estudados ao decorrer deste texto.
+
+As regras de sintaxe de um algoritmo tratam-se das restrições pré-estabelecidas para possibilitar a criação de pseudocódigos. Neste texto são definidas várias regras de sintaxe e mantidas até o final. É bom lembrar que tais regras não são universais, mas que em qualquer apresentação de metodologia algorítmica, um conjunto de regras de sintaxe se mostrará necessário para garantir concisão e clareza dos algoritmos.
+
+A palavra semântica será esporadicamente utilizada para se referir ao significado lógico dos elementos ou estruturas que constituem um algoritmo. Isso é importante porque muitas construções feitas não são intuitivas e a compreensão só será possível se houver prévio conhecimento do que elas se propõem a fazer.
+
+Algoritmos em pseudocódigo apresentam-se como um texto contendo diversas linhas de código. Uma mesma linha pode conter um ou mais comandos ou ainda estruturas de controle. Várias linhas de código podem estar encapsuladas por um conceito lógico denominado bloco. O código de um bloco possui dessa forma início e fim e representa um sub-processo do processo geral de execução do algoritmo. Veja o exemplo esquemático:
+
+/ / bloco de instruções instrução 1 instrução 2 instrução 3
+
+Um mesmo algoritmo pode conter diversos blocos seriados ou blocos dentro de outros blocos. Se um bloco está dentro de outro dizemos que há aninhamento de blocos. O aninhamento é construído por indentação, ou seja, colocando-se recuos no texto-código para produzir uma hierarquia. Veja o exemplo esquemático:
+
+Neste exemplo o bloco 2 é parte integrante do bloco 1, mas tem significado lógico independente dentro deste bloco e desta forma é indentado. Vários níveis de indentação são permitidos num mesmo pseudocódigo. Mais tarde será estudado como a indentação auxilia fortemente na legibilidade de algoritmos.
+
+Blocos também permitem a criação de módulos. Módulos são blocos do pseudocódigo com ações a executarem através de uma chamada, ou seja, são comandos personalizados. Um mesmo algoritmo pode possuir diversos módulos onde um deles, exatamente aquele onde a execução principia, é chamado bloco principal ou função principal. Até o estudo dos módulos, os pseudocódigos apresentados neste texto serão constituídos apenas do bloco principal.
+
+Algoritmos Ricardo Reis
+
+O par de barras / /, utilizado nos exemplos esquemáticos anteriores, marca a linha como comentário de forma que a mensagem que ele precede possui apenas valor informativo.
+
+1.3. EXECUÇÃO DE ALGORITMOS
+
+Executar um algoritmo significa executar seqüencialmente cada uma das linhas que formam o bloco principal onde pode haver dezenas ou mesmo centenas de linhas. Não necessariamente todas as linhas serão processadas. Poderão ocorrer as seguintes possibilidades: (i) algumas linhas poderão ser saltadas; (i) um grupo de linhas poderá ser diversas vezes repetido (i) um comando ou módulo poderá ser chamado principiando o processamento de linhas de outro bloco processamento; (iv) a execução é encerrada porque a última linha foi executada ou porque foi suspenso explicitamente.
+
+O salto e a repetição em algoritmos serão estudados mais adiantes. Para suspender um algoritmo antes da última linha utilizaremos o comando pare, como segue.
+
+Linhas são elementos construtivos de textos e normalmente tem significado impreciso em algoritmos. Ao invés de linhas consideraremos o conceito de instruções. Uma instrução corresponde a cada porção do pseudocódigo tomada para execução. Comumente há uma instrução por linha (o que torna linhas e instruções sinônimas), entretanto há instruções montadas normalmente utilizando mais de uma linha. No restante deste texto abordaremos algoritmos como listagens de instruções e não mais de linhas.

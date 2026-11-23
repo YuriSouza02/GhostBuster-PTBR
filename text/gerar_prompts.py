@@ -85,8 +85,8 @@ TEXTO:
 
         except Exception as e:
             tentativas += 1
-            print(f"Erro no texto h{i}: {e}. Tentando novamente em 5 segundos...")
-            time.sleep(5)
+            print(f"Erro no texto h{i}: {e}. Tentando novamente em 1 minuto...")
+            time.sleep(60)
 
 print(
     f"\nEtapa 1 concluída! Todos os {total_arquivos} prompts foram salvos em '{pasta_prompts}/'."

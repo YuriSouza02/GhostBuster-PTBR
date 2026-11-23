@@ -1,0 +1,1 @@
+Descreva as funcionalidades dos comandos Move, Rotate e Align no AutoCAD 2006 e como utilizá‑los para deslocar, girar e alinhar entidades com precisão.

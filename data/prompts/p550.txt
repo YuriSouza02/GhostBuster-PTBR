@@ -1,0 +1,1 @@
+Analise a modelagem e simulação de um gerador fotovoltaico, avaliando seu desempenho diante de variações de intensidade solar e temperatura e comparando os resultados com os dados fornecidos pelo fabricante.

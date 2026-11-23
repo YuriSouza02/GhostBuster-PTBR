@@ -1,0 +1,199 @@
+A existência de orientações preferenciais de grãos cristalinos em materiais metálicos obtidos em determinados processos por conformação plástica, denomina-se textura. BARRET (capítulos 2 e 9) apresenta alguns métodos para detectar e especificar a presença de texturas.
+
+REED-HIILL, itens 1.15 a 1.20, descreve a técnica de projeção estereográfica muito utilizada para representação de planos e direções cristalográficas.
+
+As texturas obtidas dependem do tipo de material trabalhado, do processo empregado, bem como da temperatura de deformação.
+
+A grande importância da texturização de materiais metálicos reside na influência desta sobre as propriedades dos produtos conformados, relacionando-se diretamente com o conceito de isotropia.
+
+Materiais com estruturas uniformes compostas por grãos finos e com orientação aleatória apresentam propriedades similares independentemente da direção principal de ensaio. Já materiais texturizados são anisotrópicos, ou seja, suas propriedades são fortemente dependentes da direção.
+
+Um exemplo em que é vantajoso obter-se um material anisotrópico é a fabricação de chapas de aço para núcleos de transformadores elétricos. Nesse caso, a textura ideal é aquela em que a maioria dos grão apresentam a direção [100] e o plano (100) respectivamente na direção e no plano de laminação. Para essa textura, existe uma maior facilidade de magnetização dos núcleos.
+
+Há também o aspecto desvantajoso da texturização, como é o caso do surgimento de defeitos (“ orelhas ”) em copos embutidos a partir de chapas texturizadas.
+
+6.2 Desenvolvimento de texturas por deformação a frio
+
+Ao ser deformado plasticamente, um material policristalino tem modificadas a forma e a orientação cristalina dos grãos que o compõem. Essas mudanças desenvolvem-se com a continuidade do processo até atingir-se uma textura definitiva e estável.
+
+Num ensaio simples, como o de tração uniaxial de um monocristal, a direção de deslizamento gira durante a deformação até aproximar-se do eixo de solicitação, e sob compressão, a direção de deslizamento gira até tornar-se normal ao plano de compressão.
+
+Situação semelhante ocorre com grãos individuais de metais policristalinos, porém, submetidos a estados de tensão bem mais complexos, mesmo quando solicitados num simples ensaio de tração, devido à interação existente entre os grãos cristalinos.
+
+O tipo de textura presente após a deformação depende das características do material trabalhado (entre elas, a existência de uma textura prévia) e principalmente, da forma como se dá o escoamento, que está diretamente relacionado aos estados de tensão a que se submete o material ao longo do processo.
+
+Também a temperatura empregada é fator importante, especialmente quando for suficiente para provocar recristalização.
+
+A tabela 6.1 extraída de HONEYCOMBE, p. 327, apresenta algumas texturas de acordo com a estrutura cristalina do metal e o tipo de processo utilizado.
+
+Tabela 6.1 - Texturas produzidas por deformação a frio
+
+Estrutura cristalina
+
+Processos
+
+Textura
+
+cfc
+
+Trefilação e Extrusão
+
+&lt; 111 &gt;
+
+&lt; 100 &gt;
+
+Paralela ao eixo do fio
+
+ccc
+
+Trefilação e Extrusão
+
+&lt; 110 &gt;
+
+Paralela ao eixo do fio
+
+hc
+
+Trefilação e Extrusão
+
+&lt; 1010 &gt;
+
+Paralela ao eixo do fio
+
+cfc
+
+Laminação
+
+{110}
+
+&lt; 112 &gt;
+
+Paralela ao plano de laminação
+
+Paralela à direção de laminação
+
+ccc
+
+Laminação
+
+{001}
+
+&lt; 110 &gt;
+
+Paralela ao plano de laminação
+
+Paralela à direção de laminação
+
+hc
+
+Laminação
+
+{0001}
+
+&lt; 1120 &gt;
+
+Paralela ao plano de laminação
+
+Paralela à direção de laminação
+
+Nota-se que os processos mencionados são aqueles em que há uma direção preferencial de escoamento (trefilação, extrusão e laminação).
+
+Algumas observações importantes a respeito da texturização:
+
+a presença de grãos alongados não necessariamente implica na existência de textura;
+
+ao analisar-se detalhadamente a textura de um metal, pode-se determinar os tratamentos termo-mecânicos a que foi previamente submetido;
+
+controle de texturas pode ser feito pela escolha adequada de etapas de conformação e recozimento;
+
+materiais com gradientes de tensões e deformações podem apresentar texturas diferentes para diferentes regiões analisadas;
+
+idealmente, a simetria de textura relaciona-se com a simetria das deformações principais. Na prática, fatores diversos como por exemplo, uma distribuição irregular de precipitados pode modificar tais simetrias;
+
+como a textura depende do estado de tensão e do modo de escoamento, ela não pode ser associada à geometria do produto obtido. Por exemplo, um cilindro obtido por extrusão apresenta textura, o mesmo não ocorre com um cilindro semelhante obtido por forjamento radial;
+
+comportamento de um monocristal em relação à texturização não é necessariamente idêntico ao do material policristalino, devido à interação mútua dos grãos através de seus contornos;
+
+um material deformado pode apresentar texturas simples como mostradas na tabela 6.1 ou texturas complexas que exigem a representação por figuras de pólo;
+
+a anisotropia de propriedades mecânicas é afetada pela textura, bem como pela presença de inclusões, vazios, trincas e contornos de grãos orientados, o que se denomina “ fibração mecânica ”. Também a presença de tensões residuais localizadas pode afetar a anisotropia.
+
+a) Texturas fibrosas
+
+São características de processos onde as deformações ocorrem por solicitação uniaxial como a extrusão e a trefilação de fios e barras, onde os grãos apresentam-se alongados na direção axial.
+
+Esse tipo de textura é caracterizado por direções cristalográficas de baixo índices de Miller paralelas à direção axial e outras direções distribuídas com probabilidades iguais ao redor da direção principal, configurando uma simetria “ rotacional ” ou “ cilíndrica ”.
+
+Algumas variações a partir da textura fibrosa simples são apresentadas a seguir:
+
+um espalhamento na orientação em redor de uma textura ideal;
+
+uma mistura de grãos ou sub-grãos orientados, aleatoriamente distribuídos entre os grãos texturizados;
+
+composições de duas ou mais texturas ideais, designadas como duplas, duplex ou múltiplas;
+
+texturizada por camadas, com texturas diferentes nas camadas externas em relação às internas, devido a gradientes de deformação;
+
+textura espiral consistindo de um arranjo de fibras, inclinado e distribuído em relação à direção axial com simetria rotacional.
+
+No caso de metais ccc a direção principal é a direção &lt; 110 &gt;.
+
+Já materiais cfc apresentam textura dupla ou “ duplex ”, com duas direções paralelas ao eixo, &lt; 111 &gt; e &lt; 100 &gt;. A direção &lt; 111 &gt; predomina em materiais de alta EDE e a direção &lt; 100 &gt; nos metais cfc com baixa EDE, como mostrado na figura 6.1 Porém, como pode ser observado, existem algumas exceções cujo comportamento não está devidamente explicado (ligas de Co e Cu-Al).
+
+Figura 6.1 - Porcentagem de textura &lt; 100 &gt; em função da EDE
+
+Os metais hc têm seus planos basais rotacionados até que contenham a direção axial que será então paralela à direção do plano basal &lt; 1010 &gt;.
+
+A temperatura empregada no processo exerce grande influência sobre a textura de produtos extrudados. Por exemplo, o alumínio apesar de ter elevada EDE e conseqüentemente orientação preferencial em &lt; 111 &gt;, com o aumento da temperatura de extrusão passa a apresentar quantidades maiores de grãos orientados em [001]. Essa orientação é normalmente atribuída ao processo de recristalização.
+
+Os processos de laminação e forjamento rotativo de fios fornecem texturas que no centro dos produtos são semelhantes às formadas por trefilação.
+
+Porém nas camadas mais externas, surgem outras orientações com a inclinação das fibras variando entre 8 e 10o de acordo com o processo empregado.
+
+b) Texturas de laminação
+
+As texturas obtidas por laminação apresentam além de uma direção preferencial paralela à direção de laminação, também um plano de baixos índices de Miller paralelo ao plano de laminação.
+
+Como no caso de textura fibrosa, também há um espalhamento ao redor da orientação ideal. Esse espalhamento é tanto menor quanto maior a deformação provocada.
+
+Metais cfc apresentam uma textura de laminação predominante, com {110} no plano de laminação e &lt; 112 &gt; na direção de laminação. Outras texturas secundárias podem estar presentes como no caso do cobre ({112} &lt; 111 &gt;). Já para os metais ccc, a orientação predominante é a {001} &lt; 110 &gt;. Como no caso dos cfc outras texturas como {112} &lt; 110 &gt; e {111} &lt; 112 &gt; também estão presentes.
+
+Metais hc apresentam o plano basal paralelo ao plano de laminação e a direção compacta [1120] paralela à direção de laminação.
+
+c) Texturas de compressão
+
+Metais cfc comprimidos axialmente apresentam uma textura do tipo [110] ou seja, em que a diagonal da face é paralela ao eixo de compressão e normal ao plano de compressão. Essa textura é bem simplificada pois como já descrito, há sempre uma distribuição de grãos com orientação próximos a essa direção predominante (algo em torno de 10o).
+
+Metais hc apresentam textura de compressão em que o eixo do hexágono é paralelo à direção de compressão. Como nos outros tipos de textura, a de compressão dos metais hc é fortemente definida pela presença de maclação.
+
+6.3 Influência do recozimento na texturização
+
+O tratamento térmico de recozimento apresenta uma influência preponderante sobre a texturização, sendo que em muitos casos a texturização por recristalização é mais pronunciada do que aquela observada após a deformação.
+
+A possibilidade de modificar a textura ou mesmo eliminá-la apresenta elevada importância prática pois permite controlar as propriedades mecânicas e físicas dos produtos recozidos.
+
+A texturização durante o recozimento pode ocorrer devido:
+
+ao rearranjo das discordâncias no interior dos grãos deformados, durante a recuperação, o que acabaria somente reproduzindo a textura prévia;
+
+à recristalização primária dos grãos deformados e,
+
+à recristalização secundária ou crescimento de grãos recristalizados.
+
+O tipo e a quantidade de texturas de recristalização presentes dependem das características do material recozido e principalmente das condições do tratamento térmico empregado: composição química, história térmica (tempo e temperatura) e mecânica prévia, história térmica e atmosfera durante o recozimento, os tamanhos de grão ao longo das diversas etapas de conformação e recozimento e a presença de agentes nucleantes.
+
+6.3.1 Desenvolvimento das texturas de recozimento
+
+Há dois mecanismos para a formação das texturas de recozimento:
+
+a existência de núcleos já orientados no metal deformado, formados a partir de sub-grãos deformados: os sub-grãos que dão origem aos núcleos apresentam-se geralmente em locais em que a força motriz para crescimento é grande;
+
+crescimento orientado dos núcleos em direções cristalográficas específicas, para as quais esse crescimento é mais acentuado do que o verificado para os núcleos formados em outras regiões.
+
+Assim, uma observação importante é a de que a textura de recristalização é tanto mais pronunciada quanto mais definida for a textura de deformação.
+
+Fios de metais cfc geralmente retêm a textura fibrosa de deformação ([111][100]) quando recristalizados.
+
+O uso de temperaturas elevadas de recozimento tende a gerar novas texturas ou mesmo eliminá-las, como é o caso de fios de alumínio comercialmente menos puro, recozidos a 550 oC. O alumínio comercial mais puro extrudado e recozido entre 350 e 550 oC apresenta uma menor quantidade da orientação [111], sendo preponderantes as orientações entre [103] e [113].
+
+A 600 oC ocorre a recristalização secundária com preponderância das direções [103] e [113].

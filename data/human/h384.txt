@@ -1,0 +1,683 @@
+Como você pode perceber, no primeiro exemplo não há uma data ou a definição de tempo passado explícita. Não fala exatamente quando a Segunda Guerra Mundial acabou, mas sabemos que ela já teve fim e não está acontecendo mais. Já no segundo exemplo, há uma definição de tempo passado explícita, pois é especificado quando foi a viagem dos meus pais.
+
+Mesmo parecendo fácil, não podemos julgar pela aparência. Certa vez, um dos meus alunos fez um questionamento em sala de aula que acredito que também esteja passando em sua cabeça:
+
+“ Se é passado simples, por que acho tão complicado? ”
+
+Apesar de levar o nome “ simples ”, essa ideia de “ simplicidade ” se dá apenas em função de não haver necessidade de mais de um verbo (com carga semântica) para se obter o sentido desejado na oração, fazendo com que se utilize a estrutura básica de uma oração: sujeito + verbo + complemento. Podemos utilizar o Past Simple nas formas:
+
+Como você pode perceber, nos exemplos acima, há algumas diferenças em relação à estrutura. Em função dessas particularidades gramaticais, a formação do Simple Past se altera nas frases afirmativas, negativas e interrogativas. No entanto, não há alteração de sentido. Explicarei melhor nos tópicos a seguir.
+
+Past Simple: Afirmativa
+
+A formação de afirmativa do Past Simple segue a estrutura básica de uma oração:
+
+O verbo principal é o que reproduz a ação da frase, que é praticada pelo sujeito. No caso do Past Simple, os verbos serão utilizados sempre no passado. A conjugação dos verbos passados ocorrem de duas formas: com verbos regulares e verbos irregulares.
+
+Os verbos regulares são os verbos que, ao serem conjugados, não alteram o radical, recebendo apenas as terminações - d, - ed ou – ied:
+
+Regra geral: utilizar a terminação - ed
+
+work – worked
+
+play – played
+
+talk – talked
+
+kiss – kissed
+
+Verbos terminados em - e: utilizar - d
+
+receive – received
+
+bake – baked
+
+live – lived
+
+approve – approved
+
+Verbos terminados em consoante + y: retirar o – y e utilizar - ied
+
+study – studied
+
+cry – cried
+
+try – tried
+
+carry – carried
+
+Os verbos irregulares são aqueles que, quando conjugados no Past Simple, alteram o radical fazendo com que o verbo no passado não se assemelhe mais ao seu correspondente no infinitivo. Por serem irregulares, não possuem regras:
+
+go – went
+
+find – found
+
+write – wrote
+
+take – took
+
+see – saw
+
+O complemento equivale ao predicado que pode existir ou não na oração, pois depende da informação que deseja transmitir e se o verbo precisa dessa complementação para fazer sentido.
+
+Past Simple: Negativa
+
+A formação de negativa se diferencia da afirmativa pois agora precisamos inserir o not na sentença. Contudo, a construção desta estrutura não é como ocorre no verbo was / were (verbo Be no passado), em que apenas acrescentamos not na frase:
+
+O verbo auxiliar, como o próprio nome diz, tem a função de auxiliar o verbo principal quando este não tem “ força ” suficiente para fazer frases negativas. Não possui significado, logo, não altera a tradução nem o sentido da frase.
+
+No caso da formação do Past Simple, o verbo auxiliar utilizado é did, que é o passado irregular do verbo auxiliar do, seguido de not. A construção pode ser feita de forma completa ou contraída:
+
+did not – completa
+
+didn’t – contraída
+
+Enquanto na afirmativa os verbos principais recebiam a terminação - d, - ed, - ied ou escritos na forma irregular, na negativa os verbos principais serão utilizados sempre no infinitivo sem to (ou seja, a forma base, encontrada no dicionário).
+
+Isso ocorre pois a presença do did na oração já indica que se trata do Past Simple, não havendo a necessidade de conjugar dois verbos.
+
+Além disso, como regra de verbos auxiliares, qualquer verbo principal junto a um verbo auxiliar deve ser escrito no infinitivo sem o to. E como sempre, o complemento poderá existir ou não na oração.
+
+Past Simple: Interrogativa
+
+Assim como a forma negativa, a interrogativa não segue mesma estrutura da afirmativa e do verbo was / were, pois precisa de um verbo auxiliar para fazer perguntas.
+
+A formação de interrogativa segue a mesma lógica do verbo was / were de haver a troca de posição entre verbo e sujeito. Contudo, pela necessidade de se utilizar um verbo auxiliar nas frases do Past Simple, a estrutura se altera:
+
+Como você já viu acima, utilizamos o verbo auxiliar quando o principal não tem “ força ” suficiente. Por não possuir significado, não altera a tradução nem o sentido da frase. No caso Simple Past, o verbo auxiliar utilizado é did. O sujeito será um substantivo ou os pronomes pessoais I / you / he / she / it / we / you / they. Mais uma vez, verbo principal será utilizado sempre no infinitivo sem to. E o complemento poderá existir ou não.
+
+Observações
+
+Verbos Irregulares
+
+Como já expliquei acima, infelizmente não há uma regra para conjugar o verbos irregulares no passado. É necessário estudar a (extensa) lista de verbos. Contudo, não é para ir sentando na cadeira e gastando horas e horas tentando decorar tudo. Estude todos os dias apenas alguns verbos e vá criando exemplos que condizem com sua realidade.
+
+Você pode salvá-los na ferramenta Meu Vocabulário e criando os exemplos por lá. Por exemplo, eu amo dirigir, logo, estudarei o verbo drive, salvarei no Meu Vocabulário e criarei um exemplo condizente com algo que já fiz, pois será de mais fácil memorização:
+
+Drove [Dirigiu]
+
+I drove to my mother’s farm last Saturday. [Eu dirigi até a fazenda da minha mãe no último sábado.]
+
+Além disso, os verbos irregulares podem parecer com os verbo no infinitivo ou não. Então, para facilitar, dividirei a lista de verbos regulares por semelhança com o verbo na forma original.
+
+Infinitivo = Passado Simples
+
+Infinitivo
+
+Passado Simples
+
+Tradução
+
+beat
+
+beat
+
+bater, derrotar
+
+bet
+
+bet
+
+apostar
+
+bid
+
+bid
+
+oferecer
+
+broadcast
+
+broadcast
+
+difundir
+
+cast
+
+cast
+
+lançar
+
+cost
+
+cost
+
+custar
+
+cut
+
+cut
+
+cortar
+
+fit
+
+fit
+
+caber
+
+hit
+
+hit
+
+acertar, atingir
+
+hurt
+
+hurt
+
+machucar
+
+let
+
+let
+
+deixar, permitir
+
+put
+
+put
+
+colocar
+
+quit
+
+quit
+
+desistir, abandonar
+
+set
+
+set
+
+estabelecer
+
+shut
+
+shut
+
+fechar
+
+split
+
+split
+
+dividir
+
+spread
+
+spread
+
+espalhar
+
+Infinitivo ≠ Passado Simples
+
+Infinitivo
+
+Passado Simples
+
+Tradução
+
+awake
+
+awoke
+
+despertar
+
+be (am / is / are)
+
+was, were
+
+ser / estar
+
+become
+
+became
+
+tornar-se
+
+begin
+
+began
+
+começar
+
+bend
+
+bent
+
+dobrar, curvar
+
+bite
+
+bit
+
+morder, picar
+
+blow
+
+blew
+
+soprar
+
+break
+
+broke
+
+quebrar
+
+bring
+
+brought
+
+trazer
+
+build
+
+built
+
+construir
+
+burn
+
+burned / burnt
+
+queimar
+
+buy
+
+bought
+
+comprar
+
+catch
+
+caught
+
+pegar, agarrar
+
+choose
+
+chose
+
+escolher
+
+come
+
+came
+
+vir
+
+dig
+
+dug
+
+cavar
+
+do
+
+did
+
+fazer
+
+dream
+
+dreamed / dreamt
+
+sonhar
+
+drink
+
+drank
+
+beber
+
+drive
+
+drove
+
+dirigir
+
+eat
+
+ate
+
+comer
+
+fall
+
+fell
+
+cair
+
+feel
+
+felt
+
+sentir
+
+fight
+
+fought
+
+brigar
+
+find
+
+found
+
+encontrar
+
+fly
+
+flew
+
+voar
+
+forget
+
+forgot
+
+esquecer
+
+forgive
+
+forgave
+
+perdoar
+
+freeze
+
+froze
+
+congelar
+
+get
+
+got
+
+conseguir, obter
+
+give
+
+gave
+
+dar
+
+go
+
+went
+
+ir
+
+grow
+
+grew
+
+crescer
+
+hang
+
+hung
+
+pendurar
+
+have
+
+had
+
+ter
+
+hear
+
+heard
+
+escutar
+
+hide
+
+hid
+
+esconder
+
+hold
+
+held
+
+segurar
+
+keep
+
+kept
+
+manter
+
+know
+
+knew
+
+saber
+
+lay
+
+laid
+
+deitar
+
+lead
+
+led
+
+conduzir, liderar
+
+learn
+
+learned / learnt
+
+aprender
+
+leave
+
+left
+
+partir
+
+lend
+
+lent
+
+emprestar
+
+lose
+
+lost
+
+perder
+
+make
+
+made
+
+fazer
+
+mean
+
+meant
+
+significar
+
+meet
+
+met
+
+encontrar
+
+pay
+
+paid
+
+pagar
+
+read
+
+read (escrita igual, pronúncia diferente)
+
+ler
+
+ride
+
+rode
+
+dirigir
+
+ring
+
+rang
+
+tocar, badalar
+
+rise
+
+rose
+
+subir
+
+run
+
+ran
+
+correr
+
+say
+
+said
+
+dizer
+
+see
+
+saw
+
+ver
+
+sell
+
+sold
+
+vender
+
+send
+
+sent
+
+enviar
+
+sit
+
+sat
+
+sentar
+
+sleep
+
+slept
+
+dormir
+
+speak
+
+spoke
+
+falar
+
+spend
+
+spent
+
+gastar
+
+stand
+
+stood
+
+estar de pé
+
+swim
+
+swam
+
+nadar
+
+take
+
+took
+
+tomar, levar
+
+teach
+
+taught
+
+ensinar
+
+tear
+
+tore
+
+rasgar, romper
+
+tell
+
+told
+
+contar
+
+think
+
+thought
+
+pensar
+
+throw
+
+threw
+
+arremessar
+
+understand
+
+understood
+
+entender
+
+wake
+
+woke
+
+despertar
+
+wear
+
+wore
+
+vestir
+
+win
+
+won
+
+vencer
+
+write
+
+wrote
+
+escrever
+
+Aprenda mais sobre o Past Simple
+
+Para te ajudar a se aprofundar mais sobre o tema eu selecionei os melhores artigos e dicas do English Experts sobre o Past Simple. Confira:
+
+TAGS
+
+Camila gosta de viajar, conhecer lugares, pessoas e culturas, ouvir música, sentir aromas, degustar sabores, saborear a vida, aprender novos idiomas. Não quer criar raízes, pois sabe onde é o seu lugar: o mundo.

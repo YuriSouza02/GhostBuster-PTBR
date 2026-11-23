@@ -1,0 +1,1 @@
+Explique como enviar e‑mails com anexos diretamente de uma planilha Excel, utilizando a biblioteca Microsoft CDO (cdosys.dll) e configurações SMTP para disparar múltiplas mensagens sem depender de software externo.

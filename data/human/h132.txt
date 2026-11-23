@@ -1,0 +1,115 @@
+AutoCAD 2006
+
+Este comando move uma ou mais entidades de uma posição para outra, podendo, assim como qualquer outro comando de modificação que veremos em seguida, utilizar-se dos comandos de precisão (menu Osnap) ou de coordenadas. Ao acionarmos o comando ele nos pede para selecionarmos entidades, depois pede um ponto de origem que e o ponto referencia para mover a entidade e um ponto de destino que é a distancia movida em relação ao ponto de origem.
+
+Rotacionando Entidades (Comando Rotate)
+
+Este comando rotaciona uma ou mais entidades em torno de eixo pré-especificado. Ao acionarmos o comando, ele nos pede para selecionarmos entidades, após selecionarmos clicamos num ponto de área gráfica que e o eixo de rotação. Podemos rotacionar visualmente com o mouse ou digitar um ângulo absoluto em relação ao circulo trigonométrico. Podemos também rotacionar por “ reference ”, que é um ângulo relativo ao circulo trigonométrico.
+
+Alinhando Entidades em Relação à Outra (Comando Align)
+
+Este comando alinha uma ou mais entidades em relação à outra. Este comando é um pouco mais complexo e bastante interessante. Veremos a figura a seguir por exemplo: se quisermos alinhar a diagonal inferior esquerda do retângulo com extremidade esquerda da linha e ao mesmo tempo alinhar a diagonal superior direita do retângulo com a linha perpendicularmente. Poderíamos dar um primeiro um move do circulo e depois dar um Rotate, mas o este não conseguiria deixar este preciso (tente fazer isso). Mas com o comando Align podemos fazer isso sem problema: primeiro ele nos pede um primeiro ponto que queremos mover, que e a diagonal inferior esquerda, logo após o ponto para onde vamos movê-la, que é a extremidade esquerda da linha, aparecerá então uma linha que mostra o sentido de alinhamento do ponto. Agora o comando nos pede um outro ponto que será a diagonal superior direita e vamos colocá-la perpendicularmente à linha. Após tudo isso, clique no mouse duas vezes e note o resultado preciso (ver figura abaixo).
+
+Esticando Entidades (Comando Stretch)
+
+Podemos esticar entidades em geral, com conexão de linha de construção, círculos e pontos. Quando dizemos esticar, significa aumentar ou diminuir o comprimento de uma entidade. Ao acionarmos o comando ele pede para selecionarmos entidades. Feito isso, clicamos num ponto de origem e posteriormente num ponto de destino. A distância entre dois pontos é a distancia em que a entidade foi esticada (ver figura abaixo).
+
+Escalando Entidades (Comando Scale)
+
+O comando Scale aumenta ou diminui o valor numérico da escala de uma ou mais unidades. Podendo escalar qualquer entidade, com exceção de linhas de construção e pontos. Para escalar uma ou mais entidade, selecionando e clicamos num ponto de base que a partir de onde o objeto tende a crescer ou diminuir e clicamos na tela no tamanho desejado ou, precisamente, digitamos uma escalando no formato W ou W / Y ou ainda no formato referente. No formato W digitamos um numero que pode aumentar ou diminuir a escala do objeto, por exemplo: 2 (dobra o tamanho do objeto), 0.5(divide o valor numérico do objeto por 2.). No formato referente digitamos uma escala inicial qualquer e uma escala final que aumenta ou diminui o objeto. Por exemplo: se a escala inicial de um objeto for 2 e a final 4 dobraremos o valor numérico dele (tente enxergar isto).
+
+Modificando Comprimento de Linhas (Comando Lengthen)
+
+Podemos modificar comprimento de linhas, polilinhas, arcos ou splines através do comando Lengthen. Quando acionamos o comando selecionamos uma entidade e, clicando sobre ela, vemos seu comprimento no prompt de comando. Então temos as seguintes opções de modificação:
+
+Delta - Adicionamos ou subtrai o valor numérico de uma linha ou polilinha. Este subcomando não funciona em splines (polilinhas com aresta arredondadas). Se o numero desejado for positivo, o comando adiciona, se for negativo subtrai.
+
+Percent - Aumentamos ou diminuímos um percentual desejado a uma linha, polilinha ou spline. A opção default e 100%, que não altera a dimensão da entidade.
+
+Total - Altera o comprimento de uma das entidades acima para o valor especificado no prompt de comando.
+
+Dynamic - Altera o comprimento somente de linhas (comando line), movendo o cursor de tela na área gráfica, para aumentar ou diminuir seu valor numérico.
+
+Trimando uma Entidade (Comando Trim)
+
+A operação de trimar uma entidade será muito utilizada em qualquer desenho. Ela consiste em cortar (apagar) uma ou mais partes de um objeto em relação a uma ou mais facas cortantes (entidades selecionadas para cortar) quando estas estão se cruzando. Veja a figura abaixo: ela é um exemplo. Quando acionamos o comando Trim ele nos pede para selecionar facas cortantes. No exemplo abaixo a faca cortante foi o quadrado direito construído com o comando Rectang. Após selecionarmos o quadrado direito, o comando nos pede o que será trimado (cortado e apagado). Ao clicar na parte interna do quadrado esquerdo, foi trimada a parte dele que estava entre a faca cortante e esta foi apagada. Se clicássemos na parte externa do retângulo esquerdo, esta seria apagada. Se ao acionarmos o comando não selecionarmos nenhuma faca cortante, e darmos Enter com o botão direito, será trimada toda entidade que estiver dentro de qualquer intersecção mais próxima.
+
+Estendendo uma Entidade até Outra (Comando Extend)
+
+Podemos estender linhas em direção a qualquer outra entidade (qualquer uma). Ao acionarmos este comando, selecionaremos a(a) entidade(s) “ parede ”, ou seja, é a entidade até onde outras posteriormente selecionadas serão estendidas. Após selecionarmos a entidade parede clicaremos nas outras entidades que vamos estender, se esta intersectar a primeira entidade. Veja a figura abaixo para ter uma idéia: se a entidade parede é o círculo e estendermos a linha, com um clique, ela estenderá até a primeira interseção com o círculo, mas dermos mais um clique, ela estenderá até a segunda interseção com o círculo. Se ao acionarmos os comandos Extend, e não selecionarmos a entidade parede, a outra entidade a ser estendida, vai se estender até a intersecção mais próxima, se esta estiver dentro do display atual (área gráfica visível).
+
+Quebrando uma Entidade em Duas....ou Mais (Comando Break)
+
+Com o comando Break podemos quebrar entidades, com exceção de círculos, transformando-as em duas ou mais entidades. O comando Break possui os seguintes formatos:
+
+1 Point - Quebra qualquer entidade, com exceção de círculos assim como em todos os formatos, exatamente no ponto em que esta foi selecionada. Lembrando que neste formato, como em qualquer outro, pode ser utilizado o menu Osnap.
+
+1 Point Select - Parecido com o formato 1 Point este formato, quando acionado, pede para que selecionemos uma entidade e posteriormente o ponto onde ela será quebrada.
+
+2 Point - O formato 2 point quebra a linha 2 pontos, e entre estes 2 pontos, a linha da entidade e apagada. O primeiro ponto é o ponto de seleção e o segundo é ate onde a entidade será quebrada.
+
+2 Point Select - Parecido com o formato 2 point select, este formato pede que selecionemos uma entidade, posteriormente pede o primeiro ponto de quebra e depois o segundo ponto de quebra.
+
+11. Juntando Linhas (comando Join)
+
+Com o comando Join podemos juntar duas mais entidades entidades lineares (line, spline, polyline, etc.) ou arcos. É importante que estas entidades estejam lineares “ juntas ” e que pertençam a um mesmo tipo de entidade (line junta com line, spline com spline, etc.). No caso de Lines, é importante que estas além de “ juntas ”, possuam o mesmo ângulo. É possível ainda fechar um arco, transformando-o em um círculo através da opção Close.
+
+12. Explodindo Entidades (Comando Explode)
+
+As entidades criadas com o comando Polyline, Rectang, Multiline e Polygon podem ser explodidas. A ação de explodir consiste em transformar estas entidades únicas (várias linhas formam uma entidade) em várias entidades (cada linha tornará uma entidade única). Para desfazer a ação do comando Explode, podemos utilizar o comando Undo.
+
+13. Comandos de Edição Especiais
+
+Os comandos de edição especiais são destinados à certos tipos de entidades. São elas: multilinhas, polilinhas e splines. Existem outros comandos de edição especial que serão vistos posteriormente.
+
+– Editando Polilinhas (Comando Polyline Edit ou Pedit)
+
+O comando Pedit é encontrado no menu Modify. Uma polilinha pode ser editada de várias formas. As opções são mostradas no prompt de comando. Veremos elas agora:
+
+Close - Fecha uma polilinha aberta, transformando-a em um polígono.
+
+Join - Transforma linhas (construídas com o comando Line) em uma polilinha. Mas para esta se transformar-se, ela têm que estar em linhas (uma atrás da outra).
+
+Spline - Cria curvas em polilinhas, como se fosse uma Spline, mas não possui as mesmas propriedades de uma.
+
+Decurve - Retorna ao formato de linha, se a polilinha têm formato spline ou fit.
+
+Exit - Sai do comando pedit.
+
+13.2 - Editando Multilinhas (Comando MLEdit)
+
+Veremos este importantíssimo comando num modulo único à frente. Onde veremos como criar, formatar e alterar multilinhas.
+
+14. Comando Properties e MatchProperties
+
+São dois comandos que variam dos outros demais comandos de modificação. Veremos-los um a um:
+
+Properties - Comando capaz de alterar as propriedades particulares de qualquer entidade do auto cad. Este comando abre uma janela de diálogos para efetuar as alterações na entidade.
+
+Match Properties - Pede-se uma entidade e a partir desta transforma as outras selecionadas posteriormente em entidades com as mesmas propriedades da primeira (propriedade de texto, layes, cores, tipos de linhas, etc...). Por exemplo: Se selecionarmos uma entidade padrão (p. ex. uma linhas de cor branca) e posteriormente de outras de outras cores, como um retângulo vermelho e\ ou circulo amarelo, então tanto o retângulo quanto o circulo ficarão brancos.
+
+Pode-se alternar entre os comandos TRIM e EXTEND segurando a tecla Shift com um dos comandos ativos.
+
+CAPÍTULO VII
+
+Comandos de Construção
+
+Os comandos de construção são aqueles que constroem entidades a partir de outras já existentes. Veremos agora quais são os comandos de construção que vamos ver em nosso curso.
+
+Criando Cópias
+
+Muito cuidado para este comando não ser confundido com o Copy Clip. Ele copia qualquer entidade dentro do AutoCAD. Ao ser acionado, nos pede a seleção de objetos. Ao selecionar damos um ponto de origem (Base Point) e posteriormente um ponto final da entidade em relação ao ponto inicial.
+
+Criando Entidades Paralelas (Comando OffSet)
+
+Este comando cria cópias paralelas de linhas, polilinhas, splines (neste caso, seguindo sempre a tangente de uma aresta ou curva). Para criá-las, selecionamos uma entidade, digitamos o valor de distância paralela (pedida no prompt de comando) e clicamos para o lado da entidade selecionada a qual desejamos criar a cópia. O comando fica ativo (criando cópias) ate clicarmos Enter.
+
+Criando Entidades Espelhadas
+
+A palavra mirror em português significa espelho, e é exatamente o que vamos fazer com as entidades. Ao acionarmos o comando, vamos selecionar a(s) entidade(s) e depois criar uma linha de espelho, que na verdade é a linha onde vamos espelhar a(s) entidade(s). Normalmente trabalha-se com o ortho ligado. Fazendo o espelho, vamos escolher se preservamos a entidade espelhada ou se vamos apagá-la. Para detalhes, ver figura abaixo:
+
+Criando Múltiplas Cópias (Comando Array)
+
+O comando Array cria múltiplas cópias de uma ou mais entidades. Ao ativarmos o comando veremos a seguinte janela de diálogos:
+
+O botão Select Objetcts habilita a tela para seleção das entidades a serem multiplicas.

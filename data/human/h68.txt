@@ -1,0 +1,169 @@
+6. Métodos de montagem de rodas na máquina de equilibrar 13 6.3. Procedimento de montagem do cone por trás 14 6.4. Procedimento de montagem do cone pela frente 15 6.5. Montagem de rodas com furos centrais grandes 16 7.3. Montagem da roda com cone por trás e flange de Pernes 20
+
+dos pneus / rodas
+
+26
+
+9.2. Variação de força radial (VFR)
+
+27
+
+9.3. Harmónicas
+
+27
+
+9.4. Variação de força de estrada
+
+28
+
+9. Compreendendo a medição da força de estrada 26 9.1. Medição da força de estrada replica a uniformidade 9.5. Diagnóstico e reparação de medição da força de estrada 29
+
+10. Reduzindo as variações de força de estrada (VFR)
+
+31
+
+10.1 Sistema de controlo e vibração – HUNTER GSP9700 31
+
+1. Pré-Requisitos para medição de força de estrada (MFE)
+
+32
+
+12. Força de estrada e limites do desgaste da jante
+
+32
+
+12.1 Limite de força de estrada programados
+
+PÁGINA 32
+
+13. Factores que afectam a medição de força de estrada
+
+3
+
+13.1 Montagem mecânica incorrecta da roda no veio
+
+3
+
+pneu
+
+3
+
+13.3 Diferenças de pressão de ar
+
+3
+
+13.4 Procedimento
+
+3
+
+dos pneus
+
+13.2 Medição exterior da jante VS medição do acentamento do 13.5 Uso insuficiente de lubrificação durante a montagem 3
+
+13.6 Identificação de pneus vazios
+
+34
+
+13.7 Excentricidade lateral excessiva dos pneus
+
+13.8 Verificação de deslocamento do pneu na jante 34
+
+1. INTRODUÇÃO
+
+Este Manual é uma compilação da informação da indústria utilizada para resolver problemas de vibração e especificidades na qualidade de condução. Em primeiro lugar centrar-se-à na informação relacionada pneu / roda para auxiliar no serviço de manutenção nesta área da industria.
+
+Perturbações na condução acontecem ao fazer variar a sensibilidade do veículo, condições de estrada e as expectativas do consumidor. No entanto todo o sistema deverá ser compreendido e utilizado.
+
+Resolver problemas de vibração é como qualquer outro tipo de diagnóstico de um veículo. Porque a vibração acontece quando os componentes estão em movimento, isolando a natureza da vibração requer um diagnóstico periódico sistemático.
+
+2. QUALIDADE DE CONDUÇÃO
+
+A qualidade de condução tem sido um dos factores que mais se evidenciou durante a última década.
+
+A vibração pode ser provocada pelos diferentes sistemas e componentes existentes nos veículos. Localizar o problema, é na maior parte das vezes difícil e moroso.
+
+Actualmente a fabricação de viaturas utiliza mais alumínio e metais leves, numa tentativa de aumentar a economia de combustível. As suspensões mais leves e os componentes do chassis têm menos características de absorção e amortecimento.
+
+Pneus de baixo perfil e rodas especiais (tunning) contribuem para uma condução mais difícil. Pneus com paredes laterais rijas, montados em jantes de liga leve, oferecem muito pouca absorção das irregularidades da estrada.
+
+As condições de equilíbrio dos componentes rotativos, tem de estar dentro de tolerâncias mais pequenas.
+
+Componentes de suspensão e direcção com desgaste, transferem vibração mais facilmente. Os consumidores estão cada vez mais apegados aos seus veículos. O ciclo de vida médio de um veículo hoje em dia é de 8,5 anos, com mais de 100.0 kms.
+
+Por causa disto e de outros factores, pequenas alterações ou modificações nos componentes de um veículo, podem provocar vibrações indesejadas.
+
+Muitos consumidores compram um jogo de pneus e / ou amortecedores para recuperarem o tipo de condução e andamento que tinham quando o veículo era novo, pondo de parte as condições de outros componentes. Modificações e alterações (tunning), podem gerar vibração, sendo a sua resolução, na maior parte das vezes, muito difícil.
+
+3. PROCURAR A ORIGEM DA VIBRAÇÃO
+
+O Isolamento da natureza da vibração requer um diagnóstico periódico sistemático. Resolver problemas de vibração é diferente que qualquer outro tipo de reparação, uma vez que a vibração só se regista quando os componentes se encontram em movimento. Não tendo em conta as especificações pode não resultar numa perturbação de condução, ou significar instantaneamente que os componentes se encontram fora das especificações. Não substitua componentes baseados nas especificações referenciadas sem verificar o equilíbrio, excentricidade, variação de força, e teste de estrada, para verificar se realmente existe perturbação na condução.
+
+1º Passo – Verificação do Problema
+
+1. Obtenha uma descrição pormenorizada do problema. 2. Faça um teste de estrada para confirmar o problema (com o cliente se necessário). 3. Utilize um procedimento específico e duplique as condições em que ocorre o problema. 4. Memorize todos os barulhos e vibrações verificadas durante o teste de estrada.
+
+A vibração num veículo pode ser provocada por:
+
+• Velocidade (km / h)
+
+(equilíbrio do veio de transmissão, rodas e pneus)
+
+• Rotação (RPM)
+
+(cambota)
+
+• Torque
+
+(ângulo do veio de transmissão)
+
+• Oscilação
+
+(componentes internos)
+
+2º Passo – Isole o Problema
+
+1. Determine se a anomalia está relacionada com a velocidade ou RPM 2. Utilize equipamento de diagnóstico como GSP9700, etc. 3. Inspecção visual minuciosa. 4. Faça perguntas adicionais ao cliente tais como: a. Há quanto tempo existe o problema? b. Se tem o livro das assistências do veículo? c. Se algum componente foi substituído recentemente? d. Se o problema surgiu de um momento para o outro?
+
+3º Passo - Resolva o Problema
+
+1. Não substitua peças desmesuradamente. 2. Repare ou substitua a peça só após ter sido justificado pelo diagnóstico prévio. 3. Um tipo de reparação num veículo, pode-se revelar completamente inadequado noutro veículo. A estandardização de serviços podem provocar novos ruídos.
+
+4º Passo – Confirme se o Problema Foi Solucionado
+
+1. Faça um teste de estrada nas mesmas condições (estrada) em que efectuou o teste no nº2 do 1º Passo. 2. Utilize as mesmas ferramentas de diagnóstico para relembrar as alterações e a frequência ou nível de ruído. 3. Grave o procedimento de reparação e modifique o diagnóstico de rotina de acordo com as circunstâncias.
+
+4. EQUILIBRIO DE RODAS
+
+A Vibração pode causar: • desgaste prematuro dos pneus.
+
+• danos em componentes da suspensão e direcção.
+
+• condução, manuseamento e tracção pouco seguras.
+
+• redução na eficiência de travagem.
+
+• redução na qualidade de andamento.
+
+• maior consumo de combustível.
+
+O primeiro passo correcto é equilibrar a jante e o pneu como um conjunto.
+
+Quando a roda gira a determinada velocidade (ex: auto-estrada), as condições de desequilíbrio serão verificadas pelo condutor e respectivos ocupantes.
+
+4.1. DESEQUILIBRIO ESTÁTICO
+
+Estático – tal como a própria palavra indica, o pneu deve estar equilibrado aquando parado. Por exemplo, se uma roda fixa estiver centrada num cone e estiver sem movimento de rotação, estará equilibrada estaticamente.
+
+O desequilíbrio estático existe quando um determinado peso localizado no centro da roda causa determinado desequilíbrio. À medida que o peso roda, são criadas forças centrífugas fazendo com que a roda se eleve à medida que esse peso atinge o ponto morto superior. Este movimento de elevação faz com que o conjunto do pneu / jante se mova para cima e para baixo fazendo sentir uma oscilação. O desequilíbrio estático é evidenciado pelo movimento para cima e para baixo da roda. Estas vibrações podem ser aparentes na carroçaria, com ou sem vibração do volante.
+
+O efeito do desequilíbrio estático numa roda, por um período prolongado, pode causar um desgaste do pneu em forma de elipse, criando vibrações e um manuseamento adverso.
+
+Desequilíbrio Estático
+
+Vista Frontal
+
+Desgaste
+
+Força de desequilíbrio
+
+O equilíbrio estático é raramente recomendável como procedimento único, uma vez que equilibra a roda tendo em conta apenas um único plano de peso. Por exemplo, um único peso de clip é colocado na aba interna da jante por uma questão estética. Esta prática não é recomendada, uma vez que provoca um desequilíbrio dinâmico na roda. Esta poderá sofrer um desequilíbrio lateral enquanto rola, causando trepidação e vibração.

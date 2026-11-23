@@ -1,0 +1,59 @@
+O ambiente físico é composto por quatro domínios que não se superpõem uns aos outros, mas trocam energia entre si: atmosfera, litosfera, hidrosfera e biosfera. Os três primeiros constituem o ar, a terra e as águas, ao passo que o último é o conjunto de seres vivos que habitam o planeta. Entre essas quatro esferas existem relações estreitas e interações mútuas (Figura 1) cujo equilíbrio é fundamental para a manutenção da vida na Terra (SILVA, 2000).
+
+a ATMOSFERA
+
+b
+
+d LITOSFERA
+
+f
+
+Figura 1. Relação entre os quatro domínios do ambiente físico e as principais ciências que se ocupam deles: a)
+
+Ecologia é a ciência que trata das inter-relações entre os seres vivos e entre estes e seu ambiente físico
+
+(ERNEST HAECKEL, 1866). Segundo Ferri (1976) citado por BACCARI Jr. (1980), a Ecologia se divide em: a. Ecologia animal: estuda as relações entre animais e o ambiente; b. Ecologia vegetal: estuda as relações entre vegetais e o ambiente; c. Ecologia dos microrganismos: estuda as relações entre microrganismos e o ambiente.
+
+A Ecologia geral cuida das interações dos seres vivos com os ambientes em que vivem, quando se estudam os fenômenos gerais, fundamentais a todos os seres vivos (BACCARI Jr., 1980).
+
+1.1. Alguns conceitos importantes relacionados à ecologia:
+
+O ecossistema é formado pelos seres vivos e seu ambiente físico. A Ecologia pode ser descrita como o estudo das inter relações dentro de ecossistemas. A biosfera é a porção da Terra na qual os ecossistemas podem operar, isto é, o solo, a água e o ar, biologicamente habitados (PHILLIPSON, 1969). O meio ambiente é o conjunto de elementos favoráveis ou desfavoráveis que cercam determinado ser vivo, como luz, calor, ventos, chuvas, solo e outros seres vivos.
+
+Um conceito de ambiente mais afeito à Zootecnia foi proposto por Campbell e Lasley (1975) citados por BACCARI Jr. (1980), caracterizando-o como a soma total de todas as condições externas que afetam a vida e o desempenho dos animais.
+
+2. Meteorologia e Climatologia
+
+2.1. Meteorologia: A Meteorologia é o ramo da física que se ocupa dos fenômenos atmosféricos (meteoros). O seu campo de atuação abrange o estudo das condições atmosféricas em dado instante (o “ tempo ”), dos movimentos atmosféricos e as forças que os originam (dinâmica da atmosfera), do estudo das condições médias e das
+
+Disciplina de Bioclimatologia – Ano Letivo de 2010 - Zootecnia. 2 flutuações temporais da atmosfera em um local (clima), definindo-se as especialidades básicas: a Meteorologia Física, a Meteorologia Dinâmica, e a Climatologia (SENTELHAS et al., 1998).
+
+A Meteorologia estuda os movimentos atmosféricos na baixa atmosfera e suas causas e preocupa-se com a análise e previsão do tempo (BACCARI Jr., 1980).
+
+2.2. Climatologia: Estuda os climas e suas características num determinado lugar ou região; procede à análise física das relações básicas entre os vários fatores atmosféricos, principalmente temperatura, umidade, pressão e vento. Entre seus subgrupos podemos citar a bioclimatologia, microclimatologia, paleoclimatologia, etc (BACCARI Jr., 1980).
+
+A Meteorologia e a Climatologia se superpõem inevitavelmente, não havendo separação definida entre elas (BLAIR e FITE, 1964).
+
+2.3. Bioclimatologia (ou Biometeorologia):
+
+A Bioclimatologia trata das inter-relações entre o clima, solo, plantas e animais (HAFEZ, 1968).
+
+Bioclimatologia é o ramo da Climatologia e da Ecologia que trata dos efeitos do ambiente físico sobre os organismos vivos (BACCARI Jr., 1980). Bioclimatologia é o estudo da influência do clima na vida do animal (MÜLLER, 1989). Segundo Tommasi (1977) citado por BACCARI Jr. (1980), a Bioclimatologia é o ramo da Ecologia que estuda as inter-relações entre os fatores físicos e químicos do ambiente atmosférico e os seres vivos. Estuda, também, as reações e os ajustamentos dos organismos vivos às mudanças atmosféricas.
+
+Biometeorologia estuda a influência do ambiente atmosférico sobre a fisiologia e a patologia dos organismos vivos e seu comportamento (Johnson, 1972 citado por BACCARI Jr., 1980). Biometeorologia se ocupa dos efeitos do estresse ambiente que limitam uma produção animal ótima (Dowling, 1974 citado por BACCARI Jr., 1980).
+
+Ambiente para os propósitos da Bioclimatologia, é o conjunto de tudo aquilo que afeta a constituição, o comportamento e a evolução de um organismo e que não envolva diretamente fatores genéticos (SILVA, 2000).
+
+Segundo BACCARI Jr. (1980), as áreas de atuação na Bioclimatologia mais enfatizadas, são: a) influência do tempo e clima sobre microrganismos e insetos causadores de doenças nas plantas, animais e homem; b) influência do tempo e clima sobre os processos fisiológicos no homem e animais sadios e sobre suas doenças; c) influência do microclima das casas, instalações rurais e cidades sobre a saúde do homem e animais; d) influência de fatores extraterrestres sobre os organismos vivos e, e) influência de condições climáticas passadas sobre o desenvolvimento e distribuição de plantas, animais e homem.
+
+O maior conhecimento das relações clima-animal-vegetal, que tendem a dar uma maior exatidão da influência que o meio ambiente exerce sobre a produção agrícola e pecuária, são devidos, em grande parte, ao desenvolvimento da Bioclimatologia, ao estudo das inter-relações diretas ou indiretas entre o ambiente geofísico e geoquímico da atmosfera e os seres vivos (MÜLLER, 1989).
+
+Nos países de climas quentes, o principal objetivo da bioclimatologia é estudar os efeitos do estresse térmico (estresse pelo calor) sobre o desempenho produtivo e reprodutivo dos animais de interesse zootécnico. Os princípios da Bioclimatologia podem ajudar na adoção de instalações e métodos de manejo mais adequados às condições tropicais. Sua aplicação prática generalizada e feita com conhecimento de causa, poderá trazer grandes benefícios sob a forma de uma resposta mais satisfatória dos animais em termos de produção e reprodução (BACCARI Jr., 1988).
+
+Assim, em termos de fatores produtivos, a Biometeorologia é a ciência que se ocupa dos efeitos do stress climático que limitam uma produção animal ótima e das estratégias de manejo ambiental visando minimizar o stress e melhorar a produção (desempenhos produtivos e reprodutivos) e a saúde (BACCARI Jr., 1998). Em virtude de todo aspecto do clima e tempo ter algum efeito sobre os seres vivos, o escopo da Bioclimatologia (ou Biometeorologia) é quase ilimitado e seu conhecimento de amplo espectro (Figura 2).
+
+Conceito genético: geneticamente a adaptação refere-se às características animais herdáveis que favorecem a sobrevivência de uma população num determinado ambiente. Pode ocorrer por seleção natural envolvendo modificações evolutivas espontâneas em muitas gerações ou por seleção artificial, através da aquisição de propriedades genéticas especificadas pelo homem (SILVA, 1988).
+
+Conceito biológico: biologicamente a adaptação é o resultado da ação conjunta de características morfológicas, anatômicas, fisiológicas, bioquímicas e comportamentais, no sentido de promover o bem estar e favorecer a sobrevivência de um organismo em um ambiente específico (SILVA, 1988).
+
+3.1. Adaptação: Quanto maior o grau de adaptação, maior a tendência do animal sobreviver e reproduzir-se de forma que suas características biológicas persistem (BACCARI Jr., 1980). Segundo HAFEZ (1968), a adaptação é um fenômeno complexo que não pode ser reduzido a um simples tipo de medida.

@@ -1,0 +1,73 @@
+As matérias primas agroalimentares sejam de origem animal ou vegetal e os pescados são susceptíveis a alterações, as quais podem ser de ordem física, química, ou, biológica. As de ordem física são decorrentes, principalmente, em razão da ação de agentes mecânicos que causam danos como: quebras, deformações, perfurações e cortes. Além destas, outros agentes como o ar, a luz e o calor podem promover alterações de cor, aparência e sabor dos alimentos.
+
+As alterações químicas normalmente decorrem pela degeneração de substâncias constituintes do alimento. Fatos que podem ocorrer de forma espontânea ou indução de algum fator externo, como por exemplo, a composição do ar ambiente. Nesses casos, ocorrem alterações químicas enzimáticas e não-enzimáticas. Estas podem causar mudanças das características dos alimentos como cor, sabor e consistência.
+
+Quanto às alterações biológicas, estas podem ser causadas por insetos, roedores e microrganismos. Os dois primeiros agentes, geralmente, agem consumindo parte ou o todo dos alimentos, e em certos casos disseminam doenças. Já os microrganismos, fungos e bactérias, causam alterações dos alimentos por meio de processos como a fermentação, putrefação e alteração de aparência, sendo que: (a) a fermentação dá-se pela decomposição dos açucares ocorrendo à geração de gases inodoros, álcoois ou ácidos, (b) a putrefação desenrola-se pela decomposição de grupamentos protéicos em que pode ocorrer a liberação de gases com odor desagradável; e (c) as alterações de aparência que procedem pelo desenvolvimento de microrganismos sobre a superfície do alimento, modificando a sua aparência, conseqüentemente, tornando-o refutável ao consumo. Além de promover essas alterações os microrganismos podem sintetizar toxinas que causam danos a saúde do consumidor. Como também, vírus e vermes podem utilizar os alimentos como vetor podendo afetar a saúde do consumidor.
+
+Normalmente, as alterações supra citadas ocorrem de forma conjunta, isso faz demandar a adoção de técnicas que busquem prevenir e / ou retardar: (i) a decomposição dos alimentos por agentes microbianos e (i) a autodecomposição dos alimentos.
+
+Para tanto a Ciência e Tecnologia de Alimentos disponibiliza procedimentos que compreendem: (a) aos métodos de assepsia que abrangem as formas de obtenção de matérias primas e os procedimentos de higienização dos ambientes agroindustriais, (b) às Boas Práticas de Fabricação - BPF e (c) aos métodos de conservação de alimentos.
+
+Quanto aos métodos de conservação, a seleção do mais apropriado depende dos seguintes fatores: (i) natureza do alimento – liquido, sólido ou pastoso, (i) período de tempo a conservar, (i) custo do processo, e (iv) os agentes de deterioração envolvidos.
+
+Dentre os diversos métodos de conservação são destacados nesse artigo: o uso do calor, o uso do frio e o uso de aditivos.
+
+2. Conservação De Alimentos Pelo Uso Do Calor
+
+O uso de calor na indústria de alimentos visa que por meio da exposição ao calor os agentes como fungos e bactérias sejam destruídos parcialmente ou em quase sua totalidade. Os principias métodos dessa categoria são: pasteurização, branqueamento, apertização, esterilização, secagem e desidratação.
+
+2.1 Pasteurização
+
+A pasteurização é empregada quando: (a) o alimento a ser conservado é susceptível a exposição a altas temperaturas – exemplo leite e sucos; e (b) os agentes microbianos indesejáveis apresentam baixa resistência ao calor. Os agentes indesejáveis podem causar doenças, ou então, prejudicar produção de alimentos, como por exemplo, a fabricação de iogurtes.
+
+Na pasteurização é destruída parte da população microrganismos presentes nos alimentos. Dentre estes microrganismos podem estar os que causam danos aos alimentos e os que podem causar algum tipo de doença aos consumidores. O objetivo primeiro é eliminar os causadores de doenças. Após a aplicação da pasteurização devem ser aplicados outros métodos de conservação, tais como: a refrigeração – exemplo: leite pasteurizado; e a adição de açúcar - exemplo: doces em massa. Isso deve-se ao fato que se um alimento após a pasteurização ficar exposto a temperatura ambiente à população de Os tipos de pasteurização empregados são:
+
+• Pasteurização rápida (HTST - high temperature and short time – alta temperatura em curto espaço de tempo) – como exemplo pode ser citado o beneficiamento de leite. Nesse caso, o produto é submetido à temperatura de 72oC por 15 segundos e em seqüência é refrigerado a temperatura inferior 5oC. Isto é possível pela passagem do liquido por trocadores de calor do pasteurizador (Figura 1) a uma vazão que permita ao leite ser exposto a temperatura 72oC por 15 segundos.
+
+• Pasteurização lenta (LTLT – low temperature and long time – baixa temperatura e longo espaço de tempo) - para o leite um determinado volume é depositado em um recipiente onde permanece à temperatura de 62 oC por 30 minutos. Este tipo de tratamento é recomendado para pequenas unidades industriais de fabricação de queijos e iogurtes. Vide a Figura 2.
+
+Figura 1 – Pasteurizador tipo HTST acoplado a equipamento de registro e controle de temperatura.
+
+Figura 2 – Pasteurizador tipo LTLT acoplado a equipamento de registro e controle de temperatura.
+
+2.2 Branqueamento
+
+Para o caso de frutas e hortaliças o branqueamento é indicado para desnaturar as enzimas dos alimentos que durante o período de armazenagem promovem descoloração e alterações de sabor e aroma. Nesse caso o processo consiste em mergulhar o alimento em água aquecida ou insuflar vapor sobre o mesmo, por um curto espaço de tempo, 2 a 10 minutos. Em seqüência é procedido o imediato resfriamento, geralmente, em água fria.
+
+O branqueamento também é empregado no processo de apertização, produção de enlatados. Nesse caso os objetivos do branqueamento são: (a) remover gases dos tecidos dos alimentos elaborados e acondicionados em latas ou vidros antes de fechar, (b) promover desinfecção externa das embalagens, e (c) pré-aquecer o produto, o que diminui
+
+2.3 Apertização
+
+O processo de apertização foi inventado em 1809 pelo confeiteiro parisiense
+
+Nicolas Appert, que ganhou o premio de 12.0 francos em um concurso proposto pelo imperador Napoleão. A invenção consistia em um método para conservar alimentos por um longo período de tempo,
+
+A descoberta de Appert consistia em acondicionar os produtos elaborados em jarros hermeticamente fechados com rolhas, e então aplicar calor por meio de banho Maria por um determinado período de tempo.
+
+Em 1810, Peter Durand patenteou o processo semelhante, porém empregava latas confeccionadas em chapas metálicas revestidas de estanho. Para lacrar as latas as tampas eram soldas utilizando estanho.
+
+Já em 1813 o exército e marinha britânica utilizavam carnes, sopas e várias combinações de legumes enlatados. Um exemplo da eficácia do método de apertização deu-se pela achado de duas latas deixadas pelo Capitão Edward Parry em uma expedição ao Ártico em 1824. Estas latas foram encontradas em 1911, 87 anos depois, em boas condições e continham, respectivamente, ervilhas e carne de boi.
+
+Um grande impulso ao processo de apertização ocorreu em 1904 com a invenção das latas recravadas pela empresa Sanitary Can Company. Recravação é uma operação que consiste em lacrar as latas por meio mecânico. Para tanto são procedidas dobraduras das extremidades da tampa junto ao corpo das latas, sendo empregado o equipamento denominado recravadeira, Figura 3.
+
+No processo de apertização após a elaboração do alimento o mesmo é acondicionado em latas que são lacradas por meio de recravadeiras. Estas então são encaminhadas as autoclaves para a aplicação do tratamento térmico.
+
+A autoclave, Figura 4, constitui em um recipiente fechado, em que os produtos enlatados ou acondicionados em vidro são submetidos a altas temperaturas sob alta pressão. Nessa condição os produtos podem ser submetidos a temperaturas superiores a 100 oC sem que haja a ebulição da água. O que protege a constituição dos alimentos. O princípio de funcionamento das autoclaves é o mesmo das panelas de pressão domésticas.
+
+Nos produtos autoclavados o objetivo é eliminar as formas vegetativas das bactérias presentes que podem causar danos aos alimentos como aos consumidores. Assim, enquanto a embalagem não for aberta a integridade do alimento é assegurada. Isso porque, muitas das vezes o calor aplicado elimina as formas vegetativas das bactérias mas
+
+Prof. Luís César da Silva - w.agais.com não os seus esporos. E estes quando expostos a condições ambientes fazem surgir à forma vegetativa das bactérias.
+
+Figura 3 – Recravadeira industrial
+
+Figura 4 – Autoclave horizontal de uso industrial
+
+2.4 Esterilização - Tratamento UAT – Ultra Alta Temperatura
+
+O tratamento UAT (Ultra Alta Temperatura) é muito utilizado no processamento de creme de leite, sucos e leite. No caso do leite a temperatura empregada é de 138 oC e o tempo de exposição é de dois segundos. Em seqüência o produto tem sua temperatura reduzida para cerca de 32 oC e é envasado em embalagem longa vida, a qual impossibilita
+
+Prof. Luís César da Silva - w.agais.com trocas do alimento com o meio. Pois, esse tipo de embalagem é confeccionado em multicamadas de filmes de papelão, alumínio, polietileno, poliéster e polipropileno.
+
+2.5 Secagem e desidratação
+
+Secagem e desidratação são processos por meio do quais é reduzido o teor de umidade dos alimentos o que possibilita a conservação, pois é: (a) inviabilizado o desenvolvimento de agentes responsáveis pela degeneração - fungos e bactérias, (b) reduzido à taxa de respiração do alimento, e (c) bloqueado a ocorrência de reações enzimáticas e químicas que propiciam a autodegeneração e transformações.

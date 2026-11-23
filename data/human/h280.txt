@@ -1,0 +1,145 @@
+Este manual é uma versão preliminar e foi desenvolvido com o intuito de proporcionar aos alunos que estão compondo seus Trabalhos de Conclusão de Curso (TCC) as orientações necessárias para a elaboração de uma monografia que atenda às exigências da Faculdade de Tecnologia São Bernardo.
+
+Entendemos as dificuldades enfrentadas para a formatação de um trabalho científico obedecendo às normas técnicas, por isso estamos fornecendo um manual onde os graduandos encontrarão os procedimentos a serem seguidos, explicados detalhadamente, com o auxílio de imagens sempre que necessário. Assim, o aluno sentir-se-á mais seguro durante o processo de escrita do seu trabalho, pois terá em mãos, condensado em um só documento, as principais recomendações da Associação Brasileira de Normas Técnicas (ABNT), por meio de suas Normas Brasileiras (NBRs), referentes às áreas de informação e documentação, mais especificamente a escritos acadêmicos.
+
+A disposição dos conteúdos, exemplos, modelos e demonstrações está feita da forma mais objetiva e progressiva possível, para otimizar a busca empreendida pelo leitor.
+
+Outro objetivo deste manual é propiciar a necessária padronização dos trabalhos acadêmicos da nossa instituição de ensino, facilitando a avaliação dos trabalhos pelos professores, e gerando mais qualidade para o produto final (o TCC), que fará parte do nosso acervo acadêmico.
+
+Esperamos, assim, oferecer substancial auxílio para tornar o processo de redação do TCC mais simples e prazeroso. Autores
+
+Prof. Paulo Roberto Schroeder de Souza (Doutor em Bioengenharia - Responsável pela disciplina “ Projeto de Graduação / Informática em Gestão de Negócios ”).
+
+O trabalho de conclusão de curso é um dos trabalhos acadêmicos exigidos ao aluno concluinte de um curso de graduação, especialização e aperfeiçoamento, dentre outros. No Brasil, esses textos devem estar padronizados, tendo como referência os parâmetros prescritos pela Associação Brasileira de Normas Técnicas (ABNT), que constitui o Fórum Nacional de Normalização, instituindo as Normas Brasileiras (NBRs) para as mais diferentes áreas científicas. De acordo com a NBR 14724:2005 da ABNT, o TCC é um “ documento que representa o resultado de estudo, devendo expressar conhecimento do assunto escolhido, que deve ser obrigatoriamente emanado da disciplina, módulo, estudo independente, curso,
+
+Em outras palavras, espera-se que o aluno produza uma monografia, ou seja, um escrito completo sobre um tema específico, de seu domínio, sob a orientação de um professor-orientador. O TCC é uma monografia que se diferencia da dissertação e da tese, em função do menor aprofundamento do tema investigado, sendo exigência própria dos cursos de graduação, enquanto a dissertação e a tese são, respectivamente, exigências do mestrado e doutorado.
+
+1.1 ESTRUTURA DE UMA MONOGRAFIA
+
+A estruturação aqui descrita se refere a elementos obrigatórios e opcionais que compõem o trabalho acadêmico monográfico.
+
+Tamanho 12 Parágrafo de 1,5 entre as linhas Para cada fim de Parágrafo 1,5 Alinhamento justificado Tamanho do papel A4 Recuo da primeira linha (parágrafo): 1,25 cm. Entre parágrafos: 1,5 entre as linhas
+
+aparecer a numeração (1, 2, 3, 4, 5,
+
+). A primeira página numerada é a da
+
+A partir da folha de rosto, deve-se iniciar a contagem das páginas, mas sem Introdução, que receberá o algarismo arábico correspondente à sua posição (se houve três páginas anteriores, a Introdução receberá o número 4, por exemplo).
+
+O número da página deverá estar no canto superior direito, com uma distância de 2cm do cabeçalho, em fonte Arial tamanho 12.
+
+1.2.7 Notas de Rodapé
+
+As notas de rodapé devem ser utilizadas para citações ou termos utilizados no texto que ainda não tenham sido explicados anteriormente. Devem ser numeradas sequencialmente, com tamanho 10 de fonte. Devem ser colocadas na mesma página do elemento a que se referem e não ao final do trabalho.
+
+1.2.8 Figuras e Tabelas
+
+As figuras e as tabelas são elementos que enriquecem o trabalho monográfico, ilustrando as informações do texto. As tabelas são resultantes do tratamento dos dados, exibindo porcentagens ou frequências, ou então reunindo informações condensadas (nesse caso, também chamadas Quadros). Chamam-se figuras os elementos não-verbais, como gráficos, fotos, desenhos. Os gráficos são
+
+MANUAL DE NORMAS TÉCNICAS PARA TCC DA FATEC SÃO BERNARDO - 9 figuras feitas a partir das tabelas (em forma de pizza, de barras etc). As figuras ilustrativas, como fotos e desenhos, também contribuem para a visualização das informações do texto.
+
+Esses elementos, embora não obrigatórios, são componentes usuais do texto acadêmico-científico; entretanto, não se deve abusar do seu uso, isto é, utilizar muitas figuras e pouco texto. Quando as figuras não foram feitas pelo próprio autor do trabalho, é necessário citar a fonte e depois colocar os dados completos (autor, obra, data etc) nas referências bibliográficas ao final da monografia.
+
+1.3 QUANTO A DISPOSIÇÃO E SEQUÊNCIA DOS NÍVEIS: NUMÉRICA, ALFABÉTICA OU AL FNUMÉRICA
+
+Os vários níveis do texto (divisões, subdivisões) podem ser indicados através de sequências numéricas (1, 1.1, 1.1.1, 1.2), alfabéticas (a, b, c) ou alfanuméricas (mistura de números e de letras).
+
+numeradas sequencialmente (1.2, 1.3, 1.4
+
+, referentes ao capítulo 1; ou 2.1, 2.2
+
+As tabelas e figuras devem obedecer ao mesmo padrão de numeração. No exemplo anterior (Tabela 1.1 – Tabela 2x2, Contingência ou Confusão), a numeração deve ser entendida como “ capítulo 1, tabela 1 ”; as outras deverão ser etc, referentes ao capítulo 2, e assim por diante).
+
+1.4 QUANTO ÀS CITAÇÕES
+
+Segundo Reis et al. (2006), citação é a menção no texto de informações ou pontos de vista de outros pesquisadores, o que dá ênfase aos aspectos abordados e contribui para a credibilidade do trabalho (é o chamado “ argumento de autoridade ”). Detalhes sobre a atuação do cientista como citador são apresentados na relação elaborada por Matos:
+
+1. Cite com um propósito bem claro, definido, relevante. Faça uma citação para relacionar um pensamento alheio, relevante a suas próprias idéias. Cite para transmitir uma idéia memorável ou notável, por seu alcance.
+
+Figura
+
+Centralizada
+
+Texto da tabela – Fonte
+
+Arial 12 Título - Arial 10
+
+MANUAL DE NORMAS TÉCNICAS PARA TCC DA FATEC SÃO BERNARDO - 1
+
+Recorra a uma citação quando tiver que documentar assertivas de especialistas, em pesquisa bibliográfica, por exemplo.
+
+2. Seja parcimonioso (como cientista) e breve como citador. Você abusa de citações? Verifique a proporção de citações (quer ipsis verbis, quer parafraseadas) em seus escritos. Não cite demais: a formulação do texto deve ser sua e não de outros pensadores.
+
+3. Atribua às suas citações um valor razoável. Lembre-se de que uma citação é primordialmente uma ilustração e não uma evidência ou prova [...]
+
+4. Faça citações integradas. Se você optar por citar, integre, sempre que possível, a citação em seu próprio texto. Produza uma fusão ideativa, como se as idéias do Autor e as suas objetivassem o mesmo ‘ efeito ’ [...]
+
+5. Cite diretamente da fonte, quando tal procedimento der mais força à sua argumentação do que a estratégia da paráfrase (dizer em suas próprias palavras). Compete a você decidir quando citar o autor, transcrevendo as palavras fielmente, ou parafrasear, isto é, traduzir a idéia alheia [...]
+
+6. Como afirma Garcia (op. cit.), cite com exatidão. Seja fiel ao original. Vá diretamente à fonte; não recorra a. citações ‘ indiretas ", isto é, evite citar a partir de fontes que não sejam as próprias obras citadas (que é a chamada citação apud).
+
+7. Traduza as citações em língua estrangeira, para facilitar o ‘ processamento ’ de seus leitores Esse princípio é fácil de formular, mas difícil de pôr em prática: exige do tradutor uma competência específica - a arte-ciência tradutória - que pode, entretanto, ser resumida em outro princípio: ao traduzir de urna língua estrangeira para sua língua materna, aplique a estratégia do equivalente mais espontâneo ou natural naquele contexto [...].
+
+8. Identifique sempre o(s) autor(es) citado(s) ou mencionado(s).
+
+MANUAL DE NORMAS TÉCNICAS PARA TCC DA FATEC SÃO BERNARDO - 12
+
+Este princípio, aparentemente óbvio, às vezes não é observado por inexperientes autores de monografias [...]
+
+9. Estude a ‘ estilística ’ da arte-técnica do citar em obras de sua área de especialização. A observação sistemática dos padrões de citar de colegas pode trazer muitos benefícios ao aprimoramento de sua condição de citador [...] (MATOS, 1985, p. 2042-43 apud REIS, 2006).
+
+quando incluídas na sentença, as entradas (pelo sobrenome do autor, pela instituição responsável ou título) – devem ser em letras minúsculas, a primeira obviamente em maiúscula:
+
+quando incluídas entre parênteses, as entradas devem ser em letras maiúsculas:
+
+supressões, interpolações e destaques do citador no interior do texto citado devem ser indicados por reticências dentro de colchetes ou parêntesis, seja no início, no meio ou no fim do parágrafo e / ou frase, conforme exemplo:
+
+1.4.1 Citação Direta
+
+É a transcrição fiel (ipsis litteris) de palavras ou trechos de um autor, respeitando-se-lhe rigorosamente a redação, grafia e pontuação. Nas citações diretas é obrigatório se indicar no texto ano da publicação e a página do texto citado. O texto citado diretamente deve vir em itálico.
+
+Da Costa (1972, p. 7) descreve “ A literatura
+
+No caso da caracterização de terrenos [...]. (SOUZA, 2008, p. 47)
+
+MANUAL DE NORMAS TÉCNICAS PARA TCC DA FATEC SÃO BERNARDO - 13 a) reprodução de um texto de até três linhas: deve ser incorporada ao parágrafo entre aspas duplas, mesmo que compreenda mais de um parágrafo:
+
+Se a citação já apresentar palavras entre aspas, estas devem ser transformadas em apóstrofos ou aspas simples. (‘... ’):
+
+b) reprodução de um texto com mais de três linhas: as citações diretas devem ser destacadas com recuo de 4 cm da margem esquerda, com a fonte em tamanho menor que a 10 usada no texto e sem as aspas, com espaço simples entre linhas e itálico.
+
+1.4.2 Citação Indireta
+
+É a transcrição não-literal das palavras de um autor, em que se reproduz fielmente as ideias do documento original, mas com a redação própria do citador. Dispensa o uso de aspas duplas e itálico, e não há obrigatoriedade de indicar no texto a página.
+
+“ As citações são elementos retirados dos documentos pesquisados durante a leitura da documentação e que se revelaram úteis [...] ” (SIMPSON, 2000, p.127).
+
+Segundo Da Silva Filho (1990, p.27): ” [..] por meio da mesma ‘ arte de conversação ’ que abrange tão extensa e significativa parte de nossa existência cotidiana [..] ”.
+
+A Especificidade e a Sensibilidade:
+
+Não provém informação sobre os Falsos Positivos e os Falsos Negativos. São independentes da prevalência da doença (proporção de indivíduos doentes ou probabilidade de estar doente, independentemente do resultado do teste - probabilidade pré-teste) e esta é considerada a sua maior vantagem (CORREIA SILVA, 2004, p.34).
+
+Assim foi comentado sobre o impasse nas reuniões com pesquisadores.
+
+Segundo Bueno (1999), citações são elementos extraídos do material consultado que denotam sua devida importância.
+
+MANUAL DE NORMAS TÉCNICAS PARA TCC DA FATEC SÃO BERNARDO - 14
+
+1.4.3 Indicação de Autoria no Texto
+
+A forma adotada para indicarmos a autoria das citações deve ser sempre a mesma, seguida ao longo de todo o texto.
+
+Coloca-se o sobrenome do autor, seguido de data. Se a referência vier entre parênteses, deverá ser toda escrita em letras maiúsculas.
+
+Colocam-se os sobrenomes dos dois autores, seguidos da data.
+
+1.4.3.3 Três Autores Colocam-se os sobrenomes dos três autores, seguidos da data.
+
+1.4.3.4 Mais de Três Autores
+
+Coloca-se o sobrenome do primeiro autor, seguido da expressão latina em itálico et al. (abreviação de et alii, que significa entre outros).
+
+1.4.3.5 Diversos Trabalhos do mesmo Autor e mesma Data
+
+Acrescentar letras minúsculas após a data, sem espacejamento, tanto no texto citado quanto nas referências bibliográficas finais (quando houver mais de uma publicação do mesmo autor no mesmo ano)

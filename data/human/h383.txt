@@ -1,0 +1,209 @@
+Estudo dos fatores e das condições que influenciam a freqüência e a distribuição de saúde, doença e morte em grupos de indivíduos.
+
+Descrição da distribuição no espaço e no tempo de situações patológicas e suas modificações em uma população;
+
+Análise dos fatores, e suas inter-relações, que ameaçam ou condicionam direta ou indiretamente a saúde e o desempenho;
+
+Indicações das bases para tomadas de decisão e intervenções para minimizar os riscos para a saúde e restabelecer a saúde e o desempenho (OMS, 1990)
+
+EPIDEMIOLOGIA
+
+Procedimento lógico e método de investigação e de trabalho aplicável às ciências sanitárias para descrever eventos, explicar-lhes as causas e projetar, atuar e avaliar as intervenções.
+
+OBJETIVOS DA EPIDEMIOLOGIA
+
+a)Determinação da origem de doenças de causas conhecidas
+
+b)Estudo e controle de doenças que têm causa desconhecida ou nãoclaramente definida
+
+c)Aquisição de conhecimento sobre a ecologia e história natural das doenças
+
+d)Avaliação dos efeitos sócio-econômicos das doenças e análise do custo-benefício das diversas estratégias de controle
+
+e)Proposição e aperfeiçoamento de planos de vigilância
+
+DIFERENÇAS FUNDAMENTAIS
+
+METODOLOGIA EPIDEMIOLÓGICA
+
+1)Diagnóstico de situação
+
+2)Tratamento e medidas de prevenção
+
+Etapas do processo
+
+a)
+
+Epidemiologia Descritiva – colheita e descrição de dados ou informações relativos à natureza dos eventos epidemiológicos ou características de ocorrência da doença em populações. (associação entre a doença e fatoresindividuais ou ambientais – caracterizara distribuição da ocorrência da doença no espaço, no tempo, ou segundo fatores sócio-econômico-culturais.)
+
+Estudos Longitudinais: Observação de um grupo de indivíduos através do tempo, como objetivo de estabelecer possíveis associações entre a exposição a um dado determinante e a freqüência de ocorrência da doença correspondente.
+
+Estudos Longitudinais podem ser divididos em:
+
+Prospectivos – Indivíduos agrupados segundo um dado critério cujo atributo se pretende investigar e mantidos em observação por um determinado período de tempo.
+
+• Coorte:
+
+a seleção dos indivíduos é feita com base na condição ou não de exposição
+
+Retrospectivos
+
+• Caso-controle:
+
+a seleção dos indivíduos é feita com base no estado de doença / infecção (casos) e não doença / infecção (controles)
+
+Modelos de estudos epidemiológicos
+
+COORTE
+
+CASO-CONTROLE
+
+Principais características dos estudos de coorte e caso-controle
+
+Principais critérios para escolher o tipo de estudo epidemiológico
+
+Estudos Transversais: Também chamados estudos seccionais ou de prevalência – são aqueles realizados em um período limitado de tempo, sem levar em conta os acontecimentos passados ou futuros com objetivos de avaliar a situação existente relativa a ocorrência de uma ou mais doenças.
+
+Indivíduos agrupados sem levar em conta exposição nem o estado doença / infecção.
+
+Fatores a considerar para verificar a hipótese de uma relação causal entre fator e doença
+
+ØSeqüência temporal
+
+ØEfeito dose / resposta
+
+ØRepetibilidade
+
+ØForça da associação
+
+ØPlausibilidade biológica
+
+METODOLOGIA EPIDEMIOLÓGICA
+
+METODOLOGIA EPIDEMIOLÓGICA
+
+HISTÓRIA NATURAL DA DOENÇA
+
+De acordo com LEAVEL e CLARK (1976)
+
+História natural da doença é o modelo descritivo elaborado através das informações capazes de explicar como e por que determinados eventos acontecem e participam do processo de doença.
+
+TRÍADE EPIDEMIOLÓGICA
+
+AGENTE: Todas as substâncias, elementos ou forças, animadas ou inanimadas, cuja presença ou ausência pode, mediante contato efetivo com um hospedeiro suscetível, constituir estímulo para iniciar ou perpetuar um processo doença.
+
+HOSPEDEIRO: organismos passíveis de abrigar ou sofrer influências dos fatores causais capazes de provocar agravos à sua saúde
+
+INCIDÊNCIA – A incidência expressa a freqüência de casos novos de uma enfermidade em um determinado espaço de tempo, dando a idéia dinâmica do desenvolvimento do fenômeno. (Nº de casos novos (iniciados) num período / população expostos ao risco) x 10.000
+
+PREVALÊNCIA – Expressa a freqüência de casos (novos e antigos) de uma enfermidade em um momento determinado = (Nº de casos existentes (novos e antigos) / população exposta ao risco) x 10.000
+
+Fases da Historia Natural da Doença
+
+PERÍODO-PRÉ-PATOGÊNICO - É o período em que ocorre a interação preliminar entre agentes potenciais, hospedeiros e fatores ambientes no processo da doença.
+
+PERÍODO DE INCUBAÇÃO - Período durante o qual ocorre a instalação, e eventual multiplicação dos agentes etiológicos no hospedeiro, sem que seja verificada sintomatologia da doença (doenças transmissíveis).
+
+PERÍODO DE EXPOSIÇÃO OU CARÊNCIA – doenças não transmissíveis.
+
+PERÍODO PATOGÊNICO – Processo resultante da reação desencadeada no organismo do hospedeiro em conseqüência ao estabelecimento do estímulo-doença.
+
+Podemos sugerir que ocorra dois tios de relacionamento:
+
+Relacionamento Harmônico: evolução inaparente ou subclínica
+
+Relacionamento Desarmônico: incompatibilidade entre o hospedeiro e o parasita – forma aparente da doença
+
+A evolução da doença pode ser:
+
+Convalescença: recuperação total ou parcial do hospedeiro.
+
+Cronicidade: quase sempre prejudicial ao hospedeiro.
+
+Morte
+
+REPRESENTAÇÃO ESQUEMÁTICA DAS FASES OU PERÍODOS DA HISTÓRIA NATURAL DA DOENÇA (HND)
+
+CONCEITO ECOLÓGICO DE DOENÇA
+
+Alguns fatores ambientais básicos podem influenciar no processo doença tanto em indivíduos como em populações.
+
+Para cada espécie animal ou vegetal há um elenco de fatores essenciais a sua sobrevivência na natureza, com níveis de exigências que variam desde o ideal até os limiares extremos, mínimo e máximo, aquém e além dos quais ela não poderá sobreviver.
+
+MULTIDÃO: Grupamento ocasiona de animais que ocorre em razão de um atrativo momentâneo, dispersando-se o grupo tão logo a fonte de atração desapareça. Ex: nuvem de insetos ao redor de lâmpada acesa na escuridão.
+
+BIOCINESE: Relação de caráter permanente estabelecida entre os membros de uma comunidade, onde os indivíduos interagem entre si, tendo cada população o seu papel no cenário onde vive.
+
+UNIDADE ECOLÓGICA: Sistema dinâmico que inclui a biocinese e o respectivo habitat.
+
+NICHO ECOLÓGICO: Papel o função que cada espécie desempenha neste contexto.
+
+ECOSSISTEMA:Conjunto de todas as unidades ecológicas limitadas a um determinado ambiente
+
+BIOSFERA: Conjunto de todos os ecossistemas da terra.
+
+PERFIL DE UM ECOSSISTEMA
+
+O ecossistema contempla três componentesfundamentais:
+
+COMPONENTE FÍSICO QUÍMICO: o solo e elementos químicos – fonte básica de nutrientes, a água e os fatores climáticos.
+
+TIPOS DE PAISAGEM
+
+ØPAISAGEM AQUÁTICA OU HÍDRICA
+
+Representa ¾ da superfície do globo (mares, rios oceanos, lagos e pântanos)
+
+ØPAISAGEM CONTINENTAL
+
+Paisagem urbana, vegetal, desértica e geleira
+
+EPIDEMIOLOGIA PAISAGÍSTICA
+
+A distribuição espacial dos animais está estreitamente associada às condições de abrigo e alimentação oferecidas pela paisagem da região seja ela natural ou artificial, resguardadas as condições essenciais do espectro de tolerância ecológica.
+
+CADEIA ALIMENTAR
+
+OMNÍVOROS E PARASITAS – se alimentam de todos os elos da cadeia alimentar. São consideradoshíper-predadores
+
+DUBOS(1966) - “ a experiência mostra que cada região geográfica, cada tipo de sociedade ou cada grupo econômico se caracteriza por seu próprio grupo de doenças e tem especiais necessidade médicas ”.
+
+CAUSALIDADE
+
+Postulados de Robert Koch, 1890
+
+ØO agente da doença está presente em todos os casos da doença.
+
+ØO agente nunca está presente em outras doenças como não patógeno.
+
+ØO agente pode ser isolado em cultura pura e, se inoculado em um hospedeiro sadio, provoca inevitavelmente a mesma doença.
+
+Postulados de Evans, 1976consistentes com conceitos modernos de causalidade
+
+a)A proporção de indivíduos com a doença deve ser significantemente maior no grupo dos expostos à suposta causa que no grupo não exposto, mantido como controle
+
+b)Quando todos os demais fatores de risco forem mantidos constantes, a exposição à suposta causa deve estar presente, mais freqüentemente, naqueles indivíduos afetados pela doença que nos demais não afetados
+
+c)Em estudos prospectivos, o número de novos casos da doença deve ser significantemente maiornaqueles indivíduos expostos à suposta causaque nos outros não expostos.
+
+d)Após a exposição à suposta causa, a distribuição temporal da doença deve oferecer um perfil da curva normal em consonância com o seu período de incubação.
+
+e)Um espectro de flutuações da respostado hospedeiro, oscilando desde os quadros suave aos mais severos, deve suceder a exposição á suposta causa, assegurado o gradiente de lógica biológica.
+
+f)Uma resposta mensurável do hospedeiro (anticorpos, células cancerosas, etc.) deve aparecer regularmente após a exposição à suposta causa, em indivíduos que não apresentavam tal resposta antes da exposição e, naqueles já reagentes na ocasião da exposição, tal reação deve ser aumentada. Esse perfil de resposta não deve ocorrer em indivíduos não expostos à aludida causa.
+
+g)A reprodução experimental da doença deve ocorrer com maior freqüência em indivíduos apropriadamente expostos à suposta causa que naqueles a ela não expostos (controles). Essa exposição pode ser deliberada, em voluntários, induzida experimentalmente, em laboratório ou demonstrada em observações controladas de exposição natural.
+
+h)A eliminação (por exemplo a remoção de um agente infeccioso específico) ou a modificação (decorrente da alteração da dieta deficiente), da suposta causa deve reduzir a freqüência de ocorrência da doença.
+
+i)A prevenção ou modificação da resposta do hospedeiro (por exemplo a imunização desse ou o emprego do fator específico de transferência linfocitária) deve reduzir ou eliminar a doença que ocorre normalmente como conseqüência da exposição à suposta causa.
+
+j)Todas as relações e associações devem ser biológica e epidemiológicamente confiáveis
+
+características principais:
+
+requerem significância estatística para hipotético fator causal e a doença.
+
+envolvem comparação entre grupos de indivíduos e não entre indivíduos.
+
+exigem plausibilidade biológica e epidemiológica para inter-relações e associações (Associação estatística não estabelece relação causal, há necessidade de se identificar a cadeia de eventos que levam da causa ao efeito).

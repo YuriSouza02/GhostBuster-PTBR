@@ -1,0 +1,1 @@
+Disserte sobre os benefícios da operação paralela de geradores síncronos em usinas hidrelétricas, comparando a utilização de múltiplas unidades menores com a de um único gerador de grande porte.

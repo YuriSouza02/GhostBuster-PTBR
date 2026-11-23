@@ -33,7 +33,7 @@ def extrair_documentos(
     pasta_saida=None,
     minimo_palavras=1000,
     maximo_palavras=2000,
-    limite_documentos=3,
+    limite_documentos=1000,
 ):
     """
     O que faz: Extrai documentos de um arquivo BRWAC (.vert), aplica filtros de qualidade e salva textos humanos na pasta de saída.

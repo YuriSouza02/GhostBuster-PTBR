@@ -1,0 +1,75 @@
+sexta-feira, 4 de dezembro de 2015
+
+photoshop - Dica rápida: a mágica da mistura do Photoshop
+
+O que você estará criando A opacidade ou transparência de uma camada é geralmente visto como uma espécie de gradiente-a camada pode ser totalmente opaco, totalmente transparente, ou algures no meio. Mas você sabia que você pode controlar a opacidade de partes específicas de uma camada sem selecioná-los manualmente? Pode não parecer muito útil no início, mas basta pensar sobre misturando texturas da foto! Interessado?
+
+O que é Mistura Se Blending?
+
+Para apresentar misturando precisamos de dois elementos: uma camada superior e camada inferior (s). Vamos dizer que nós temos essa esfera roxo (camada inferior): E nós queremos misturá-la com esse gradiente (camada superior): Se nós, clique duas vezes a camada superior temos uma janela com uma variedade de opções. É comumente usado para definir estilos para a camada, eo Blending Options, o modo de exibição padrão, é geralmente ignorado. Mas se você olhar para a Mistura Se a seção, você verá duas barras pretas e brancas. Uma vez que você começa a conhecê-los, eles vão fazer mágica para você! Baixe o apego ao seguir as minhas ações. Desta forma, você vai se lembrar-lo melhor! Cada um dos controles deslizantes tem dois marcadores: preto (esquerda) e branco (direita). Tudo à esquerda do marcador preto é transparente; por isso é tudo sobre o direito de marcador branco.
+
+Os tons nesta seção são transparentes, porque eles estão no lado esquerdo do marcador preto.
+
+Os tons apresentados nesta secção foram opaco, porque eles são nem do lado esquerdo do marcador preto, nem à direita do marcador branco.
+
+Os tons nesta seção são transparentes, porque eles estão no direito de marcador branco.
+
+Contanto que os marcadores de permanecer sobre as suas extremidades da barra, que não têm qualquer efeito. Você precisa movê-los para fazê-los funcionar. Vamos ver o que eles são para!
+
+O Slider Este Camada
+
+O primeiro controle deslizante é rotulado " Este Layer ". Pegue o marcador preto, arraste-o para a direita, e ver o que acontece com os tons apresentados à esquerda. Assim como temos descrito, quando você expandir a área à esquerda do marcador preto, os tons a área contém tornam-se transparentes na camada. O mesmo acontece quando você arrasta o marcador em branco. Porque você pode mover ambos os marcadores individualmente, numa situação confusa pode ocorrer:
+
+Marcador Branca diz que esta área é opaco.
+
+Marcador Branca diz que esta área é transparente.
+
+Marcador preto diz que esta área é transparente.
+
+Marcador preto diz que esta área é opaco.
+
+Como resultado, o marcador branco invadindo a área transparente do marcador preto traz o seu " opaco esquerda, direita transparente " com ele. Pode parecer complicado no início, mas você precisa se ​ ​ lembrar apenas uma regra: quando os marcadores de trocar de lugar, eles trabalham apenas o contrário.
+
+Dividir o marcador
+
+Eu já lhe disse que cada barra tem dois marcadores, mas não é completamente verdade. Cada um dos marcadores pode ser dividido em dois. Basta arrastar o marcador ao segurar Alt. Desta forma, você pode fazer a mudança de opacidade mais gradual e não tão aparente.
+
+O Slider camada subjacente
+
+O outro controle deslizante funciona de uma forma ainda mais frio. As máscaras sobre isso não tem nada a ver com a camada estamos trabalhando on-é sobre as máscaras da camada inferior (s). A regra geral não muda em tudo, mas desta vez é melhor palavra-lo como este:
+
+A área da camada encontra-se sobre as sombras do lado esquerdo do marcador preto é transparente.
+
+A área da camada encontra-se sobre as sombras do lado direito do marcador branco é transparente.
+
+Você também pode dividir qualquer marcador para fazer a mudança gradual.
+
+Altere a opacidade de uma textura
+
+Eu apresentei este mecanismo em um gradiente de tons de cinza, mas não é necessário. Se misturar sliders são grandes, se você quer ajustar uma textura para o objeto. Apenas olhe: Você também pode continuar a utilizar modos de mistura com segurança tratar-se de que " novo opacidade " como algo normal!
+
+Se misturar na Prática
+
+Mas o que podemos fazer com ele? Um monte de coisas legais! Vamos dizer que queremos terminar este pé de dragão. Está quase pronto, é colorido e protegido, mas é um pouco chato. O que podemos fazer para torná-la melhor sem destruir o que temos conseguido até agora?
+
+Passo 1
+
+Se queremos dar todas as sombras um tom azulado na moda, podemos criar uma nova camada, prendê-lo (Control-Alt-G) para a base, e preenchê-lo com o azul. Se você mudar o Blend Mode para Color, vai colorir a base. Mas queremos colorir única as partes escuras! Vamos para Blending Options e arraste o marcador em branco à esquerda. As partes da camada azul que são mais de áreas claras se tornará transparente. Vamos dividir o marcador, segurando Alt para tornar a fronteira menos aparente.
+
+Passo 2
+
+Nós podemos fazer o mesmo com luz! Crie outra camada e preencha com a cor da fonte de luz principal.Mude o Blend Mode para Soft Light e menor a opacidade. Desta vez, arraste o marcador preto para a direita. E suavizar o efeito:
+
+Passo 3
+
+Vamos verificar um outro truque legal. Se nós queremos fazer as escamas brilhantes, podemos adicionar um local de destaque para cada escala individual. Mas há uma maneira mais fácil.Crie uma nova camada e pintar traçados azuladas brilhantes apenas onde a luz mais forte deve bater. Agora faça as peças mais fendas transparente.
+
+Anúncio
+
+Passo 4
+
+Mais um truque. Eu adicionei uma textura para o pé e defina o Blend Mode para Overlay. Infelizmente, este modo faz com que o pé muito mais brilhante sob as partes brilhantes da textura, e mais escuro no lado escuro. Nós podemos remover as partes brancas para se livrar deste efeito. Nós também pode deixar a textura visível apenas na luz (a textura foi a adição de mais escuridão para a nossa sombra, e que não era a nossa intenção). Compare estes dois. Isso renderização final que acabamos de fazer não levou mais do que cinco minutos, mas certamente não se parece com ele! Basta ter em mente que para que isso funcione você precisa ter a iluminação bem definida pela primeira vez. Você não pode esperar o Photoshop para fazer tudo para você!
+
+Bom trabalho!
+
+Esse pequeno truque que você aprendeu apenas irá ajudá-lo em muitas aplicações. Eu também usado extensivamente na minha Harness the Elements série, por isso pode ser mais fácil para você agora! É mais uma ferramenta do que um truque, e eu tenho certeza que você vai encontrar um monte de maneiras de fazer seus trabalhos de arte olhar melhor traduzida em menos tempo graças a ela.

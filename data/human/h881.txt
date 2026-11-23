@@ -1,0 +1,95 @@
+sexta-feira, 6 de junho de 2014
+
+Criar uma ilustração Telefone retro no Adobe Illustrator
+
+Eu gostaria de compartilhar com vocês hoje um rápido tutorial sobre como criar uma ilustração de telefone retro em Adobe Illustrator.Esta é uma amostra do meu novo Tuts + curso,Mastering Esboço Design, em Illustrator.AdobeIllustrator.Esta é uma amostra do meu novo Tuts + claro,
+
+Neste curso, você vai mergulhar na direita e criar uma vida ainda totalmente no Illustrator.Você vai aprender a desenhar tudo para fora com várias ferramentas de desenho, e tornar seus objetos com gradientes em camadas, formas transparentes, e vários modos de mistura.Ao final do curso, você vai saber como a esboçar livremente, desenhar e pintar desenhos completos no Illustrator sem usar quaisquer aplicativos adicionais.
+
+1.Crie o telefone
+
+Passo 1
+
+Comece com um esboço simples, rápida de um objeto.Você pode usar uma fotografia como referência, criou uma natureza morta, ou uma foto de sua preferência.Eu usei a ferramenta Pincel (B)eo padrão caligráfico Escovaem esboçar rapidamente este telefone. Princesa Group (Control-G)em conjunto as suas linhas acariciou e reduzir o grupo de opacidadepara 40%na transparênciado painel.
+
+Passo 2
+
+Usando a Pen Tool (P), eu segui cada seção do telefone.A fim de manter cada plano para separar quando eu crio a arte de linha, eu mudava de cor com freqüência.
+
+Passo 3
+
+Continue localização de cada seção do objeto até que você tenha a coisa toda prolongado.É até você como detalhado você optar por fazer o seu desenho.Ocultar o grupo esboço no Layerspainel.Nós vamos lidar com o cabo do telefone mais tarde.
+
+2.Criando a linha arte
+
+Passo 1
+
+A fim de criar a arte de linha, eu achei mais fácil usar o Shape Tool Builder (Shift-M), a fim de separar sobrepostas partes de objetos de modo que cada forma termina onde começa o seguinte.
+
+Selecione duas formas sobrepostas.
+
+Com a Shape Tool Builderem uso, selecione a parte de interseção das duas formas.
+
+Desmarquea forma de fundo e combinar os dois primeiros em uma única forma.
+
+Repita esta técnica em todo o seu objeto e Grupotudo juntos.
+
+Passo 2
+
+Copy (Control-C)e Cole (Control-V)o grupo de objeto e alterar a cor de preenchimento como nulo e a cor do traço de um roxo escuro, azul ou preto.No cursodo painel, defina os limites e cantos para arredondadoeocurso de pesopara 3pts.Na Transparênciapainel definir o Blend Modepara Overlay. Coleoutro grupo arte de linha e defina oBlend Modepara normal,opacidadepara60%, eoCurso de pesopara0.5pt. Alinheos dois grupos de arte de linha com o grupo principal objeto.
+
+3.Desenhando o cabo telefônico
+
+Passo 1
+
+Usando a ferramenta Lápis (N), defina aespessura do traçadopara10ptse começar a desenhar uma linha em espiral.A fim de manter a linha de ser deformado, eu definir aFidelityparaSuavenaOpções da ferramenta Lápis.Você verá que a linha só pode ser tirado por tanto tempo, assim que você pode editar caminhos selecionados(de novo nas opções da ferramenta) e pegar de onde parou, a fim de ter o fio do telefone ser um caminho completo.
+
+Passo 2
+
+Copiare colaro cabo.Ocultarou definira cópia de lado. Expandiro cabo sob Objetos.Defina a cor de preenchimento para o que quer que seu telefone será (neste caso, um azul). Copiare Colara linha cabo expandida duas vezes e usar as mesmas configurações para a linha de arte do fio que foi usado para o telefone na seção anterior.reexibira acariciou cabo de linha, defina aespessura do traçadopara2-4pts, a cor para algo mais leve do que a sua cor de base cabo e o Blend Mode para Overlay.grupojuntos todos os objetos do cabo e coloque por trás do grupo de telefone.
+
+4.render o telefone
+
+Passo 1
+
+Escolha uma cor para o seu telefone para ser.Eu escolhi um azul pastel, como visto no cabo de telefone na secção anterior.Normalmente, os telefones da princesa vêm em tons pastéis variados.
+
+Passo 2
+
+Comece com sombras: elenco, formulário, Core e áreas de tons médios.Desenhei formas de gradiente com a ferramenta Lápise em camadas-los em cima uns dos outros.O gradiente é roxo escuro, a100% de opacidadepara0% de opacidade.Osmodos de misturapode variar deHard Lightparanormal, opacidade geral de cada forma varia de40% a 100%, e eu alterei os ângulos dos gradientes com a Gradient Tool (G).
+
+Passo 3
+
+No caso de este telefone há três seções principais que serão prestados:. Os aparelhos, a parte superior do corpo (onde o mostrador é), e parte da frente da habitação (de frente para o espectador) Copiee Coleo grupo base do telefone e Uniras formas em cada uma dessas seções no Pathfinderpainel.Você deve ter três peças de telefone.Estes serão usados ​ ​ para fazer máscaras de recorte (Control-7).
+
+Grupoem conjunto o seu gradiente de sombra formas em que trabalhou durante toda a etapa anterior.
+
+Escolhao formato do telefone recém-unidos.Certifique-se que se alinha com o resto da ilustração telefone e está acima do grupo gradiente sombra no Layerspainel. Faça uma máscara de corteou por bater Control-7ou indo para Object &gt; Clipping Mask &gt; Make.
+
+Continue criando sombra e realce gradientes.Para os destaques, eu usei um gradiente radialde amarelo claro (semelhante ao que é usado para o fundo) em 100% a 0% de opacidade.O Blend Modefoi criado para Overlaye eu reduzi a total opacidadede cada forma para 60%na transparência do painel.
+
+Passo 4
+
+Continuar a trabalhar em cada seção do telefone.Pense em como o aparelho está lançando sombras sobre a habitação.
+
+Quando você terminar de renderizar o telefone, Grupotudojuntos e criar sombras no fundo abaixo do telefone.Neste caso, ele vai ser carpete, por isso não destacar (para uma mesa ou no chão brilhante) será necessário.
+
+Algumas das sombras são grandes formas desenhadas com a Ellipse Tool (L)com um gradiente radialversão dos gradientes de sombra utilizados anteriormente.Três deles estão em camadas abaixo do grupo de telefone que mantém algumas das sombras e trevas, e outros difusa.Quando terminar, Grupojuntos todas as suas camadas de sombra.
+
+5.Fundo e retoques finais
+
+Use a ferramenta Retângulo (M)para desenhar dois grandes retângulos para criar seu fundo.O piso foi criado a partir de três camadas distintas: uma de cor cinza plana, uma camada de gradiente usando o mesmo gradiente de sombra no início deste tutorial, e uma camada de cinza adicional com o papel Nota efeito aplicado no Aspectopainel com as definições visto abaixo.O papel Notacamada é, finalmente, definir a multiplicar, e todos os três são agrupadosjuntos.
+
+Passo 2
+
+Para as bolinhas no fundo, desenhe quatro pequenos círculos com a ferramenta Elipse, fazendo com que cada um de uma cor diferente. Copiee coletodos os quatro, então você tem duas linhas escalonadas de círculos. Selecionetodos os oito círculos e criar um novo padrão no Padrão Opçõesdo painel.Use-o para uma camada acima do fundo amarelo e configurá-lo para multiplicar.
+
+Anúncio
+
+Passo 3
+
+Finalmente, vamos adicionar alguns brilhos como um toque final.Desenhe um pequeno círculo branco com a ferramenta Elipsee aplicar o efeito em Effects &gt; Distort &amp; Transform &gt; Pucker &amp; Bloat.Defina o Puckerpercentual, para 103e Expandira forma em objeto. Ou Copiee Coleo brilho em torno de sua composição, ou criar um pincel de dispersão.Vá para o Brushespainel, selecionar New Brushe escolher Scatter escova.Escolha uma das opções abaixo para a criação de seu pincel, bateu OK, e use a ferramenta Pincelpara espalhar brilha em torno de sua figura.
+
+Grande trabalho, você está feito!
+
+Agora que você terminou este teaser tutorial, confira o curso completo,Mastering Esboço Design, em Illustrator.Nele você vai esboçar sua composição com uma série de miniaturas, utilizam perspectiva de 2 pontos, a fim de criar um 80 inspirou a vida continua, criar arte linha perfeita, render cada objeto, e criar um divertimento fundo modelado para trazê-lo todos juntos.

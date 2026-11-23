@@ -1,0 +1,1 @@
+Explique como obter a equação de estado de um paramagneto uniaxial a partir da sua função de partição, detalhando o cálculo por microestados e macroestados e a relação entre o calor específico e o espectro de energia do sistema.

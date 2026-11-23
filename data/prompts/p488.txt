@@ -1,0 +1,1 @@
+Descreva as diferentes formas que o ponteiro do mouse assume no Excel 2000 e explique como cada uma indica a ação que será executada.

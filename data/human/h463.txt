@@ -1,0 +1,379 @@
+Universidade Federal de Santa Catarina como parte dos requisitos para a obtenção do grau de Mestre em Engenharia Elétrica.
+
+DOUGLAS PEREIRA DA SILVA Florianópolis, Março de 2003.
+
+Douglas Pereira da Silva
+
+‘ Esta Dissertação foi julgada adequada para obtenção do Título de Mestre em Engenharia Elétrica, Área de Concentração em Eletrônica de Potência e Acionamento Elétrico e aprovada em sua forma final pelo Programa de Pós-Graduação em Engenharia Elétrica da Universidade Federal de Santa Catarina. ’
+
+Prof. Denizar Cruz Martins, Dr.
+
+Orientador _
+
+Prof. Edson Roberto de Pieri, Dr. Coordenador do Programa de Pós-Graduação em Engenharia Elétrica
+
+Banca Examinadora:
+
+_ Prof. Enio Valmor Kassick, Dr.
+
+_ Prof. Hans Helmut Zürn, PhD
+
+_ Prof. João Carlos dos Santos Fagundes, Dr.
+
+iv
+
+Aos meus pais, Nair e Nelson
+
+Ao Prof. Denizar Cruz Martins, pela orientação e oportunidade do trabalho. Aos membros da banca, Prof. Fagundes, Prof. Kassick e Prof. Hans, pela atenta leitura e valiosas contribuições.
+
+A todos os professores do INEP, por seus ensinamentos, por contribuírem para minha formação em Eletrônica de Potência e pela solícita ajuda nos momentos difíceis.
+
+A todos os amigos do INEP que sempre estiveram ao meu lado nos bons e maus momentos e que também muito contribuíram para este trabalho. Prefiro não citar nomes aqui para não cometer a injustiça de deixar alguém de fora.
+
+Aos funcionários técnico-administrativos que, com sua cordialidade e competência, viabilizaram a execução deste trabalho, em especial à Dulcemar, Rafaell e Coelho.
+
+Ao André Andrade e Jean Farley pela substancial ajuda na reta final. À Luciana por seu amor, compreensão e apoio. Aos meus pais, Nair e Nelson, que com seu suporte propiciaram-me a tranqüilidade necessária para dedicação única e exclusiva aos estudos, e que sem os quais nada disso teria sido realizado.
+
+vi
+
+Resumo da Dissertação apresentada à UFSC como parte dos requisitos necessários para a obtenção do grau de Mestre em Engenharia Elétrica.
+
+Março de 2003
+
+Orientador: Prof. Denizar Cruz Martins, Dr. Área de Concentração: Eletrônica de Potência e Acionamento Elétrico Palavras-chave: Sistema fotovoltaico isolado, rastreamento do ponto de máxima potência, alimentação de refrigeradores, energia solar, fontes não-convencionais de energia. Número de Páginas: 225.
+
+O presente trabalho apresenta o estudo, projeto e implementação prática de um sistema isolado de processamento de energia solar fotovoltaica, operando na máxima transferência de potência, de forma a se maximizar a eficiência de conversão desta forma de energia, aplicado na alimentação de refrigeradores comerciais. A operação no ponto de máxima transferência de potência é implementada analógica e digitalmente, sendo os resultados comparativos apresentados. Por se tratar de um sistema isolado, há necessidade de armazenamento do excedente da energia processada. Dessa forma, o sistema compreende a utilização de um banco de baterias. A alimentação do refrigerador é feita a partir do barramento do banco de baterias e de dois outros estágios: um estágio elevador, regulador da carga e responsável pelas dinâmicas do refrigerador, e um estágio inversor com modulação PWM senoidal a três níveis, para acionamento com tensão senoidal de baixíssima distorção harmônica.
+
+vii
+
+Abstract of Dissertation presented to UFSC as a partial fulfillment of the requirements for the degree of Master in Electrical Engineering.
+
+2.4 Metodologia de projeto do conversor Buck com filtro de entrada para 2.5.1 Controle da tensão de entrada de um conversor C-C com referência fixa...................................................................................................................... 31 ix
+
+periódica da tensão de circuito aberto do painel
+
+32
+
+tensão
+
+3
+
+auto-adaptivo e autoperturbado
+
+3
+
+2.6 Análise das estratégias de operação no MPP adotadas
+
+36
+
+2.6.1 Controle analógico da tensão de entrada com referência fixa
+
+36
+
+2.6.1.1 Circuito de controle e comando
+
+37
+
+2.6.1.2 Estudo por simulação
+
+38
+
+2.6.2 Controle digital da potência de entrada a partir de sua derivada
+
+40
+
+2.6.2.1 Algoritmo de controle
+
+41
+
+2.6.2.2 Im plementação com microcontrolador
+
+43
+
+2.7 Conclusão
+
+47
+
+CAPÍTULO 3
+
+4 8
+
+2.5.2 Controle da tensão de entrada de um conversor C-C com amostragem 2.5.3 Controle da potência de entrada a partir de sua derivada em função da 2.5.4 Controle da tensão de entrada de um conversor C-C através de algoritmo
+
+EM REFRIGERAÇÃO
+
+48
+
+3.1 Introdução
+
+48
+
+3.2 Característica da carga
+
+48
+
+3.2.1 Modelo do compressor para tensão nominal
+
+49
+
+3.2.1.1 Ensaio: Tensão nominal de 220 V, sem capacitor de partida
+
+49
+
+3.2.1.2 Ensaio: Tensão nominal de 220 V, com capacitor de partida
+
+52
+
+3.2.2 Modelo do compressor para subtensão
+
+53
+
+3.2.2.1 Ensaio: Subtensão de 130 V, sem capacitor de partida
+
+54
+
+3.2.2.2 Ensaio: Subtensão de 130 V com capacitor de partida
+
+54
+
+3.3 Definição da topologia do estágio de potência
+
+57
+
+3.3.1 Topologias para estágio de potência único entre baterias e refrigerador
+
+57
+
+senoidal isolado
+
+57
+
+58
+
+3.3.1.3 Inversor alimentado em corrente “ avançado ”
+
+59
+
+3.3.2 Topologias para dois estágios de potência entre baterias e refrigerador
+
+61
+
+3.3.2.1 Conversor Flyback de 350 W em Modo de Condução Contínua
+
+62
+
+3.3.2.2 Conversor Push-Pull de 350 W em Modo de Condução Contínua
+
+68
+
+3.3.2.3 Conversor Push-Pull com saída em ponte completa
+
+75
+
+3.3.2.4 Análise comparativa dos conversores C-C analisados
+
+76
+
+3.3.2.5 Inversor Full-Bridge PWM senoidal
+
+7
+
+3.4 Sistema proposto
+
+80
+
+3.5 Princípio de funcionamento do segundo e terceiro estágios
+
+81
+
+3.5.1 Etapas de operação do conversor Push-Pull
+
+81
+
+3.5.2 Formas de onda do conversor Push-Pull
+
+82
+
+alimentando carga RL
+
+84
+
+DEFINIÇÃO DA TOPOLOGIA DO ESTÁGIO DE POTÊNCIA PARA APLICAÇÃO 3.3.1.1 Inversor Full-Bridge bidirecional em corrente com modulação PWM 3.3.1.2 Inversor Push-Pull alimentado em tensão, com modulação PWM senoidal 3.5.3 Etapas de operação do Inversor Full-Bridge PWM Senoidal a três níveis 3.5.4 Formas de onda do Inversor Full-Bridge PWM Senoidal a três níveis.......8
+
+3.6 Conclusão
+
+90
+
+CAPÍTULO 4
+
+9 1
+
+4.1 Introdução
+
+91
+
+4.2 Conversor C-C Push-Pull
+
+92
+
+4.2.1 Especificaçõ es gerais
+
+93
+
+4.2.2 Dimensionamento dos esforços
+
+93
+
+4.2.2.1 Corrente no interruptor principal e nos enrolamentos primários
+
+94
+
+4.2.2.2 Corrente no enrolamento secundário
+
+94
+
+4.2.2.3 Corrente no indutor de saída
+
+95
+
+4.2.2.4 Corrente nos diodos retificadores
+
+95
+
+4.2.2.5 Tensão nos interruptores principais
+
+95
+
+4.2.2.6 Tensão nos diodos retificadores
+
+96
+
+4.2.3 Projeto do transformador
+
+96
+
+4.2.3.1 Cálculo do produto de áreas
+
+96
+
+4.2.3.2 Cálculo dos números de espiras dos enrolamentos
+
+97
+
+4.2.3.3 Razão cíclica de partida
+
+97
+
+4.2.3.4 Cálculo da bitola ideal para minimizar o efeito pelicular
+
+97
+
+4.2.3.5 Cálculo dos condutores para cada enrolamento
+
+98
+
+4.2.3.6 Cálculo de perdas
+
+9
+
+4.2.4 Especificação dos interruptores principais
+
+102
+
+4.2.5 Especificação dos diodos retificadores
+
+102
+
+4.2.6 Dimensionamento e projeto do indutor de saída
+
+103
+
+4.2.6.1 Cálculo do produto de áreas
+
+103
+
+4.2.6.2 Cálculo do número de espiras
+
+104
+
+4.2.6.3 Cálculo do entreferro
+
+104
+
+4.2.6.4 Cálculo da bitola do condutor
+
+104
+
+4.2.6.5 Cálculo de perdas
+
+105
+
+4.2.7 Dimensionamento dos capacitores de saída
+
+106
+
+4.2.8 Influência do inversor sobre o conversor Push-Pull
+
+106
+
+influência do inversor
+
+108
+
+inversor
+
+109
+
+4.2.1 Projeto dos circuitos de ajuda à comutação
+
+10
+
+4.2.1.1 Circuito “ snubber ” dos interruptores principais
+
+10
+
+4.2.1.2 Circuito de grampeamento dos diodos retificadores
+
+14
+
+4.2.12 Projeto de controle
+
+117
+
+4.2.12.1 Malha de controle da tensão de saída
+
+117
+
+4.2.12.2 Malha de controle da corrente de entrada
+
+127
+
+4.2.13 Implementação prática do circuito de controle e comando
+
+130
+
+4.3 Inversor Full-Bridge PWM Senoidal
+
+133
+
+4.3.1 Filtro LC
+
+133
+
+4.3.2 Projeto do indutor de filtragem
+
+135
+
+4.3.2.1 Cálculo do produto de áreas
+
+135
+
+x PROJETO E SIMULAÇÃO DOS ESTÁGIOS APLICADOS EM REFRIGERAÇÃO..91 4.2.9 Dimensionamento e especificação dos capacitores de saída considerando a 4.2.10 Avaliação do projeto do indutor de saída considerando a influência do 4.3.2.2 Cálculo do número de espiras, do entreferro e da bitola do condutor...136 4.3.3 Dimensionamento dos esforços nos interruptores principais....................136
+
+Dr Diodo retificador de saída de um conversor DRL Diodo de roda livre Dsnubber Diodo do snubber do conversor Push-Pull
+
+Perturbação na razão cíclica do conversor no modelo de pequenos sinais f0 Freqüência de corte de um filtro, planta ou compensador Hz fc Freqüência de cruzamento Hz fs Freqüência de comutação de um conversor Hz FTat(s) Função de transferência do compensador atraso de fase FTav(s) Função de transferência do compensador avanço de fase FTavt(s) Função de transferência do compensador avanço-atraso de fase FTci(s) Função de transferência do compensador de corrente
+
+FTid(s) Função de transferência da corrente média de entrada pelo razão cíclica xiv
+
+FTvd(s) Função de transferência da tensão de saída pela razão cíclica FTLAavt(s) Função de transferência de laço aberto compensado da malha de controle da tensão

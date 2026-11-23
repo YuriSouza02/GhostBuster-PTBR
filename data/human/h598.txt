@@ -1,0 +1,111 @@
+Ndmu pih h pbkaçáo podad a qmdozida, guardada pelo sistema " retrieval " ou transmitida de qualquer nmdo ou por qualquer outro meio, seja este eletrõnico, mecânico, de fotocópia, de gravação ou outros sem prévia auton - zação, por escrito, da EESC.
+
+O REENGE, Reengenharia do Ensino de Engenharia, é uma linha de atuação do programa de Desenvolvimento das Engenharias que tem por objetivo apoiar a reformu - lação dos programas de ensino de engenharia como parte do processo de capacitação tecnológica e de modernização da sociedade brasileira, bem como da preparação para enfrentar os desafios futuros gerados pelo progresso técnico e científico alcançados em nível internacional. Visando a consecução de seu objetivo, o REENGE tem oferecido apoio e incen - tivo para o desenvolvimento de importantes projetas, dentre os quais se destaca o de publicação de livros didáticos para os cursos de graduação e educação continuada.
+
+A presente publicação, Introdução a Isostática, patrocinada pelo REENGE, é um texto destinado ao apoio às disciplinas Isostática e Estática dos cursos de Engenharia Civil, com caráter eminentemente didático e cobrindo os principais tópicos necessários à formação técnica do aluno nessa área.
+
+O autor, Eloy Ferraz Machado Junior, engenheiro civil formado pela Escola de
+
+Engenharia de São Carlos e professor doutor do Departamento de Engenharia de Estm - turas desta mesma escola, possui vários trabalhos publicados, tanto de cunho técnico - científico quanto didático.
+
+A obra incorpora o resultado de um trabalho sério, dedicado e competente reali - zado pelo professor Eloy, fmto de sua experiência na docência, constituindo-se numa valiosa contribuição ao aperfeiçoamento e melhoria das condiçóes de oferecimento das disciplinas básicas, na área de estmturas, nos cursos de Engenharia Civil no país.
+
+Prof Dr. Jurandyr Povinelli*
+
+' Diretor da Escola dc Engenharia de Sáo Carlos da USP, Coordenador do Projeto
+
+REENGEIEESC, foi presidente da Comissão de Pós-Graduação da EESC-USP e secre16rio executivo da Comissão de Especialistas do Ensino de Engenharia do Ministério da Educaçáo e dos Desportos.
+
+Esta publicação foi baseada em notas de aula, preparadas para as discipli - nas de Resistência dos Materiais e Isostática, ministradas, pelo autor, na Escola de Engenharia de São Carlos da Universidade de São Paulo, e na revisão bibli - ográfica efetuada durante a elaboração do texto.
+
+As matérias abordadas em cada capítulo são apresentadas em linguagem simples e didática e pretendem representar, para os estudantes de engenhariae ar - quitetura, o papel de guia durante os primeiros caminhos trilhados na área de en - genharia de estruturas.
+
+Os assuntos abordados nesta publicação estão reunidos em oito capítulos.
+
+No capítulo 1 são tratados os princípios gerais, elementares, da Estática Clássica, quando são introduzidos os conceitos de força, ponto material e corpo rígido. As forças aplicadas, tanto no ponto material quanto no corpo rígido, são analisadas, vetorialmente, inicialmente no espaço e particularizadas para o plano. Para o es - tudo do corpo rígido são introduzidos os conceitos de momento, binário e redução de forças, em relação a um ponto.
+
+No capítulo 2, o leitor tem seu primeiro contato com os elementos e formas estruturais e sua classificação a partir da geometria de seus componentes. O foco
+
+6 dirigido, em particular, para as estruturas lineares planas, quando então os ele - mentos lineares são diferenciados pelo papel que desempenham no conjunto da estrutura.
+
+No capítulo 3 são apresentados os vínculos entre os elementos componen - tes das estruturas planas e destas com a terra. São indicados os graus de detemi - nação das estruturas planas convencionais em função das restrições ao deslocamento impostas pelos vínculos. Uma breve abordagem cinemática é feita com o intuito de apresentar ao leitor os casos excepcionais, cuja exclusão dos ar - ranjos estruturais lineares confere a condição " suficiente " para a deteminacáo geométrica das estruturas planas.
+
+O capítulo 4 trata do equilíbrio dos sistemas planos, onde são relacionados os diversos tipos de cargas aplicadas e sua classificação. As equações de equilí - brio, tratadas no capítulo 1, são utilizadas no cálculo das reações externas e inter - nas, despertadas pelas cargas e impostas pelos vínculos. Os exemplos resolvidos foram selecionados para proporcionar ao leitor uma visão bastante abrangente das diversas formas estruturais planas submetidas às mais variadas combinações de carregamentos estáticos.
+
+No capítulo 5 são definidos os esforços solicitantes no caso geral e a par - ticularização para os sistemas planos, bem como o significado das convenções de sinais. Através de exemplos simples, os esforços solicitantes são calculados por equilíbrio, pelo método das seções ou diretamente.
+
+No capítulo 6 são tratados os diagramas de estado, representação gráfica dos esforços internos, mostrando o traçado dos diagramas obtidos analiticamente e através de relações diferenciais entre cargas, força cortante e momento fletor.
+
+O capítulo 7 é inteiramente dedicado a exemplos de aplicação resolvidos pelo método direto. Inicialmente, por motivos puramente didáticos, são aborda - das as vigas simples, inclusive as inclinadas e as curvas, passando pelas vigas Gerber, pelos pórticos, arcos e grelhas, de barras retas e barras curvas, mais co - nhecidas como vigas balcão.
+
+Finalmente, no capítulo 8 são tratados os esforços internos nas estruturas em treliça, simples e complexas, calculadas analiticamente pelo método dos nós e método das seções. O cálculo gráfico, pelo método de Cremona, é objeto de uma seção exclusiva, motivada pela sua genialidade e importância histórica.
+
+Encerrando a publicação, vêm as referências utilizadas na revisão biblio - gráfica, que de modo algum esgotam a bibliografia referente ao tema.
+
+Por fim, quero expressar meus agradecimentos ao professor João Carlos
+
+Antunes de Oliveira e Souza, pelas sugestões. Ao Rui Roberto Casale, pela digi - tação; ao Francisco Carlos Guete de Brito e à Sylvia Helena Morette Villani, pela elaboração dos desenhos do texto embrião desta publicação.
+
+A estática, parte da Mecânica Clássica, é a teoria do equilíbrio das forças.
+
+Tem como finalidade o estudo das condições ou relações entre as forças que, atuando num corpo ou sistema de corpos, implicam em equilíbrio.
+
+A estática, aplicada a engenharia, é utilizada para a análise e dimerisiona - mento de estruturas e também para cálculo de suas deformações.
+
+1.2 - CONCEITO DE FORÇA
+
+O conceito de força é introduzido na Mecânica Clássica como sendo a ação de um corpo sobre outro, causando deformação ou movimento. Esta ação se manifesta por contato ou a distância, como é o caso das forças gravitacionais - - os pesos que têm sempre sentido vertical para baixo.
+
+As forças encontradas na natureza, na verdade, são distribuídas sobre os elementos de seu volume, como o peso de um corpo, ou sobre os elementos de superfície, como a pressão da água sobre as paredes de um recipiente que a contém. Na Mecânica Vetorial, a força é tratada como concentrada, idealização
+
+. - 15 - que tem precisão suficiente na grande maioria dos casos. A força 6 portanto re - presentada por um vetor e necessita, para sua definição, da sua intensidade, direção, sentido e do seu ponto de aplicação. A unidade de força no Sistema
+
+Internacional de Unidades (SI) é o newton (N), definido como a forca que imprime à massa de I kg uma aceleração de I ds ', Fig. 1.1 Figura 1.1
+
+1N = (Ikg) x (lm / s2) = lkg.m/s2
+
+1.3 - CLASSES DE FORÇAS
+
+As forças que atuam num corpo ou sistema de corpos podem ser classifi - cadas como forças externas e internas. As externas são aquelas devidas a ações externas ao conjunto que se analisa. As internas são as originadas pela interaçáo entre os pontos ou corpos que constituem o conjunto analisado.
+
+As forças externas podem ainda ser classificadas em ativas e reativas. As ativas são geralmente dadas ou facilmente determináveis e atuam diretamente sobre o corpo ou sistema de corpos. As reativas são forças localizadas e surgem devido aos vínculos ou ligações que impedem movimentos. Só aparecem quando atuam forças ativas.
+
+Como exemplo observemos o bloco A apoiado sobre os blocos B e C, Fig.
+
+1.2.a, todos submetidos à açáo dos seus pesos próprios. Considerando, para aná - 3 lise. somente o bloco A, Fig. 1.2.b, seu peso próprio P, é a força ativa a ser con - siderada.
+
+3 3 As pressões p, e p,, que os blocos B e C exercem sobre A, são as forças
+
++ + As pressaes p, e p,, entre os blocos B, C e o bloco A, não são consideradas na análise do sistema ABC, pois são agora forças internas. No estudo das partes estas forças aparecem sempre aos pares, com o mesmo valor mas com sentido contrário.
+
+Figura 1.2 1.4 - PONTO MATERIAL E CORPO R~GIDO
+
+A força é a aqão de um corpo sobre outro. Em uma grande quantidade de casos esta ação pode ser tratada, com boa precisão, como concentrada em um único ponto. Quando o tamanho e a forma do corpo submetido à ação de forças não afetam significativamente a análise do problema fisico, podemos considerar estas forças aplicadas em uma única partícula ou ponto material. O ponto material, portanto, s6 pode ser submetido a forças concorrentes e tendo-se em vista que todas elas têm o mesmo ponto de aplicação, para a definição de cada força basta sua intensidade, direção e sentido.
+
+Quando a ação de várias forças se dá em pontos distintos de um corpo, há que considerar sua forma e tamanho. O corpo, neste caso, pode ser tratado como o) Pcso:? i~slcnLiid &gt; pr &gt; r dois cobos dc uqi, b) l 'eso susteiitado por liés cobos iljv
+
+Figura 1.3 um conjunto de pontos materiais. As forças nele aplicadas necessitam, para sua inteira caracterização, também da definiçio de seus pontos de aplicaçio.
+
+Todos os elementos componentes das estruturas - as máquinas incluídas - sofrem pequenas deformações quando submetidos à ação de forças. Quando cstas deformações não alteram substancialmente a natureza do problema físico analisado, os corpos podem ser considerados rígidos, isto é, suportar forças sem se deformar.
+
+Se o problema estudado fosse a resistência dos elementos ou o deslocamento de um determinado ponto, entáo as deformações teriam que ser consideradas.
+
+Para exemplificar a concepção de corpos reais como rígidos, podemos observar os sistemas da Fig. 1.3, onde pretendemos determinar as forças nos ca - bos de sustentação. i
+
+No caso da Fig. 1.3.a a decomposição da força P em componentes, nas direções AC e BC, determina as intensidades das forças nos cabos, sem a necessidade de se considerar as suas deformações. No caso da Fig. 1.3.b, para se determinar as forças nos cabos a deformaçâo dos mesmos deverá, necessaria - mente, ser considerada. No caso (a) os fios podem ser considerados rígidos para a solução do problema físico em questão, o que não acontece no caso (b). Nesta publicação serão tratados apenas os casos em que os sólidos podem ser considerados rígidos, isto é, capazes de suportar forças sem se deformarem.
+
+1.5 - FORÇAS DE DIREÇÓES QUAISQUER APLICADAS NO MESMO PONTO MATERIAL
+
++ 3 Comprova-se experimentalmente que duas forças, P! e P, aplicadas num ponto material ou no mesmo ponto de um corpo rígido podem ser substituídas por + uma única força R que proporcione o mesmo efeito sobre o ponto ou corpo rígido.
+
+A força única é chamada resultante das duas forças e pode ser determinada pela construção de um paralelogramo que tenha as duas forças como lados, Fig. 1.4.
+
+Figura 1.4
+
+Esta regra para a obtenção da resultante 6 conhecida como lei do paralelo - gramo para adição de duas forças. Usando o mesmo raciocínio, podemos utilizar a lei do paralelogramo, su - cessivamente, para encontrar a resultante de várias forças aplicadas no mesmo
+
++ ponto, Fig. 1.5. A resultante R pode ser expressa, portanto, como a soma veto -
+
+$ $ $ 6 ria1 das forças P,, P,, P, e,
+
+Uma derivação desta lei é a regra do triângulo. Como o lado do paralelo -

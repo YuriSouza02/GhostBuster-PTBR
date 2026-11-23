@@ -1,0 +1,73 @@
+O propósito desta apostila é de ilustrar um tutorial de utilização do AutoCAD na construção de desenhos de arquitetura, destinado às turmas de engenharia de produção da Universidade Candido Mendes. Serão abordados os tipos básicos de desenhos utilizados, e uma forma simples de executá-los. Obviamente poderão existir outras formas de realizar a mesma tarefa, e optou-se em escolher algumas formas mais intuitivas.
+
+Optou-se em demonstrar o projeto em AutoCAD 2008, mas todos os comandos utilizados são compatíveis desde a versão 2000. Eventuais facilidades que não sejam compatíveis serão comentadas. A forma preferencial de entrada dos comandos é via teclado, mas estes podem ser encontrados em botões e menus. Todos os recursos estão documentados no help do AutoCAD, sugiro que acostume-se a consultá-lo.
+
+1.1 Algumas convenções
+
+Os comandos em teclados são ilustrados em letra tipográfica, especificamente os comandos do AutoCAD são ilustrados em MAIÚSCULAS, eventualmente seguidos pela sua tecla de atalho em parênteses. Teclas especiais são ilustradas, como por exemplo: Enter para a tecla “ enter " ou “ return ”, 7−→ para
+
+“ backspace ”, Shift ⇑ para “ shift ", − − →−−→ para “ tab ", Ctrl, Alt, Del e Esc são auto-explicativas. Quando for necessário digitar uma série de teclas simultaneamente, será apresentada com um símbolo de " + ", por exemplo: Ctrl + Alt + Del, ou Ctrl + Z. Quando for necessário digitar uma série de teclas em sequência, será apresentado com vírgulas, por exemplo: Z, A, Esc.
+
+O tutorial apresentará os comandos a partir de uma série de procedimentos. Caso sinta-se perdido ao longo da execução, pode-se sair do comando com Esc (bata algumas vezes para ter certeza). Caso tenha realizado um passo errado, desfaça usando o recurso de undo (Ctrl + Z).
+
+Muitos dos comandos apresentados podem ser abreviados. Por exemplo, você pode criar uma linha digitando LINE ou somente L.
+
+Quando falo em “ clicar " entende-se em usar o botão esquerdo do mouse. O botão direito chama um menu de comandos, que varia com a versão e com o comando atual. O botão central, quando houver, faz o uso do zoom. Em mouses mais recentes o botão central foi substituído pela roda (wheel). Você pode girá-la (zoom) e clicá-la (fazendo o pan ao arrastar).
+
+Capítulo 2 Pensando no projeto
+
+2.1 Objetivo
+
+Será visto como desenhar um projeto de arquitetura a partir de alguns comandos básicos de AutoCAD. O tutorial será realizado de forma a apresentar o essencial, é claro que existe muitos outros comandos que não serão abordados. De qualquer forma, ao aprender a forma de trabalho do programa, perceber que tudo vem escrito no console e no help, ajuda a compreender todos os outros comandos necessários.
+
+Comece criando o seu projeto a partir de um rascunho. Pense na finalidade do projeto, o que será necessário, aonde estará localizado. Depois, posicione os cômodos, vendo a lógica de interligá-los.
+
+2.2.1 Medindo
+
+Uma trena é a ferramenta ideal para você medir uma construção existente. Mesmo se você estiver criando algo do zero, terá que se basear em algo existente, seja a sua própria casa, ou onde você estuda ou trabalha.
+
+Na falta de uma trena, use você mesmo como instrumento de medida: um passo tem aproximadamente 1 metro de comprimento. Use sua própria altura para imaginar a posição dos elementos. Lembre-se que seus braços abertos (envergadura) é aproximadamente igual a sua altura.
+
+Meça tudo, principalmente para possuir a noção de espaço no seu projeto. Não só as dimensões dos cômodos, mas o tamanho de móveis e espaços. Pense: você quer que caiba uma cama de casal no quarto, qual será o tamanho? Você quer uma banheira? Como? E ainda, espaço em excesso é algo pouco econômico, você pode tornar o seu projeto inviável.
+
+2.3 Iniciando no AutoCAD
+
+Abaixo temos a interface do AutoCAD 2008. Foram retiradas propositalmente as barras de botões, deixando somente a principal. Também foi retirada a linha de comando, no qual relataremos a sequência de comandos à parte.
+
+A barra de status contém alguns recursos úteis, que na verdade são botões que podem ser ligados e desligados. Verifique se estão ligados os botões POLAR, OSNAP e OTRACK. O recurso DYN1 permite visualizar a entrada dos comandos ao lado do cursor.
+
+2.3.1 Dicas primordiais
+
+Antes de proseguirmos no desenho em si, queria chamar a atenção para três dicas essenciais, que inclusive valem para vários outros aplicativos do Windows.
+
+Salvar (save): grave seu arquivo constantemente. Sempre há uma chance grande de perdê-lo, seja com o computador travando, faltando luz, ou qualquer outro azar. O atalho no AutoCAD é Ctrl + S.
+
+Desfazer (undo): todo programa que se preste permite desfazer o(s) último(s) comando(s). O atalho é Ctrl + Z.
+
+Esc: o botão de pânico, permite sair de qualquer comando. Útil quando estiver perdido dentro de um procedimento.
+
+1disponível a partir do AutoCAD 2006. 4
+
+Capítulo 3 Planta baixa
+
+Nesta etapa inicia-se o projeto pela sua forma mais conhecida. Será abordada a execução de uma planta básica - o desenho pode ser tão complexo quanto se queira! Algumas premissas:
+
+• O desenho será executado com as dimensões em metros. O AutoCAD não tem uma unidade fixa, você pode usar milímetros, polegadas, o que achar mais conveniente. É claro que esta unidade deve estar coerente durante toda a execução do desenho, e ela refletirá na hora de cotar e plotar o desenho.
+
+• Ao longo do tutorial serão informadas as medidas usando vírgula. No AutoCAD em inglês, usa-se o ponto decimal, e obviamente não se digita o símbolo de metro. Logo, quando digo, por exemplo, " 1,50 m ", deve-se entrar no sistema como " 1.50 ".
+
+3.1 Paredes 1. Comece com uma linha, usando LINE.
+
+(a) L Enter; (b) Clique no primeiro ponto (em qualquer lugar);
+
+(c) Aponte a direção da reta, SEM clicar (importante estar com o POLAR ligado para obter retas horizontais ou verticais);
+
+Figura 3.1: Desenhando a linha com POLAR ligado
+
+(d) Digite o tamanho da reta, seguido por Enter; (e) Repita a partir de (c) para desenhar outros segmentos de reta; (f) Finalize com Esc.
+
+Comentários
+
+Descrição
+
+Apostila para desenho de plantas baixas em AutoCAD. Contém um passo-a-passo ilustrado, mostrando os comandos básicos e ainda uma pequena introdução em 3D. A apostila ainda encontra-se em desenvolvimento, mas espero que ajude.

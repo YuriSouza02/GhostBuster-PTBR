@@ -1,0 +1,1 @@
+Explique as principais características do movimento rotacional de um corpo rígido, incluindo as diferenças entre translação, rotação e sua combinação, e descreva o conceito de velocidade angular medida em radianos.

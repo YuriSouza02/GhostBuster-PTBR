@@ -1,0 +1,85 @@
+Desde 2005, por iniciativa do MME, instituições e empresas do Setor Elétrico Brasileiro estão novamente revisando Manual de Inventário Hidrelétrico, motivados por avanços na legislação referente a assuntos ambientais, com destaque para incorporação da AAI, e por consideração de PCHs. Este trabalho apresenta contextualização e histórico do Manual de Inventário. São analisadas as aplicações dos estudos ambientais e de engenharia e, finalmente, são apresentadas as prováveis alterações e discutidas as expectativas quanto ao resultado.
+
+VI Simpósio Brasileiro sobre Pequenas e Médias Centrais Hidrelétricas 2
+
+1. INTRODUÇÃO
+
+O potencial hidrelétrico paranaense, notadamente generoso pelas oportunidades que oferece para implantação de aproveitamentos hidrelétricos, tem sido mapeado e estudado pela Companhia Paranaense de Energia – COPEL desde a sua fundação.
+
+O primeiro reconhecimento sistemático desse potencial, efetuado de forma a abranger todo o Estado do Paraná, foi feito em meados da década de 60, quando dos Estudos do Potencial da Região Sul do Brasil pela consultora CANAMBRA para o Comitê Centro-sul (rio Tibagi, e outros afluentes do rio Paranapanema) e Comitê Sul (rios Piquiri, Ivaí, Iguaçu, incluindo seus afluentes Negro, Chopim e Jordão, entre outros). Os rios dessas regiões foram estudados em nível de inventário hidrelétrico e os principais aproveitamentos estudados em nível de viabilidade. Esses estudos propuseram, por exemplo, uma forma de aproveitamento do potencial do rio Iguaçu que está sendo seguida com pequenas adaptações.
+
+Anteriormente a esses estudos, identificava-se um local com características favoráveis, em geral queda de água, e se procedia aos estudos de engenharia relativos a esse local e se implantava a usina de forma isolada, como ocorreu com aquelas construídas na serra do Mar, Apucaraninha (na bacia do rio Tibagi), com as desativadas Salto Grande do Iguaçu (no Médio Iguaçu) e Julio de Mesquita Filho (na foz do rio Chopim), entre outras.
+
+O último estudo de inventário desenvolvido pela COPEL, o do rio Chopim, foi elaborado aplicando-se o Manual de Inventários. A precisão dos dimensionamentos, da quantificação dos serviços e fornecimento e das estimativas de custo, a qualidade do produto e, principalmente, a facilidade para se chegar a esse ponto foram notáveis. Destacou-se uma ferramenta matemática para se comparar os impactos ambientais, comparação essa que era feita outrora usando critérios subjetivos, quase a sentimento. A grande maioria dos leitores não vivenciou a chamada pré-história da área de planejamento do setor elétrico e terá dificuldade para imaginar esse salto.
+
+Atualmente, devido a avanços na área da informática e a maiores exigências da regulação e da legislação, notadamente de meio-ambiente, são possíveis e fazemse necessárias análises multidisciplinares integradas mais elaboradas já nas fases iniciais de estudos de bacias hidrográficas. Sistematizar metodologicamente todas as atividades e análises, incorporando mais e mais aspectos, foi uma das pretensões da presente revisão do Manual de Inventário Hidrelétrico. Com a experiência adquirida no passado a COPEL tem se prestado a auxiliar para o alcance desse objetivo.
+
+2. PLANEJAMENTO DE EXPANSÃO DO SISTEMA ELÉTRICO BRASILEIRO
+
+As etapas de planejamento de expansão do sistema elétrico brasileiro para implantação de um aproveitamento hidrelétrico são:
+
+• estimativa do potencial hidrelétrico;
+
+• estudo de inventário hidrelétrico;
+
+VI Simpósio Brasileiro sobre Pequenas e Médias Centrais Hidrelétricas 3
+
+• estudo de viabilidade (base técnica para a licitação pela Lei nº 9.074, de 7 de julho de 1995);
+
+• licitação de concessão;
+
+• projeto básico; e
+
+• projeto executivo.
+
+No caso de pequenas centrais hidrelétricas – PCHs, deixa-se de elaborar estudo de viabilidade e a autorização para construção é outorgada após entrega e aprovação, pela ANEEL, de projeto básico.
+
+Assim, cabe a estudos de inventário oferecer um elenco de aproveitamentos para ser incluído no planejamento de expansão do sistema e nos programas de estudos de viabilidade do setor elétrico. O portfolio de aproveitamentos hidrelétricos resultantes de estudos de inventário sinaliza, através de custos marginais de expansão, a direção a seguir nos planos de longo prazo do Setor Elétrico Brasileiro, como o Plano Nacional de Energia 2030 (PNE-2030).
+
+No momento, o novo modelo do Setor Elétrico Brasileiro – reestruturação iniciada em 1995, ajustada em 2004 e ainda em consolidação – não oferece esse portfolio desejável, nem de estudos de inventário e tampouco de viabilidade. Pelo esforço feito pela Empresa de Pesquisa Energética – EPE, em poucos anos esse portfolio conterá estudos suficiente para um planejamento com custos marginais de expansão consistentes e sempre crescentes.
+
+3. ESTUDOS DE INVENTÁRIO HIDRELÉTRICO
+
+O Estudo de Inventário Hidrelétrico é a etapa em que se determina a melhor forma de aproveitamento do potencial hidrelétrico de uma bacia hidrográfica ao estabelecer a melhor divisão de queda, aquela que propicie um máximo de energia ao menor custo, associado a um mínimo de efeitos negativos sobre o meio ambiente e considerando uso múltiplo da água. Isso corresponde ao aproveitamento ótimo do potencial hidráulico tratado no § 3º do art. 5º da Lei nº 9.074, de 07 de julho de 1995.
+
+A Lei nº 10.847, de 15 de março de 2004, autoriza a criação da EPE, estabelecendo em seu Art. 2º que ela tem por finalidade prestar serviços na área de estudos destinados a subsidiar o planejamento do setor energético. Ademais, o Decreto nº 5.184, de 16 de agosto de 2004, estabelece em seu Art. 6º que compete à EPE, entre outras atribuições, (i) identificar e quantificar os potenciais de recursos energéticos e (i) realizar estudos para a determinação dos aproveitamentos ótimos dos potenciais hidráulicos.
+
+Estudos de Inventário podem ser elaborados por qualquer pessoa física ou jurídica, em que pese a atribuição da EPE, bastando para tanto solicitar registro à Agência Nacional de Energia Elétrica – ANEEL. A Resolução ANEEL nº 393, de 4 de dezembro de 1998, estabelece os procedimentos gerais para registro e aprovação dos estudos de inventário hidrelétrico de bacias hidrográficas.
+
+Para que os resultados de estudos de inventário de diversas bacias sejam homogêneos e comparáveis entre si, mesmo que desenvolvidos por autores
+
+VI Simpósio Brasileiro sobre Pequenas e Médias Centrais Hidrelétricas 4 diversos ou distantes no tempo, elaborou-se Manual de Inventário que disponibiliza um conjunto de critérios, procedimentos e instruções.
+
+4. HISTÓRICO DO MANUAL DE INVENTÁRIO
+
+A CANAMBRA, para elaboração de estudos de inventário para o Comitê Centro-Sul e Comitê Sul, precisou contar com apoio de técnicos e profissionais brasileiros, nem todos com experiência nessas atividades. Por isso, empregou:
+
+• uma série de orientações, critérios e procedimentos para pré-dimensionamentos e quantificações, que conduziu a resultados consistentes, homogêneos e que permitiu hierarquização de aproveitamentos entre si mesmo tendo sido executados por profissionais diferentes e sem a experiência desejada, e
+
+• um conjunto de ábacos, em cópias heliográficas, que permitiu a rápida quantificação de serviços de obras civis de forma sistematizada.
+
+Havia, naturalmente, supervisores que orientavam e verificavam os cálculos. Esse conjunto de ábacos e orientações pode ser considerado o precursor do Manual de Inventário.
+
+A primeira versão do “ Manual de Instruções para Estudos de Inventário Hidrelétrico de Bacias Hidrográficas para Aproveitamento Hidrelétrico ” foi publicada pela ELETROBRÁS em 1977, fruto de experiência adquirida nos estudos para o Comitê Centro-sul e consolidada pela expertise dos consultores da ENGEVIX. Esse Manual impulsionou de forma significativa os estudos para exploração do potencial hidrelétrico de rios pelo Brasil afora. [1]
+
+Esse trabalho de criação de bibliografia básica para apoio e ferramentas computacionais na elaboração de estudos de aproveitamentos hidrelétricos havia iniciado antes com:
+
+• os modelos de simulação de operação de usinas, inicialmente com sistema equivalente e posteriormente com usinas individualizadas (MSUI), escritas em linguagem Fortran para mainframes, no início da década de 70; e
+
+• as “ Descrições e Instruções para Aplicação das Contas do Orçamento
+
+Padrão / ELETROBRÁS de Usinas Hidrelétricas ”, preparadas pela ENGEVIX sob a coordenação da ELETROBRÁS, com a colaboração de pessoal técnico especializado das empresas CESP, FURNAS, COPEL, CEEE, ELETROSUL, ELETRONORTE, CEMIG e CHESF, além do DNAEE, e publicadas em 1976; elaboradas para possibilitar a correta apresentação de orçamentos elaborados segundo o padrão introduzido anteriormente pela ELETROBRÁS junto às diversas empresas de energia elétrica.
+
+Os passos seguintes foram:
+
+• a publicação, em 1983, das “ Instruções para Estudos de Viabilidade de
+
+Aproveitamentos Hidrelétricos ”, que ficou conhecido como Manual de Viabilidade; e
+
+• o lançamento da revisão do Manual de Inventário, em 1984, enriquecendo as orientações e incorporando grandes avanços na área de pré-dimensionamentos
+
+VI Simpósio Brasileiro sobre Pequenas e Médias Centrais Hidrelétricas 5 de estruturas e na de estimativas de custos; assemelhando-se, a rigor, mais ao Manual de Viabilidade, que ao Manual de Inventário de 1977. [2]
+
+5. EXPERIÊNCIA DA COPEL
+
+Tomado como incumbência da COPEL para o Estado do Paraná, os estudos de inventário hidrelétrico de bacias e de viabilidade de aproveitamentos hidrelétricos em diversos rios paranaenses foram feitos com o objetivo de garantir a maximização de potencial, a economicidade dos empreendimentos ou conjuntos deles, aliando-se o menor impacto sobre o meio ambiente. Assim procedendo procurou-se garantir o melhor aproveitamento dos recursos paranaenses ao mesmo tempo em que se identificaram novas oportunidades de investimento, cumprindo o papel de promotora do desenvolvimento brasileiro na sua área de atuação. [1]

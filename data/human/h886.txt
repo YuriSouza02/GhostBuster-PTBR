@@ -1,0 +1,53 @@
+Cientistas de Berkeley Lab e seus colegas descobriram as propriedades que fizeram antiga concreto romano sustentável e durável
+
+Núcleo da broca de argamassa de cal hidratada vulcânica de cinzas do antigo porto de Baias em Pozzuloi Bay. Inclusões amareladas são pedra-pomes, fragmentos de pedra escuras são lava, áreas cinzentas composto por outros materiais cristalinos vulcânicos, e manchas brancas são cal. Inset é uma imagem do microscópio eletrônico de varredura dos cristais especiais Al-tobermorite que são fundamentais para a qualidade superior da água do mar de concreto romano.(Clique na imagem para melhor resolução.)
+
+Os segredos químicas de um quebra-mar romano concreto que passou os últimos 2.000 anos submersas no mar Mediterrâneo foram descobertos por uma equipe internacional de pesquisadores liderada por Paulo Monteiro, do Departamento de Lawrence Berkeley National Laboratory Energia (Berkeley Lab), professor EUA de engenharia civil e ambiental da Universidade da Califórnia, em Berkeley.
+
+Análise de amostras fornecidas pelo membro da equipe Marie Jackson identificou por que o melhor concreto romano foi superior ao concreto moderno mais em termos de durabilidade, por sua fabricação foi menos prejudicial para o ambiente - e como essas melhorias podem ser adotadas no mundo moderno.
+
+" Não é que o concreto moderno não é bom - é tão bom que usar 19 bilhões de toneladas de que por ano ", diz Monteiro. " O problema é que a fabricação de contas de cimento Portland de sete por cento de dióxido de carbono a que a indústria coloca no ar. "
+
+O cimento Portland é a fonte da " cola " que mantém mais concreto moderno juntos. Mas fazer ele libera carbono da queima de combustível, necessária para aquecer uma mistura de calcário e argilas para 1.450 graus Celsius (2642 graus Fahrenheit) - e do calcário aquecida (carbonato de cálcio) em si. A equipe de Monteiro descobriu que os romanos, pelo contrário, usado muito menos cal e fez dela a partir de calcário cozido a 900 ˚ C (1652 ˚ F) ou inferior, exigindo muito menos combustível do que o cimento Portland.
+
+Reduzir as emissões de gases de efeito estufa é um incentivo poderoso para encontrar uma melhor maneira de fornecer o concreto que o mundo precisa; outra é a necessidade de, edifícios mais fortes mais duradouros, pontes e outras estruturas.
+
+" No meio do século 20, as estruturas de concreto foram projetadas para durar 50 anos e muitos deles estão com os dias contados ", diz Monteiro. " Agora nós projetar edifícios para durar de 100 a 120 anos. " No entanto, as instalações portuárias romanas sobreviveram 2.000 anos de ataque químico e ação das ondas debaixo d 'água.
+
+Como os romanos fizeram isso
+
+Os romanos fizeram de concreto através da mistura de cal e pedra vulcânica. Para estruturas subaquáticas, foram misturados cal e cinzas vulcânicas para formar argamassa, e essa argamassa e tufos vulcânicos foram embalados em formas de madeira. A água do mar desencadeou imediatamente uma reação química quente. A cal foi hidratado - incorporando as moléculas de água em sua estrutura - e reagiu com a cinza para cimentar toda a mistura juntos.
+
+Pozzuoli Bay define a região noroeste da Baía de Nápoles. A amostra de concreto examinado na fonte luminosa avançada por pesquisadores de Berkeley, BAI.06.03, é a partir do porto de Baias, um dos muitos locais subaquáticos antigos da região. As linhas pretas indicam jantes caldeira, e as áreas vermelhas são crateras vulcânicas. (Clique na imagem para melhor resolução.)
+
+Descrições de cinzas vulcânicas ter sobrevivido desde os tempos antigos. Primeiro Vitruvius, um engenheiro para o imperador Augusto, e mais tarde Plínio, o Velho registrou que o melhor concreto marítima foi feita com cinzas de regiões vulcânicas do Golfo de Nápoles (Plínio morreu na erupção do Monte. Vesúvio que soterrou Pompeia), especialmente a partir de locais perto da cidade costeira de hoje de Pozzuoli. Ash com características minerais semelhantes, chamada pozolana, é encontrado em muitas partes do mundo.
+
+Usando linhas de luz 5.3.2.1, 5.3.2.2, 12.2.2 e 12.3.2 no laboratório de Berkeley Advanced Light Source (ALS), juntamente com outras instalações experimentais na Universidade de Berkeley, a Universidade Rei Abdullah de Ciência e Tecnologia, na Arábia Saudita, eo BESSY síncrotron na Alemanha, Monteiro e seus colegas investigaram concreto marítimo de Pozzuoli Bay. Eles descobriram que o concreto romano difere do tipo moderno de várias maneiras essenciais.
+
+Um deles é o tipo de cola que liga os componentes do betão juntos. Em concreto feito com cimento de Portland este é um composto de cálcio, silicatos, e hidratos (CSH). Concreto romano produz um composto significativamente diferente, com alumínio adicionado e menos de silício. O cálcio-alumínio-silicato hidratado resultante (CAIXA) é um ligante excepcionalmente estável.
+
+Às linhas de luz ALS 5.3.2.1 e 5.3.2.2, espectroscopia de raios X mostrou que a forma específica os substitutos de alumínio para o silício na CAIXA pode ser a chave para a coesão e estabilidade do concreto água do mar.
+
+Outra contribuição marcante da equipe Monteiro diz respeito aos produtos de hidratação no concreto. Em teoria, CSH em concreto feito com cimento Portland se assemelha a uma combinação de minerais que ocorrem naturalmente em camadas, chamado tobermorite e jennite. Infelizmente estas estruturas cristalinas ideais estão longe de ser encontrada em concreto moderno convencional.
+
+Tobermorite ocorre na argamassa da antiga água do mar de concreto, no entanto. De raios-x experiências de difracção de alta pressão a ALS beamline 12.2.2 medido suas propriedades mecânicas e, pela primeira vez, esclareceu o papel de alumínio na sua estrutura de cristal. Al-tobermorite (Al de alumínio) tem uma rigidez maior do que CASH cristalina mal e fornece um modelo para a resistência do concreto e durabilidade no futuro.
+
+Finalmente, estudos microscópicos em ALS beamline 12.3.2 identificou os outros minerais nas amostras romanos. A integração dos resultados de várias linhas de luz revelou aplicações potenciais dos minerais para betões de elevado desempenho, incluindo o encapsulamento de resíduos perigosos.
+
+Lições para o futuro
+
+Concretos modernos ecológicos já incluem cinzas vulcânicas ou cinzas volantes de centrais eléctricas a carvão como substitutos parciais de cimento Portland, com bons resultados.Estes cimentos misturados também produzem dinheiro, mas o seu desempenho a longo prazo não pode ser determinado até que a equipe Monteiro analisados ​ ​ concreto romano.
+
+As análises mostraram que a receita romana necessários menos do que 10 por cento em peso de cal, feita em dois terços ou menos a temperatura requerida por cimento Portland.Lime reagir com cinzas pozolana rica em alumínio e água do mar formado altamente estável C-ASH e Al-tobermorite, garantindo resistência e longevidade. Ambos os materiais ea forma como os romanos usavam-los servir de lição para o futuro.
+
+" Para nós, pozolana é importante para suas aplicações práticas ", diz Monteiro. " Poderia substituir 40 por cento da demanda mundial de cimento Portland. E há fontes de pozolana em todo o mundo. A Arábia Saudita não tem qualquer cinzas volantes, mas tem montanhas de pozolana. "
+
+Mais forte, mais duradoura concreto moderno, feito com menos combustível e menos liberação de carbono para a atmosfera, pode ser o legado de uma compreensão mais profunda de como os romanos fizeram o seu concreto incomparável.
+
+Este trabalho foi apoiado pelo rei Abdullah University of Science and Technology, a Fundação Biblioteca Clássica Loeb na Universidade de Harvard, e do Office of Science, que também apóia a Fonte de Luz Avançado do DOE. Amostras de concreto marítimo romano foram fornecidos por Marie Jackson e pelo programa de perfuração ROMACONS, patrocinado pelo CTG Italcementi de Bergamo, na Itália.
+
+A avançada fonte de luz é uma fonte de luz síncrotron de terceira geração produzindo luz na região de raios-x do espectro que é um bilhão de vezes mais brilhante que o sol. A facilidade nacional do usuário DOE, o ALS atrai cientistas de todo o mundo e apoia os seus usuários em fazer ciência excepcional em um ambiente seguro. Para mais informações visitewww-als.lbl.gov /.
+
+Lawrence Berkeley National Laboratory aborda os desafios científicos mais urgentes do mundo, avançando energia sustentável, proteger a saúde humana, a criação de novos materiais, e revelando a origem eo destino do universo. Fundada em 1931, a experiência científica do laboratório de Berkeley tem sido reconhecida com 13 prêmios Nobel. A Universidade da Califórnia Berkeley Lab administra para o Departamento de Departamento de Ciência da Energia dos EUA. Para saber mais, visite www.lbl.gov.
+
+Escritório de Ciência do DOE é o maior defensor da pesquisa básica nas ciências físicas nos Estados Unidos, e está trabalhando para resolver alguns dos desafios mais prementes do nosso tempo. Para mais informações, visite o website do Escritório de Ciência emscience.energy.gov.

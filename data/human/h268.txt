@@ -1,0 +1,63 @@
+Estudo de Movimentos e Tempos - Ralph Barnes
+
+O engenheiro de produção poderá submeter a uma análise detalhada cada um dos métodos de execução de uma operação especifica, quando houver dúvidas quanto ao método a ser usado.
+
+Por exemplo, as caixas prontas, vindas da máquina dobradora-coladora, poderão ser contadas e amarradas manualmente, em pacotes, ou por uma máquina automática. O engenheiro de produção poderá submeter separadamente uma proposta para cada método, com suas i-cco - mendaçòes sobre o método preferido. Como resultado do projeto de método, um relatório será preparado, mostrando o número de pessoas necessárias para operar cada máquina em cada turno e incluindo os operadores das empilhadeiras bem como os homens do recebimento e da expedição. De maneira similar, o número de supervisores de cada turno será determinado.
+
+O projeto de uma fábrica como essa é muito complexo. Por exemplo, a operação de um combinador, que mede mais de 200 pés e representa um investimento de quase 750 0 dólares, não é um processo simples - provavelmente, cspecialist?~ em diversas áreas serão usados no projeto da fábrica. Além disso, espera-se que, durante a fase de " saneamento dos defeitos ", algumas trocas e modificações sejam feitas.
+
+EXPOSIÇÃO DETALHADA DO PROBLEMA. O problema é construir-se uma nova fábrica para fabricar caixas de papelão corrugado e caixas de papelão simples. Todas as caixas serão feitas de acordo com a ordem e especificação do consumidor. O tamanho das caixas será de 4 " x 4 x 4 até 45 " x 45 " x 40. O processo consistirá em (1) converter papel de embalagem em papelão corrugado ou papelão simples e cortá-lo no tamanho das caixas, (2) imprimir e re - talhar o papelão pré-acabado, (3) dobrar e grampear, colar ou usar fita adesiva, cortá-las e amar - rá-las em pacotes e (4) receber a matéria-prima e expedir os pacotes de caixas prontas (Fig. 9).
+
+A) Combinador com capacidade de 125 0 pés2 / h ou 200 pés linearesh (Fig. 347). O tempo requerido para a mudanm de comprimento ou largura ou a mudança do tipo de papel é de 1 min cada.
+
+O combinador deverá ser capaz de produzir I) papelão sólido de duas, três ou quatro ca - madas e 2) papelão corrugado de face dupla e papelão com duas camadas corrugadas e três lisas.
+
+O combinador deverá trabalhar três turnos de 8 h / dia, cinco diaslsemana, 50 semanas / ano.
+
+Sua capacidade é de 15 500 0 pés2 / semana; o tempo máximo de manutenção previsto é de 3 %. A perda prevista de papelão no combinador é de 2%; a perda total prevista para todas as operações da fabrica, incluindo o combinador, é de 10%.
+
+Estudo de movimentos e de tempos
+
+Matéria-prima Operagão 1 Operação 2 Operagão 3 Papel Kraft Produgão do papelão Impressão e exe - abra e colagem do papelão na calandra cução das frestas M dobradora.coladora na impressora de corte e vinco t Plataforma de carga 7 Recebimento
+
+Almxarifado
+
+Dobradora - Impressora de corte e vinw
+
+B) Múquina impressora de corte e vinco (Fig. 10) capaz de processar o pre-acabado como mostra a Tab. 4. A impressão será em uma ou duas cores. Mais de duas cores requererri uma repassagem na impressora. A tinta impressora e os carimbos serão fornecidos por terceiros. O tempo de preparação para qualquer tamanho será 30 min.
+
+Ralph M. Barnes
+
+Tamanho Tamanho do papel Velocidade corrugado (em pol) impressora impressora de corte e vinco
+
+Poderão ser feitas caixas (a) grampeadas (b) coladas ou (c) com fitas adesivas. Os blanks das caixas deverão ser grampeados ou fechados com fitas adesivas se tiverem tamanho inferior a 10 " x 30 ou superior a 50 x 103. Todos os de outros tamanhos poderão ser grampeados, colados ou fechados com fita adesiva. O tempo de preparação das máquinas para qualquer ta - manho será 20 min.
+
+Nome do equipamento Combinador Impressora de corte e vinco Dobradora-coladora Caldeira
+
+Equipamento para misturar cola Empilhadeiras Embaladora de aparas Construção civil
+
+Custo por unidade instalada (em dolaies) 750 O00 70 0 60 O00 9 O00
+
+Estudo de movimentos e de tempos 35
+
+CRONOGRAMA Atividude
+
+Projeto da fábrica Construção civil Instalação do equipamento Saneamento dos problemas para início da produção total da fábrica Tempo total
+
+Tempo, em meses
+
+PROJETO DE MÉTODOS DE TRABALHO. O processo relativamente simples de se fabricar uma caixa de papelão corrugado foi usado para mostrar que o homem, a máquina, os materiais e os métodos devem ser todos considerados no projeto de uma fábrica. O projeto deve obedecer certas especificaçôes, tais como volume, refugo, tamanho das caixas e custo do produto acabado. Visto que doze meses é o tempo máximo permitido para o projeto, construção e funcionamento da fábrica em capacidade total, é óbvio que isto não permite uma extensa pesquisa para se deter - himr um método novo de se fazerem as caixas, tais como a moldagem em plástico, fibra de vidro ou borracha em vez de papelão corrugado. Equipamentos e processos atualmente disponíveis teriam de ser usados. Algumas mudanças poderiam ser desenvolvidas no equipamento e no arranjo da fábrica e, certamente, no projeto dos métodos operacionais. Embora seja verdade que há maior liberdade no desenvolvimento de métodos de trabalho para um novo processo do que para um processo que está sendo melhorado, existem sempre numerosas especificaçõa ou res - trições referentes ao tempo e custo do empreendimento.
+
+Projeto de métodos de trabalho - desenvolvimento do método melhorado
+
+Quando um novo produto ou serviço está sendo projetado ou desenvolvido, quase sempre se considera o sistema ou processo que deverá ser usado para fabricar o produto ou proporcionar o scrviço. É neste ponto que existe a grande oportunidade de se usar o projeto do processo e se proporem os melhores sistemas e métodos de produção. Contudo, a experiência mostra que " o método perfeito " não existe. De fato, sempre existem oportunidades para melhorar como também as condições podem mudar. Fatores, tais como volume e qualidade do produto, tipo e preço da matéria-prima e disponibilidade de máquinas e equipamentos, podem diferir daqueles que vigoravam quando se iniciou a produção. Portanto, sempre existe a oportunidade de se melho - rarem os processos e os métodos, até o ponto de se redesenharem o próprio produto e seus com - ponentes (Figs. 12 e 13), bem como padronizar-se e melhorar-se a utilização da matéria-prima
+
+(Fin. 14).. -
+
+Por causa da importância do aspecto da melhoria do projeto de método em toda fase da vida humana. neste livro será dada ênfase considerável ao assunto. O mesmo sistema de solucão de problemas deveria ser usado tanto para se projetar um método de uma atividade já em fun - cionamento quanto um método novo. Isto significa a definição de um dbjetivo, a formulação do problema. Seguem-se a análise do problema, a obtenção de fatos, a determinação de especi - ficações e restrições e a obtenção de informações sobre o volume de produção, as economias anuais em potencial e as economias totais durante o período de fabricação do produto. Contudo, nem sempre é possível ter-se a liberdade desejada. As vezes, são impostas restrições adicionais pela simples razão que a produção está diminuindo. Além disso, também o custo da mudança deve se; considerado.
+
+Na pesquisa de um método melhor, o analista não deve ser influenciado pelo método atual.
+
+Ele deve reconsiderar o problema, sob todos os pcntos de vista, para conseguir o seu objetivo, antes de simplesmente tentar introduzir melhorias no método em estudo.
+
+Notu: o projeto original requeria um corte para chaveta WoodrulT em ambus as pontas, pois o eixo era chavetado à alavanca. O projeto atual requer apenas chaveta em uma das pontas do eixo, pois a outra ponta e soldada à alavanca estampada.

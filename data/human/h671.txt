@@ -1,0 +1,135 @@
+Imagine um mundo sem Control-Z. Assustador, certo? Bem na mídia tradicional, você está sempre preso com os erros que você cometeu. Em rápida lição de hoje de Pintura Digital 101, nós vamos cobrir os benefícios de economia de tempo de camadas de ajuste.
+
+Então, quais são camadas de ajuste?
+
+Camadas de ajuste permitem que você faça ajustes de cores e tons rápida e facilmente.
+
+Mas não são estes para a fotografia?
+
+Técnicas de pintura digital são realmente diferente de retoque de fotos tradicional ou manipulação da foto. A única diferença é que você criar a imagem que você está trabalhando, pintando-a partir do zero. Se você é novo para pintura digital, use fotos de experimentar com diferentes camadas de ajuste, a fim de se familiarizar com eles. Uma vez que você abrir sua mente para os muitos benefícios de camadas de ajuste, você vai colher os frutos incríveis deste meio.
+
+Tipos de camadas de ajuste
+
+Aqui está um rápido resumo de cada camada de ajuste disponível para você no Photoshop.
+
+Brilho contraste
+
+Aumentar ou diminuir as sombras e destaques, ajustando o intervalo de tons em seu trabalho.
+
+Níveis
+
+Corrigir a faixa tonal, ajustando os níveis de intensidade para tons médios, sombras e destaques.
+
+Curves
+
+Tonalidade é representada como um gráfico que você pode ajustar facilmente movendo em torno de pontos no gráfico.
+
+Exposição
+
+Vibrance
+
+Hue / Saturation
+
+Altere as matiz, saturação e níveis de luminosidade para cores individuais ou aplicar ajustes a uma peça inteira.
+
+Equilibrio de cores
+
+Facilmente cor corrigir o seu trabalho global, ajustando as cores para as sombras, tons médios e realces.
+
+Preto branco
+
+Converter uma imagem em tons de cinza (preto e branco) enquanto controla como as cores individuais são afetados pela conversão.
+
+Filtro de Fotos
+
+Imitar o efeito da aplicação de um filtro de cor para uma lente de câmera, a fim de ajustar o equilíbrio de cores e temperatura de cor.
+
+Channel Mixer
+
+Facilmente modificar os componentes em escala de cinza de canais de cores selecionadas.
+
+Cor Lookup
+
+Aplicar cor muda para o seu trabalho, carregando diferentes " looks ".
+
+Invertido
+
+Crie uma foto efeito negativo rápida e facilmente.
+
+Posterize
+
+Aplicar um efeito de poster-like plana, reduzindo o número de cores em seu trabalho.
+
+Limiar
+
+Converta o seu trabalho em alto contraste imagens pretas e brancas.
+
+Gradient Map
+
+Aplique efeitos de cor mapeando uma gama de tons de cinza para um preenchimento gradiente específico.
+
+Cor seletiva
+
+Aplicar técnicas de correção de cores semelhantes aos scanners high-end e programas de separação.
+
+Sombras / Destaques
+
+Cor correta e corrigir imagens com problemas de iluminação fortes nas costas.
+
+HDR Toning
+
+Aplicar toda a gama de configurações de exposição HDR contraste com suas imagens.
+
+Variações
+
+Selecionar rapidamente diferentes variações de cores para o seu trabalho.
+
+Desaturate
+
+Permanentemente converter seu trabalho em escala de cinza, mas manter o mesmo modo de cor.
+
+Combinar Cores
+
+Correspondência de cores entre várias imagens, camadas ou seleções.
+
+Substitua a cores
+
+Substituir rapidamente cores específicas com novos valores.
+
+Igualar
+
+Fazer ajustes de tons fáceis redistribuindo valores de brilho.
+
+O que eles podem ensinar sobre sua arte?
+
+Você já ouviu falar da idéia de " treinamento de seus olhos " quando se trata de arte? Bem, isso basicamente significa que à medida que os seus conjuntos de habilidades melhorar, você reconhecer problemas comuns em seu trabalho muito mais rápido. Depois de descobrir o que está errado, você pode facilmente aplicar as técnicas adequadas para fazer a sua arte melhor. Aqui estão algumas coisas que você pode aprender sobre sua arte, usando camadas de ajuste:
+
+Reconhecer problemas com um esquema de cores rapidamente.
+
+Superar cores sem graça, melhorando a intensidade da cor.
+
+Substituir cores com melhores opções de cores facilmente.
+
+Melhorar o impacto global do seu trabalho aplicando efeitos de cores únicas.
+
+Como editar pinturas com camadas de ajuste
+
+Agora, devo avisá-lo. As camadas de ajuste pode ser bastante viciante. Eles tornam-se naturalmente uma parte de seu fluxo de trabalho digital da pintura e eles vão mudar a maneira como você vê a sua arte para sempre. Aqui estão algumas dicas rápidas para melhorar a sua próxima pintura digital:
+
+Ajustar cores Rapidamente
+
+Eu sempre gosto de manter minhas cores base em camadas separadas apenas no caso de eu não estou sentindo bastante o esquema de cores. Se for necessário, eu posso facilmente alterar qualquer cor que eu quero com Hue / Saturation. Selecione a camada e vá em Image &gt; Adjustments &gt; Hue / Saturation. Use os diferentes controles deslizantes para ajustar o Matiz e experimentar com Saturação e Brilho para obter a cor exata que você precisa.
+
+Melhorar a clareza ea intensidade do seu Paintings
+
+No início, suas pinturas será ou muito escura, muito clara, ou apenas de maneira geral muito maçante. Mas vai levar algum tempo para treinar seu olho para reconhecer estes problemas comuns. Portanto, uma das maiores lições que você precisa aprender é como ajustar a tonalidade geral da sua pintura. Iniciar uma nova pintura ou abra um velho em Photoshop. Vá para Image &gt; Adjustments &gt; Levels e usar os controles deslizantes para ajustar as sombras, tons de idade, ou Destaques. Observe a diferença imediata? Seja cuidadoso com suas alterações que-você pode totalmente exagerar com esta etapa.
+
+Anúncio
+
+Aplicar Super Color Effects
+
+Andy Warhol é famoso por sua obras de arte coloridas. Mas se você for como eu, pegando esquemas de cores interessantes apenas não vem naturalmente. Na verdade, eu estava com tanto medo de cor no início que muitas vezes eu pintei apenas em escala de cinza. Superar seus medos associados com a cor e você nunca vai olhar para trás. Meu camada de ajuste favorito para isso é Color Balance. Assim como antes, use os controles deslizantes para ajustar os diferentes matizes em seu trabalho para o máximo em correção de cor.
+
+Conclusão
+
+Frustração é natural, mesmo necessário para a criação de arte. No entanto, o Photoshop é embalado com ferramentas incríveis que com certeza vai transformar o seu trabalho. A experimentação é seu amigo! Então, para conhecer os prós e contras de cada um e descobrir quais são o seu go-to de favoritos. Se você tiver quaisquer perguntas em tudo, sinta-se livre para deixá-los nos comentários. E como sempre, boa sorte!

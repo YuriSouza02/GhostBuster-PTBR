@@ -1,0 +1,101 @@
+09 Sistemas de Trem de Pouso
+
+O pino de medição é forçado através do orifício e, devido ao seu formato irregular, controla a razão do fluxo do fluido em todos os pontos de golpe de compressão. Desta maneira, a maior quantidade possível de calor é dissipada através das paredes do amortecedor. Ao final do golpe, ao ser atingido o ponto mais inferior, o ar sob pressão é mais comprimido, limitando a compressão do choque do amortecedor.
+
+Figura 9-6 Operação do amortecedor.
+
+Se não houver quantidade suficiente de fluido e / ou ar no conjunto, a compressão do choque não será limitada, e o amortecedor ficará “ em baixo ”.
+
+O golpe de extensão ocorrerá no final do golpe de compressão, quando a energia estocada no ar comprimido ocasiona o início do movimento da aeronave para cima em relação ao solo e as rodas. Neste momento, o ar comprimido atua como uma mola para retornar o amortecedor ao normal. E é neste ponto que o efeito de restrição ou redução é produzido, forçando o fluido a retornar através das restrições do mecanismo de retardo.
+
+Se esta extensão não for restringida, a aeronave reagirá rapidamente tendendo a oscilar para cima e para baixo devido a ação do ar comprimido. Uma luva, espaçador, ou anel batente incorporado ao amortecedor limita o golpe de extensão.
+
+Para uma eficiente operação do amortecedor, o adequado nível de óleo e de pressão de ar, deve ser mantido. Para checar o nível do fluido, o amortecedor deve estar sem pressão de ar e na posição totalmente retraído.
+
+A descompressão de um amortecedor pode ser uma operação perigosa a não ser que o pessoal encarregado do reabastecimento esteja complemente familiarizado com as válvulas de ar de alta pressão. Observa-se todas as necessárias precauções de segurança. As instruções do fabricante, quanto as adequadas técnicas de descompressão, são consultadas.
+
+Figura 9-7 Válvulas de alta pressão de ar.
+
+Dois dos vários tipos de válvulas de ar de alta pressão de uso normal em amortecedores estão ilustrados na figura 9-7. Embora as duas válvulas de ar sejam intercambiáveis, elas possuem diferenças importantes em sua construção. Uma válvula (figura 9-7A) contém uma outra válvula, e tem ainda uma porca sextavada de 5 / 8 de polegada. A outra válvula de ar (figura 9-7B) não tem outra válvula incorporada, e a porca sextavada é de ¾ de polegada.
+
+Reabastecimento de amortecedores
+
+Os procedimentos a seguir são típicos para a descompressão de um amortecedor, reabastecimento com fluido hidráulico, e pressurização com ar comprimido (figura 9-8):
+
+(1) Posicione a aeronave para que os amortecedores estejam na posição de operação normal no solo. Certifique-se de que pessoal, bancadas e outros obstáculos não estão próximos da aeronave. Algumas aeronaves devem ser colocadas nos macacos para o reabastecimento dos amortecedores.
+
+(2) Remover a cobertura da válvula de ar (figura 9-8A).
+
+(3) Checar com uma chave de boca se a porca hexagonal está apertada (figura 9 - 8B).
+
+(4) Se a válvula de ar for equipada com uma outra válvula interna, alivie qualquer pressão que possa estar localizada entre a válvula interna e a sede da válvula, pressionando a válvula interna (figura 9 - 8C). Mantenha-se sempre lateralmente afastado da válvula, porque a alta pressão do ar poderá causar um sério acidente, como, por exemplo, a perda da visão.
+
+(5) Remover a válvula interna (figura 9-8D).
+
+(6) Alivie a pressão de ar do amortecedor, girando lentamente a porca de fixação no sentido anti-horário (figura 9-8E).
+
+(7) Assegure-se de que o amortecedor se comprime quando a pressão de ar é
+
+aliviada. Em alguns casos, pode ser necessário balançar a aeronave após aliviar a pressão de ar para assegurar a compressão do amortecedor.
+
+(8) Quando o amortecedor estiver totalmente comprimido, o conjunto da válvula de ar pode ser removido (figura 9-8F). (9) Reabasteça o amortecedor, com o fluido hidráulico adequado, até o nível da abertura de fixação da válvula de ar. (10) Reinstale o conjunto da válvula de ar, usando um novo anel de vedação (O ring). Aplique na válvula de ar o valor de torque recomendado nas instruções aplicáveis do fabricante.
+
+(1) Instale a válvula interna de ar.
+
+Figura 9-8 Sequência do abastecimento de amortecedor.
+
+(12) Usando uma fonte de alta pressão de ar seco ou nitrogênio, aplique pressão pela válvula de ar. Garrafas de ar comprimido não deverão ser usadas para inflar amortecedores. Em alguns amortecedores, a correta quantidade de inflação é determinada pelo uso de um indicador de alta pressão de ar; em outros, é determinada pela extensão do amortecedor, medida em polegadas, entre dois pontos da perna de força. O procedimento correto é normalmente encontrado na chapa de instrução fixada no amortecedor. Os amortecedores devem ser inflados, sempre vagarosamente, para evitar excessivo aquecimento e super inflação.
+
+(13) Aperte a porca hexagonal usando os valores de torque especificados nas aplicáveis instruções do fabricante. (14) Remova a conexão do compressor de ar e instale a capa da válvula. Aperte a capa da válvula apenas com os dedos. Sangria dos amortecedores
+
+Se o nível de fluido de um amortecedor tornar-se extremamente baixo, ou se por alguma outra razão, o ar ficar bloqueado no cilindro do amortecedor, pode ser necessário fazer uma sangria durante a operação de reabastecimento.
+
+A sangria é normalmente executada com a aeronave suspensa nos macacos. Nesta posição os amortecedores podem ser estendidos e comprimidos durante a operação de reabastecimento, expelindo assim, todo o ar aprisionado. Os procedimentos de uma sangria típica são apresentados a seguir:
+
+(1) Construa uma tubulação flexível, contendo uma conexão adaptável à cobertura de abastecimento do amortecedor, à prova de vazamento ou entrada de ar. O comprimento da tubulação deverá ser o bastante para atingir o solo, com a aeronave nos macacos estando conectada ao ponto de reabastecimento do amortecedor.
+
+(2) Levante a aeronave nos macacos até que os amortecedores fiquem totalmente estendidos.
+
+(3) Alivie a pressão de ar do amortecedor que será sangrado.
+
+(4) Remova o conjunto da válvula de ar.
+
+(5) Reabasteça o amortecedor com o fluido hidráulico adequado, até o nível da abertura de fixação da válvula de ar.
+
+(6) Conecte a tubulação flexível na abertura de abastecimento, e a outra extremidade livre deve ser colocada em um recipiente contendo fluido hidráulico limpo, certificando-se de que a extremidade do tubo esteja abaixo da superfície do fluido.
+
+(7) Coloque um macaco de roda, ou de eixo, no ponto de levantamento da perna de força. Comprima e estenda o amortecedor totalmente, levantando e abaixando o macaco até que o fluxo de bolhas de ar do amortecedor esteja completamente paralisado. Comprima o amortecedor lentamente e permita que ele se estenda pelo seu próprio peso. (8) Remova o macaco de roda (ou de eixo), baixe a aeronave e remova os outros macacos.
+
+(9) Remova o tubo de sangria do amortecedor. (10) Instale a válvula de ar e infle o amortecedor.
+
+Figura 9-9 Sangria de amortecdor.
+
+Os amortecedores deverão ser inspecionados regularmente quanto a vazamentos de fluido e extensão adequada. A porção exposta do pistão do amortecedor deverá ser limpa diariamente e inspecionada cuidadosamente quanto a riscos e corrosão.
+
+A perna de força principal consiste de vários componentes que possibilitam sua função. Os componentes típicos são a tesoura de torção, mecanismos de retração elétricos e hidráulicos e indicadores da posição do trem.
+
+Alinhamento
+
+As tesouras de torção (figura 9-10) mantêm as pernas de força direcionadas para a frente; uma das tesouras é fixada ao cilindro do amortecedor, enquanto a outra está fixada ao pistão. As tesouras são articuladas no centro, para que o pistão possa mover-se no cilindro para cima e para baixo.
+
+Figura 9-10 Braços de torque.
+
+Suporte
+
+Para prender a perna de força principal na estrutura da aeronave, normalmente é empregado um munhão e suportes (figura 9-1). Este arranjo é construído para permitir a torção para frente ou para trás como necessário, quando o trem de pouso estiver sendo recolhido.
+
+Figura 9-1 Montagem do munhão e suportes.
+
+Para evitar essa ação durante o movimento da aeronave no solo, vários tipos de hastes e tirantes são usados, um deles é o tirante contra o arrasto (drag strut).
+
+O parte superior do tirante contra o arrasto (figura 9-12) está conectada a estrutura da aeronave, enquanto a parte inferior está conectada à perna de força. O tirante contra o arrasto é articulado para que as pernas de força possam ser recolhidas.
+
+Figura 9-12 Ligações dos montantes de arrasto. Sistema elétrico de retração do trem de pouso
+
+Um sistema elétrico de retração do trem de pouso, tal como o mostrado na figura 9-13, tem as seguintes características:
+
+(1) Um motor para converter energia elétrica em movimento rotativo.
+
+(2) Um sistema de engrenagens de redução para reduzir a velocidade do motor, aumentando, assim, a força de rotação.
+
+(3) Outras engrenagens para transformarem o movimento de rotação (a uma velocidade reduzida) em movimento de vaivém.

@@ -1,0 +1,87 @@
+TODOS OS DIREITOS RESERVADOS. Proibida a reprodução total ou parcial, por qualquer meio ou processo, especialmente por sistemas gráficos, microfílmicos, fotográficos, reprográficos, fonográficos e videográficos. Vedada a memorização e / ou a recuperação total ou parcial em qualquer sistema de processamento de dados e a inclusão de qualquer parte da obra em qualquer programa juscibernético. Essas proibições aplicamse também às características gráficas da obra e à sua editoração.
+
+Copyright Inara Roberta Leal, Marcelo Tabarelli e José Maria Cardoso da Silva
+
+Capítulo 19. Variáveis múltiplas e desenho de unidades de conservação: uma prática urgente para a Caatinga (André
+
+Cardoso da Silva)
+
+7
+
+Capítulo 20. Áreas e ações prioritárias para a conservação da biodiversidade da Caatinga (Marcelo Tabarelli &amp; José Maria Autores..................................................................................... 797
+
+Sumário VIII
+
+Prefácio
+
+Prefácio
+
+Para falar da Caatinga antes de mais nada há que se despir de alguns preconceitos, principalmente daqueles relacionados aos aspectos da pobreza paisagística e da biodiversidade, características adotadas por quem desconhece a riqueza e importância da “ Mata Branca ”.
+
+O desafio proposto pelos autores desta obra é mais um esforço no sentido de agregar contribuições tanto dos cidadãos comuns como de cientistas e estudiosos que, de uma forma ou de outra, primeiro analisam a Caatinga com os olhos do coração, para, num segundo momento, conhecer os seus segredos com os olhos da razão.
+
+Embora a diversidade de plantas e animais em ambientes áridos e semi-áridos seja menor que nas luxuriantes florestas tropicais, os desertos apresentam plantas e animais adaptados a suas condições extremas, o que os torna ambientes com alta taxa de endemismos de fauna e flora.
+
+No Brasil, não existem desertos, mas uma região semi-árida, com características e espécies únicas. A Caatinga é o único bioma restrito ao território brasileiro, ocupando basicamente a Região Nordeste, com algumas áreas no Estado de Minas Gerais.
+
+A vegetação da Caatinga não apresenta a exuberância verde das florestas tropicais úmidas e o aspecto seco das fisionomias dominadas por cactos e arbustos sugere uma baixa diversificação da fauna e flora. Para desvendar sua riqueza, é necessário um olhar mais atento, mais aberto. Assim ela revela sua grande biodiversidade, sua relevância biológica e sua beleza peculiar.
+
+Prefácio
+
+Merece destaque a multiplicidade de comunidades vegetais, formadas por uma gama de combinações entre tipos edáficos e variações microclimáticas. São inúmeras e de grande interesse a variedade de estratégias para sobreviverem aos períodos de carência de chuvas que as espécies apresentam. Muitas plantas perdem suas folhas para reduzir a perda de água nos períodos de estresse hídrico, renovando-as quando as chuvas chegam de uma forma tão rápida e espetacular que a paisagem muda quase que da noite para o dia; diversas ervas apresentam ciclos de vida anuais, crescendo e florescendo no período das águas; os cactos e bromélias acumulam água em seus tecidos e há uma predominância de arbustos e arvoretas na paisagem. Além disso, existe na Caatinga uma proporção expressiva de plantas endêmicas. Diversas destas plantas são comumente utilizadas pela população por suas propriedades terapêuticas.
+
+Dentre a fauna, os répteis e anfíbios merecem destaque. São conhecidas para a região semi-árida 97 espécies de répteis e 45 de anfíbios. No que se refere às aves, existem espécies endêmicas e a riqueza de uma mesma localidade pode ultrapassar 200 espécies. Poucos são os mamíferos endêmicos da Caatinga, mas nesta região muito ainda está para se descobrir, aguardando a realização de mais estudos.
+
+Contrastando com a relevância biológica da Caatinga, o bioma pode ser considerado um dos mais ameaçados do Brasil. Grande parte de sua superfície já foi bastante modificada pela utilização e ocupação humana e ainda muitos estados são carentes de medidas mais efetivas de conservação da diversidade, como a criação de unidades de conservação de proteção integral. Hoje em dia já é muito difícil encontrar remanescentes da vegetação nativa maiores que 10 mil hectares e os mais expressivos estão nos estados da Bahia e Piauí.
+
+Prefácio
+
+A feliz iniciativa de reunir as informações obtidas em outros estudos para compor os capítulos deste livro é, antes de mais nada, uma maneira de se desfazer o mito de que a Caatinga é um bioma pobre quanto à biodiversidade e importância biológica e, a partir daí, incentivar a busca de novos conhecimentos e a definição de estratégias e mecanismos que garantam a conservação efetiva e eficiente da rica biodiversidade que compõe este bioma e dos quase 30 milhões de cidadãos que vivem e dependem da sua boa qualidade.
+
+O tratamento dispensado à Caatinga nesta obra, retrata a sensibilidade dos autores em enxergarem o diferente com respeito e como uma oportunidade de enriquecimento do conhecimento humano sobre todos os aspectos que um bioma tão singular pode proporcionar.
+
+Marcus Luiz Barroso Barros
+
+Presidente do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis
+
+Brasília, DF
+
+Prefácio XII
+
+Introdução
+
+Inara R. Leal, Marcelo Tabarelli &amp; José Maria Cardoso da Silva
+
+O estudo e a conservação da diversidade biológica da Caatinga é um dos maiores desafios da ciência brasileira. Há vários motivos para isto. Primeiro, a Caatinga é a única grande região natural brasileira cujos limites estão inteiramente restritos ao território nacional. Segundo, a Caatinga é proporcionalmente a menos estudada entre as regiões naturais brasileiras, com grande parte do esforço científico estando concentrado em alguns poucos pontos em torno das principais cidades da região. Terceiro, a Caatinga é a região natural brasileira menos protegida, pois as unidades de conservação cobrem menos de 2% do seu território. Quarto, a Caatinga continua passando por um extenso processo de alteração e deterioração ambiental provocado pelo uso insustentável dos seus recursos naturais, o que está levando à rápida perda de espécies únicas, à eliminação de processos ecológicos chaves e à formação de extensos núcleos de desertificação em vários setores da região.
+
+Para ampliar o interesse da comunidade científica pela Caatinga é necessário estruturar o conhecimento já existente em um formato adequado para permitir a identificação e compreensão dos grandes
+
+I. R. Leal et al.
+
+padrões e processos ecológicos e evolutivos que operam na região. Este livro é um caminho nessa direção. Para compô-lo, reunimos informações de quatro fontes principais: (a) estudos desenvolvidos durante o projeto “ Padrões de Biodiversidade como Instrumento de Gestão Ambiental na Caatinga ”, financiado pelo Programa Nordeste de Pesquisa e Pós-Graduação, do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq); (b) estudos desenvolvidos no Programa Xingó entre 1999 e 2001 e apoiados através do convênio entre o CNPq e a Companhia Hidroelétrica do São Francisco (CHESF); (c) alguns relatórios temáticos preparados para o subprojeto “ Avaliação e Identificação de Áreas Prioritárias, Utilização Sustentável e Repartição de Benefícios da Biodiversidade do bioma Caatinga ”, patrocinado pelo Ministério do Meio Ambiente e (d) artigos independentes produzidos especialmente para esta obra.
+
+O livro foi dividido em quatro seções. A primeira seção apresenta seis capítulos sobre os grandes padrões de diversidade e endemismo em diferentes grupos de organismos (plantas lenhosas, abelhas, peixes, répteis, anfíbios, aves e mamíferos) na Caatinga. Esta seção é uma excelente introdução para todos os interessados na origem e evolução da biota da Caatinga. A segunda seção é composta por cinco capítulos que apresentam os padrões e processos responsáveis pelas diferenças na diversidade e composição das espécies em plantas lenhosas, coleópteros, formigas, lagartos e anfisbenídeos em uma escala local, ou seja, entre os diferentes tipos de habitats existentes em uma região delimitada da Caatinga. Estes estudos jogam por terra a idéia de uma caatinga homogênea e pouco diversa e abrem a possibilidade para um novo paradigma sobre a heterogeneidade
+
+Introdução ambiental nesta escala espacial na região. A terceira seção apresenta seis capítulos sobre os principais processos ecológicos responsáveis pela manutenção da diversidade atual de plantas na Caatinga, tais como polinização, dispersão, germinação e crescimento, fenologia e herbivoria. Estes capítulos são essenciais para compreender como as relações entre plantas e animais interagem de forma positiva para manter ou mesmo reduzir (no caso da herbivoria por caprinos, um conjunto de espécies exóticas à região) a diversidade. Por fim, a quarta seção, composta por três capítulos, apresenta um conjunto de propostas para balizar estratégias eficientes de conservação para a Caatinga, levando em conta critérios internacionais amplamente aceitos para o desenho de sistemas adequados de áreas protegidas, tais como: (a) representatividade e balanço; (b) adequabilidade; (c) coerência e complementaridade; (d) consistência; e (e) efetividade de custo, eficiência e eqüidade.
+
+Esperamos que este livro seja suficiente para refutar de uma vez por todas a falsa noção de que a Caatinga é uma região pobre em espécies e endemismos, e, por isso, homogênea e desinteressante para pesquisas que visam compreender os intricados processos evolutivos e ecológicos que deram origem e ajudam a manter a extraordinária diversidade biológica sul-americana. Além disso, esperamos que, a partir das informações apresentadas neste livro, a sociedade brasileira passe a reconhecer a Caatinga como um dos seus mais importantes patrimônios naturais e que promova um grande esforço para expandir consideravelmente o sistema de unidades de conservação na região. Gostaríamos de agradecer ao CNPq pelo financiamento do projeto que deu origem a esta obra, a Editora da Universidade Federal de
+
+I. R. Leal et al.
+
+Pernambuco pela diagramação e impressão do livro, aos autores por atender ao nosso convite e aos inúmeros revisores pela extraordinária contribuição à qualidade desta obra. Gostaríamos de agradecer, também, ao Centro de Pesquisas Ambientais do Nordeste, a Conservation International do Brasil e a The Nature Conservancy pelo apoio a publicação desta obra.
+
+Introdução XVII
+
+Padrões de Diversidade e Distribuição de Espécies em Escala Regional
+
+D. E. Prado 2
+
+1. As Caatingas da América do Sul
+
+Darién E. Prado
+
+Introdução
+
+A província das Caatingas no nordeste do Brasil estende-se de 2º54 ’ a 17º21 ’ S (estimada em cerca de 800.0 km2 pelo IBGE 1985) e inclui os estados do Ceará, Rio Grande do Norte, a maior parte da Paraíba e Pernambuco, sudeste do Piauí, oeste de Alagoas e Sergipe, região norte e central da Bahia e uma faixa estendendose em Minas Gerais seguindo o rio São Francisco, juntamente com um enclave no vale seco da região média do rio Jequitinhonha (Figura 1). A ilha de Fernando de Noronha também deve ser incluída (Andrade-Lima 1981).
+
+O nome “ caatinga ” é de origem Tupi-Guarani e significa “ floresta branca”1, que certamente caracteriza bem o aspecto da vegetação na estação seca, quando as folhas caem (Albuquerque &amp; Bandeira 1995) e apenas os troncos brancos e brilhosos das árvores e arbustos permanecem na paisagem seca. Martius se refere às Caatingas como Hamadryades ou pelas frases descritivas “ silva horrida ” ou “ silva aestu aphylla ”, a última (a floresta sem folhas no verão) seguindo o costume local de tratar a estação chuvosa das

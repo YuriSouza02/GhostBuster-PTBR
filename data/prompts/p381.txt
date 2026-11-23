@@ -1,0 +1,1 @@
+Analise o dimensionamento e cálculo da vazão de um orifício retangular em barragem de cheia, considerando diferentes cotas de soleira, fundo do canal e nível do reservatório.

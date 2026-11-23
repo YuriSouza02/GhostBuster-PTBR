@@ -1,0 +1,69 @@
+Páginas
+
+sexta-feira, 22 de fevereiro de 2013
+
+Como pintar digitalmente Sci-fi arte
+
+Como pintar digitalmente Sci-fi arte
+
+Publicado em:
+
+Dicas e Tutoriais, porAdam Smith
+
+Dominar o seu conceito de arte usando o Photoshop
+
+Se você gosta de Sci-fi arte e pintura digital, então este é o tutorial para você!
+
+Explorar formas de aplicar diversas ferramentas para alcançar efeitos de especialistas - incluindo a ferramenta Pen, estilos de pincel, máscaras de corte, a ferramenta Gradiente e da ferramenta de transformação.
+
+Conceito de arte
+
+Antes de iniciar a imagem, precisamos de algumas imagens de arte aeronaves que se adequar ao conceito.Nós estaremos usando uma escova dura e sólida a ferramenta Lasso para fazer diferentes tipos de formas e formas para desenhar.Você pode pesquisar online e encontrar uma série de referências de aviões grandes de usar.
+
+Enquadrar a imagem
+
+Agora devemos enquadrar nossos elementos.Vamos usar alguns pincéis padrão com a opção dinâmico ligado para fazer uma composição projecto.É vital para inverter a imagem horizontalmente para verificar a composição é certo.Também desenhar o contorno da aeronave para o traço mais tarde usando a ferramenta Pen.
+
+O céu e as nuvens Composite
+
+Para o céu, vamos fazer uma camada de cor lisa azul-céu e usar a ferramenta de gradiente com duas cores.As nuvens são imagens PNG que foram ajustados usando a ferramenta Tweak.Depois disso, vamos adicionar um filtro Motion Blur com uma força de 20% para produzir alguma energia para o Mac-3 avião.
+
+Use a máscara de corte
+
+O objectivo das formas que fizemos no passo anterior é para a máscara de recorte, onde podemos adicionar tantas camadas como gostamos sem se preocupar quaisquer pixels que são pintados para o exterior do que a forma.Para trazer a máscara de corte, simplesmente segure Opt / Alt entre a camada de forma e camada pintada.Você vai conhecer a máscara de corte está trabalhando, se há uma seta apontando para baixo para a camada de forma.
+
+Faça Formas
+
+Vamos agora usar a ferramenta Pen para fazer as formas das peças da aeronave.Criar essas formas é útil para a nossa máscara de corte mais tarde.Usando a ferramenta Caneta é fácil, basta seguir a forma e quando você quer uma curvw Snooth bateu Opt / Alt e então voltar para o último ponto e liberá-lo.Depois disso, você pode fazer uma curva legal, com base no último ponto teh.Quando terminar, pressione Opt / Alt + Delete para preencher a forma com a cor.
+
+Insira sombras
+
+Agora vamos preencher a uma formas por um.Basta pressionar o ícone do pixel bloqueio em seguida, bateu e segure Opt / Alt + Del para preencher a forma com branco.Depois disso, vamos adicionar uma camada usando uma máscara de recorte e use um pincel de arestas duras com Transferência e opções de suavização ligado.Em seguida, precisamos diminuir a opacidade do pincel para 30% e muito gradualmente pintar um tom de cinza definido para multiplicar até chegarmos a sombra melhor possível.
+
+Aplicar a ferramenta gradiente
+
+Outra ferramenta que vamos utilizar é a ferramenta Gradiente (G), o que é ótimo para a criação de sombras agradáveis, destaques e efeitos matiz de óculos.Faça uma nova camada dentro de uma máscara de corte, clique na opção para a ferramenta Gradiente (veja a imagem), então escolha um tom de branco para ambos os gradientes.
+
+Adicionar alguns detalhes
+
+Para adicionar detalhes para o Mac-3, vamos usar a ferramenta Pen para formar o desenho baseado no esboço.Nós vamos usar as mesmas técnicas como no Passo 4, mas desta vez para o projeto.Nós não vamos estar usando uma máscara de corte na forma que forma a parte de trás da cabine, porque, se não fizer isso vai levar mais tempo para rastreá-lo.
+
+Inserir linhas
+
+Aplicando linhas usando a ferramenta Pen nos permite trabalhar mais rápido e com mais precisão sobre os vincos.Adicione uma nova camada, selecione a ferramenta Pen, em seguida, traçar a linha do esboço.Após rastreamento, escolha a ferramenta Pincel e preencha o caminho com uma pincelada preta.Para adicionar destaques para o vinco, simplesmente duplicar o vinco preto e preencha com um tom adequado branco.
+
+Use motion blur
+
+Agora estamos quase a acabar com a imagem, é hora de fazer o efeito de Sonic Boom.A primeira coisa que vamos fazer é formar a forma do estrondo sônico usando a ferramenta Pen, duplique a camada para outra na parte de trás.Vá para Filter &gt; Blur &gt; Motion Blur defina o ângulo de 90 e Distância para 220 pixels, para obter uma explosão poderosa de energia.Após isso, vamos adicionar um pouco de gradiente e camadas pintadas para trazer ainda mais profundidade e sombreamento.
+
+Utilize algum destaque e opções de especular
+
+Adicionando especular e destaques pode ser feito de diferentes maneiras, mas vamos usar a ferramenta Pen para produzir a boa forma mostrada na imagem.Depois de usar a ferramenta Pen, bateu Cmd / Ctrl + Return no teclado para preencher a forma com a cor, em seguida, desmarque segurando Cmd / Ctrl + D.Agora que estamos a fazer, vamos aplicar o filtro Motion Blur e Smudge pincel para suavizar as bordas.
+
+Duplicar o mac-3
+
+Para fazer outra Mac-3, ocultar as camadas de fundo e mostrar apenas as camadas que deseja mesclar.Para mesclar as camadas visíveis segurar Cmd / Ctrl + Shift + Opt / Alt + E, você vai perceber que vai fazer uma nova camada.Agora redimensionar-lo usando a ferramenta Transformação e segure Shift para que você não irá distorcer a imagem, reduzindo as.Adicionar um filtro Gaussian Blur para o fundo da aeronave para adicionar profundidade e usar uma escova simples rodada para o fumo.
+
+Corrigir as cores
+
+Para a correção de cores que vai usar Color Efex Pro 4, um muito interessante plug-in para o Photoshop com predefinições diferentes de filtros de cor.Para cor correta, sem destruir as camadas originais, vamos unir as imagens segurando Cmd / Ctrl + Shift + Opt / Alt + E, produzindo uma nova camada.Vá para Filter &gt; Nik &gt; Color Efex, escolha Cruze Processamento seguida, selecione o processo de cor ideal.Insira uma curva para mais contraste, com uma entrada de 114 e 138 de saída.

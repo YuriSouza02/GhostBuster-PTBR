@@ -1,0 +1,1 @@
+Explique os conceitos de sistema, volume de controle e regimes de escoamento, aplicando‑os ao cálculo da taxa de variação do nível d’água em um reservatório drenado e da variação instantânea de volume em um recipiente deformável.

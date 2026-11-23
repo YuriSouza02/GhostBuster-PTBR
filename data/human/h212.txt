@@ -1,0 +1,89 @@
+Dedico este trabalho a todos os colegas professorese a todos os ex-alunos do Ensino Básico e do Ensino Superior.
+
+Prefácio
+
+De há muito é minha intenção escrever um manual de Língua Latina, destinado a alunos dos cursos de Letras, de Filosofia, de Teologia, a estudiosos e amantes da Língua Portuguesa e, mesmo, para acadêmicos de Direito. O objetivo precípuo é despertar o uso do raciocínio, hodiernamente, tão deixado de lado, em virtude do excesso de recursos áudio-visuais, virtuais, com ênfase especial à Internet. Isso tudo é muito importante, simplesmente enquanto meios, modos ou maneiras do processo ensino-aprendizagem. Com tantas facilidades, os alunos, em sua grande maioria, em todo e qualquer curso, têm por obrigação e, infelizmente, constata-se muito tal verossimilidade, fazer as pesquisas, os trabalhos escolares e trocá-los por uma nota ou conceito. Alguns encomendam o trabalho ou pesquisa e nem sequer os lêem. Conseguem o almejado e passam de ano e... recebem o diploma, formam-se. Então, para muitos, não se estuda para aprender, mas para passar de ano, para se formar.
+
+O latim obriga o aluno a raciocinar. Com o passar das aulas, a obrigação vai sendo substituída por gosto, por prazer. Depois é um prazer de arte. A arte de raciocinar. Daí o nome dado a este manual: Latim: aarte de raciocinar. Não é possível que se investigue, que se aprenda, que se prossiga no aprendizado sem que se raciocine. Aplica-se tal validade a qualquer aprendizagem. Se não se pondere, se não se reflita, se não se sirva da razão não há como se ter conhecimento, como se ficar sabendo, como se instruir. O latim é fonte desse tirocínio. Isso em virtude de que se não se pensar, com critérios lingüísticos, não se falará ou não se escreverá em latim, dado que para tanto é mister que se analise, mentalmente, as funções sintáticas das palavras nas orações, correlacionando cada função sintática com os casos correspondentes a cada declinação, dentro do seu número e de seu gênero, levando-se em consideração que, na língua dos Césares, temos três gêneros: masculino, feminino e neutro.
+
+Diz-se que um bom aluno de latim será um bom matemático, um ótimo engenheiro civil, um excelente aprendiz de línguas românicas ou neolatinas. É comum ouvir-se propalar que indivíduos, mesmo não gostando de matemática, mas por terem sido bons alunos de latim, saíam-se sempre muito bem naquela disciplina, por força de que esta os levava ao raciocínio. Assim, em alguns cursos de engenharia civil de certos países do primeiro mundo, segundo pesquisas, ainda que a língua oficial não seja românica, é imprescindível que haja o ensino obrigatório do latim, por um bom número de anos.
+
+É notório que o aprendizado de línguas românicas tem no latim o seu elemento principal, ou seja, a sua raiz. A estrutura lógica da gramática latina é a coerência das gramáticas daquelas línguas. Desta forma, quem é bem estruturado na gramática latina, aprenderá com facilidade línguas como o português, o espanhol, o italiano, o francês, o romeno e outras.
+
+De modo especial, para os alunos de português que não conseguem entender a sintaxe da língua, máxime a própria análise sintática, é recomendado que estudem e aprendam, pelo menos, algumas noções básicas de latim. Conduzir-se-ão, com isso, por si próprios e de bom gosto ao aprendizado consciente e de coerência da língua materna, desvendando-lhe a beleza, os inumeráveis recursos fonéticos, morfológicos, sintáticos, prosódicos, semânticos, etimológicos, poéticos e outros tantos. Este é o meu desejo.
+
+Enfatiza-se muito, neste manual, a análise sintática, quer na tradução quer na versão de frases, através de inúmeros exercícios. Normalmente, antes dos exercícios, há um vocabulário e no final do livro estão um pequeno dicionário latino-português e um pequeno dicionário português-latino. Isso para facilitar o estudante, pois se for um exercício de tradução, ele consultará o primeiro dicionário; se for versão, o segundo. A primeira parte da obra é Gramática Latina; a segunda, Provérbios e expressões latinas; a terceira, o Hymnus Brasiliensis (Hino Nacional); a quarta, os dicionários mencionados; a quinta, a Bibliografia.
+
+Naôr Rocha Guimarães
+
+Introdução
+
+A família lingüística indo-européia ou ariana é a mais importante entre as muitas famílias lingüísticas do mundo. Os árias (segundo se consta, descendentes de Jafet, filho de Noé) saíram do centro da Ásia e invadiram a Europa. Formaram-se e fixaram-se, em várias partes do continente, muitas tribos com línguas diferentes, porém todas estruturadas na família lingüística indo-européia. A língua comum era o sânscrito (hoje língua morta), com dois ramos: um, asiático (o indo); o outro, europeu.
+
+No ramo asiático, destacam-se o índico e o irânico; no europeu, o heleno, o itálico, o célltico, o germânico, o eslavo e o lético. O latim é formado do itálico, juntamente com o sabélico, o úmbrio, o volsco, o osco e o falisco. As línguas indo-européias são flexivas, isto é, têm declinações e conjugações, diferentes daslínguas monossilábicas (com raízes simples, justapostas) e das aglutinantes (há apenas prefixos e sufixos, sem raízes, em geral, línguas de selvagens).
+
+O latim, com advento do Império Romano, absorveu todos os outros ramos oriundos do itálico, espalhando-se por todas as províncias do vasto império. Havia o latim popular (sermo vulgāris), o latim puro ou clássico (sermo erudītus) e o latim castrense (língua usada nos acampamentos militares). Mais tarde, surgiu o latim eclesiástico (língua usada pela Igreja Católica - um misto de latim clássico e adaptações próprias aos ritos litúrgicos).
+
+As línguas novilatinas surgiram do sermo vulgāris (latim popular), a língua do povo. Levada às mais distantes regiões do império, aos poucos ela foi se adaptando a cada região, sofrendo influência das línguas naturais (no início, deixadas de lado, por força das circunstâncias oferecidas pelos conquistadores), das condições geográficas e do clima. Com o passar do tempo, aos poucos, o latim popular foi deixando de ser falado e foram surgindo novas línguas, chamadas de românicas, ou neolatinas, ou novilatinas.
+
+Em Roma e nos centros provincianos, a nobreza, as autoridades, os políticos e os escolarizados falavam e escreviam o sermos erudītus. Surgiram e notabilizaram-se grandes e reconhecidos escritores, oradores e historiadores.
+
+É sobre o aprendizado, ainda que apenas básico do latim clássico (hoje língua morta, porque não é falada) que este manual foi elaborado. Como já foi dito no prefácio, é dada muita ênfase na análise sintática, tanto na tradução quanto na versão das frases, o que vai constituir-se na “ chave ” que abrirá o raciocínio.
+
+Gramática Latina
+
+1 - Alfabeto
+
+O alfabeto do latim primitivo era formado por 21 letras, as mesmas do português, com a exclusão do J, do V e do Z. Por influência do grego, incluíram-se o K, o Y e o Z. Mais tarde, com o advento das línguas neolatinas, por seu prestígio e mesmo por seu crédito, já para as transcrições literárias, já para a evolução do próprio latim, acresceram-se o J e o V.
+
+2 - Pronúncia do Latim
+
+A pronúncia romana do latim é quase igual à da língua portuguesa, com algumas poucas diferenças:
+
+3 - A importância da Análise Sintática no Ensino do Latim
+
+No latim, as palavras mudam a terminação conforme a função sintática que têm na oração. A mesma palavra pode se apresentar de seis maneiras diferentes, pois são seis as funções sintáticas a que está subordinada, uma por vez. Isso se considerarmos só o singular, pois no plural serão mais seis terminações diferentes. Vejam-se os exemplos:
+
+Português Latim
+
+O aluno é aplicado. Discipŭlus diligens est.
+
+O livro do aluno é bonito. Liber discipŭli pulcher est.
+
+Os alunos são aplicados. Discipŭli diligentes sunt.
+
+Os livros dos alunos são bonitos. Libri discipulōrum pulchri sunt.
+
+Não se consegue falar ou escrever em latim se não se fizer a análise sintática, mesmo que seja apenas mentalmente. Cada palavra tem que estar na sua função. É imprescindível que se tenha um bom conhecimento de análise sintática para se aprender o latim.
+
+Para alguns autores, mais que análise sintática seria análise lógica a ser usada na aprendizagem do latim. Uma análise mais apurada, mais detalhada. Contudo uma análise sintática bem estruturada é o mesmo que a análise lógica. As orações, ou proposições são elaboradas, devendo cada palavra estar em sua respectiva função sintática. Isso leva à aplicação exata da terminação.
+
+4 - As Funções Sintáticas e os Casos Latinos
+
+São seis as funções sintáticas que uma palavra pode exercer em uma oração. É bom saber que oração (ou proposição) é uma ou mais palavras que têm sentido completo. Ela é formada por elementos que vêm a ser as funções sintáticas.
+
+Para cada função sintática há, em latim, um caso. Caso é o modo de se escrever uma palavra de acordo com sua função sintática. Há seis casos em latim, pois são seis as funções. Numa oração, podem-se encontrar seis elementos:
+
+Sujeito
+
+Vocativo
+
+Adjunto adnominal restritivo
+
+Objeto direto
+
+Objeto indireto
+
+Adjunto adverbial
+
+4.1 – Sujeito
+
+É o elemento do qual se diz alguma coisa. É o agente de uma ação verbal ou o seu paciente. Em Pedro gosta de análise sintática, Pedro é o elemento ou o agente da ação de gostar. É o sujeito da oração. Já em a análisesintática da oração foi feita por Pedro; a análise sintática é o elemento ou paciente que sofre a ação verbal. É o sujeito. Em latim, o sujeito vai para o nominativo. O nominativo é, então, o caso que indica a função sintática do sujeito. Em Português, tem-se a flexão de gênero, de número e de grau, com terminações diferentes da palavra para indicar o singular, o plural, o aumentativo e o diminutivo. Em latim, a flexão é de caso, com terminação diferente para as diversas funções sintáticas.
+
+4.2 – Vocativo
+
+É um chamamento ou apelo. Toda vez que se se dirige a alguém, solicitando ou exigindo algo, tem-se vocativo. Quando se diz: aluno, estude mais, há um apelo, um chamado. Aluno é o elemento que indica esse apelo ou chamado. Aluno é vocativo. Outros exemplos: Quer estudar latim, Maria? Aprendam, meninos, a lição. Os termos grifados são vocativos. O vocativo é andarilho, ou seja, pode vir no início, no meio ou no fim da oração. Em latim, o caso do vocativo chama-se, também, vocativo. É bom notar – se que o vocativo vem sempre com um indicador especial: é seguido de vírgula ou precedido de ó (nunca oh, que é usado em frases exclamativas): ÓDeus, onde estais que não meouvis?
+
+4.3 - Adjunto adnominal restritivo ou complemento de especificação
+
+Mais que um elemento,é um complemento. Indica sempre, através da preposição de, de quem é determinada coisa ou objeto. Restringe a posse de algo. Em o livro dePedro está encapado, de Pedro é o adjunto adnominal restritivo. Não é todo livro que é encapado; o de Pedro é. Restringe e especifica o possuidor. Daí chamar-se complemento de especificação. Outros exemplos: Comprou-se a fazenda de vovô. O estudo do latim exige raciocínio. O prefeito da cidade é muito ativo. Os termos sublinhados são complementos de especificação. Em latim, o caso desse complemento é o genitivo.

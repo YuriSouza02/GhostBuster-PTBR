@@ -1,0 +1,83 @@
+Obter a equacao de estado de um sistema paramagnetico uniaxial a partir de sua funcao de particao.
+
+Objetivos Ao final desta aula, voce deve ser capaz de:
+
+1. calcular a funcao de particao para o paramagneto uniaxial atraves da soma sobre micro ou macroestados;
+
+2. encontrar as relacoes termodinamicas para um paramagneto uniaxial a partir da funcao de particao;
+
+3. entender como o calor especıfico esta relacionado com o espectro e a ocupacao dos nıveis de energia do sistema.
+
+Pre-requisitos
+
+Reveja a estatıstica dos sistemas binario estudada na Aula 2 e a origem experimental da equacao de estado do gas ideal explicada na Aula 6 de Fısica 2A.
+
+Introducao
+
+Neste momento e fundamental que voce tenha estudado a fundo todas as aulas anteriores. Vamos ver uma serie de aplicacoes da estatıstica de Boltzmann a sistemas fısicos na forma de modelos soluveis propostos por diversos pesquisadores ao longo do seculo X. Nesta aula, especificamente, vamos obter a equacao de estado para o mesmo sistema estudado na Aula 5, considerando agora que o solido paramagnetico esteja em equilıbrio com um reservatorio a temperatura T. Nosso ponto de partida sera calcular a funcao
+
+91 CEDERJ
+
+FísicaEstatísticae MatériaCondensada
+
+Aula 7 - Aplicacao: Paramagneto uniaxial a T constante de particao para o sistema, primeiro usando a soma sobre microestados e depois, sobre macroestados.
+
+Soma sobre microestados A energia do sistema e dada por
+
+onde B e o campo magnetico externo e σi e uma variavel que pode ter valores + 1 e −1 se o momento magnetico da i-esima partıcula esta paralelo ou antiparalelo ao campo externo, respectivamente (ver figura 2.1). Um microestado qualquer das N partıculas e definido pelos valores de σ de cada uma. As partıculas nao interagem entre si, isso significa que cada uma pode ter σ±1 independentemente levando a um total de 2N microestados. A soma sobre esses microestados e uma soma sobre os N valores de σ, na forma
+
+exp (βB i σi
+
+exp(βBσi)
+
+σN exp(βBσN) σ exp(βBσ)
+
+ZN e a funcao de particao para as N partıculas e pode ser escrita em funcao de Z1 que e a funcao de particao para uma unica partıcula. Esse tipo de fatoracao simplifica enormemente o calculo da funcao de particao. Seguindo em frente, temos
+
+O momento magnetico medio por partıcula pode ser calculado de varias maneiras. Comecamos pelo calculo direto usando Z1. Usando a definicao de
+
+O momento magnetico total medio e entao 〈M〉 ≡ N〈σ〉 = Ntgh(βB), concordando com o calculo feito considerando o sistema com energia constante (equacao (5.9)). Aqui cabe uma explicacao sobre o uso do sımbolo 〈〉. As grandezas macroscopicas tais como magnetizacao, volume, pressao etc, sao sempre medias, para manter uma notacao simplificada o sımbolo de media nao e usada no conext da Termodinamica. Na Aula 5, a partir da equacao (5.7), estamos lidando com Termodinamica. Aqui, estamos calculando a magnetizacao diretamente da funcao de particao, ou seja, calculando sendo media termica. De fato, essa media so pode ser identificada com o valor macroscopico depois de tomado o lomite termodinamico. Neste caso especıfico esse limite nao altera a expressao da magnetizacao.
+
+Observando a expressao (7.5) vemos que 〈σ〉 pode ser calculado atraves da derivada de Z1 com relacao a B, ou seja
+
+Podemos usar a expressao do momento magnetico medio para calcular a energia media, ou energia interna, ja que 〈E〉 = −〈M〉B. Para entender melhor seu comportamento em funcao da temperatura, definimos o parametro θ = B / κ com unidades de temperatura, que passa a ser um padrao de comparacao para a temperatura do sistema. A figura 7.1 mostra o grafico da energia em funcao da temperatura. Em T = 0 o estado de equilıbrio corresponde a ter todos os momentos magneticos alinhados com o campo, esta e a situacao de menor energia. A medida que a temperatura aumenta, alguns momentos magneticos passam a ter uma probabilidade diferente de zero de estar antiparalelo ao campo. Quando a temperatura for muito alta (T θ) a energia tende a seu valor maximo, que e zero. Isso corresponde a metade dos momentos com alinhamento paralelo ao campo e metade antiparalelo. Essa tambem e a configuracao de maxima entropia.
+
+93 CEDERJ
+
+FísicaEstatísticae MatériaCondensada
+
+Aula 7 - Aplicacao: Paramagneto uniaxial a T constante
+
+Figura 7.1: Energia para um paramagneto uniaxial, em funcao da temperatura. θ = B / κ e uma escala de temperatura natural para o sistema.
+
+Soma sobre macroestados Nesta abordagem, escrevemos a energia como onde N+(N−) e o numero de momentos magneticos com alinhamento paralelo(antiparalelo) ao campo externo. A multiplicidade do macroestado e
+
+A simplicidade do sistema formado por paramagnetos uniaxiais serviu para nos mostrar que a termodinamica de um determinado sistema pode ser derivada de varias maneiras. Na Aula 5 consideramos que o sistema tinha energia constante e agora, que a temperatura era constante. As relacoes para energia, magnetizacao, ou qualquer outra grandeza macroscopica independem de como realizamos nossos calculos.
+
+A principal conclusao que devemos tirar depois destes calculos e que as relacoes termodinamicas nao dependem de como tratamos o sistema, ou seja, se consideramos a energia ou a temperatura constantes. No primeiro caso fixamos o valor de energia deixando a temperatura livre. No segundo, fixamos a temperatura e deixamos a energia livre. O limite termodinamico faz com que as grandezas livres tenham distribuicoes muito bem definidas em torno do valor mais provavel, que e o observado macroscopicamente. Do ponto de vista analıtico, muitas vezes e mais facil considerar que a temperatura foi mantida sob controle, por isso o metodo da distribuicao de Boltzmann e usado com muita frequencia.
+
+Atividade Final
+
+(Objetivos 2 e 3) (a) Mostre que o calor especıfico para o sistema paramagnetico uniaxial e dado por
+
+(b) Esboce o grafico do calor especıfico em funcao da temperatura para os mesmos valores θ = B / κ usados na figura 7.1. Explique fisicamente o comportamento do calor esepcıfico para temperaturas T θ e T θ. Resposta comentada (a) O calor especıfico mede a capacidade do sistema aumentar a sua energia (ou entropia) com o aumento de temperatura, o que pode ser feito atraves de diversos processos. A convencao e que, quando nada e dito, estamos nos referindo ao calor especıfico definido como c = dEint
+
+95 CEDERJ
+
+FísicaEstatísticae MatériaCondensada
+
+Aula 7 - Aplicacao: Paramagneto uniaxial a T constante
+
+A energia energia interna para o sistema pode ser escrita como Eint = −N〈σ〉B, portanto temos que
+
+∂Eint
+
+Usando a expressao para 〈σ〉 ja calculada, obtemos a expressao desejada. (b) A figura 7.2 mostra o comportamento do calor especıfico para os valores de θ especificados. Examinando a figura 7.1 notamos que a energia tende a
+
+Figura 7.2: (a) Calor especıfico para um paramagneto uniaxial, em funcao da temperatura. θ = B / κ e uma escala de temperatura natural para o sistema.
+
+um valor limite quando T → ∞, logo o calor especıfico deve ir a zero quando T aumenta muito, ja que e sua derivada. Esse comportamento e chamado e anomalia Schottky. O termo anomalia refere-se ao comportamento distinto do observado nos gases, sistemas para os quais a energia pode aumentar sem limites. Todos os sistemas com um numero finito de nıveis de energia apresenta esse maximo na curva de calor especıfico.
+
+Resumo
+
+Nesta aula pudemos aplicar diretamente a distribuicao de Boltzmann para encontrar o comportamento termico macroscopico de um sistema paramagnetico uniaxial. O calculo da funcao de particao foi simples por que foi possıvel calcular a funcao de particao para uma partıcula apenas. A partir dela calculamos as grandezas macroscopicas, tais como magnetizacao e energia por partıcula.

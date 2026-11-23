@@ -7,6 +7,8 @@ tabulate
 transformers
 huggingface-hub
 nltk
+requests
+openai
 joblib
 groq
 llama-cpp-python==0.3.4

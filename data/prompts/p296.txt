@@ -1,0 +1,1 @@
+Disserte sobre a importância da linguagem C, destacando sua história, características de alto e baixo nível e suas diversas aplicações na computação.

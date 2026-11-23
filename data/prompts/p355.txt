@@ -1,0 +1,1 @@
+Disserte sobre os conceitos fundamentais de lógica elementar, teoria dos conjuntos e estruturas algébricas, abordando igualdade, operações entre conjuntos, aplicações (injeções, sobrejeções, bijeções), grupos, subgrupos e homomorfismos.

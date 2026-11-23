@@ -1,0 +1,1 @@
+Discorra sobre a relevância da Teoria das Filas, da Pesquisa Operacional, na otimização de recursos e redução de tempos de espera em sistemas de atendimento como bancos, supermercados, centros de dados e demais serviços.

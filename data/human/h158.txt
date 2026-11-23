@@ -1,0 +1,233 @@
+Engenharia Civil da Escola de Engenharia da Universidade Federal do Rio Grande do Sul, como parte dos requisitos para obtenção do título de Engenheiro Civil
+
+Orientador: Marcelo Giulian Marques
+
+Coorientador: Alexandre Augusto Mees Alves
+
+Porto Alegre junho 2010
+
+Este Trabalho de Diplomação foi julgado adequado como pré-requisito para a obtenção do título de ENGENHEIRO CIVIL e aprovado em sua forma final pelo Professor Orientador e pela Coordenadora da disciplina Trabalho de Diplomação Engenharia Civil I (ENG01040) da Universidade Federal do Rio Grande do Sul.
+
+Porto Alegre, 14 de julho de 2010
+
+Prof. Marcelo Giulian Marques
+
+PhD pelo Département de Génie Civil,
+
+Université Laval / Québec Orientador
+
+Alexandre Augusto Mees Alves
+
+Mestre em Recursos Hídricos e Saneamento
+
+Ambiental, UFRGS / Porto Alegre Coorientador
+
+Profa. Carin Maria Schmitt Coordenadora
+
+Eng. Maurício Dai Prá Me. pela UFRGS
+
+Eng. Rafael André Wiest Me. pela UFRGS
+
+Eng. Alexandre Augusto Mees Alves Me. pela UFRGS
+
+Prof. Marcelo Giulian Marques PhD pela Université Laval / Québec
+
+Dedico este trabalho à minha família. Dedico este trabalho à minha família.
+
+Agradeço ao Prof. Marcelo Giulian Marques pela orientação, pela motivação e por todos os conhecimentos positivos proporcionados para o meu aprendizado e para a elaboração deste trabalho.
+
+Agradeço ao doutorando Alexandre Augusto Mees Alves, coorientador deste trabalho pela oportunidade de aprendizado, pelo apoio e pela grande contribuição na realização deste trabalho.
+
+Agradeço a professora Carin, coordenadora deste trabalho, por sempre ajudar no correto andamento do mesmo e pela motivação.
+
+Agradeço a todos aqueles que, direta ou indiretamente, colaboraram na execução deste trabalho.
+
+Aprender é a única coisa de que a mente nunca se cansa, nunca tem medo e nunca se arrepende.
+
+Leonardo da Vinci
+
+TURELLA, D. S. Critérios de dimensionamento para bacia de dissipação por ressalto hidráulico tipo I. 2010. 86 f. Trabalho de Diplomação (Graduação em Engenharia Civil) – Departamento de Engenharia Civil, Universidade Federal do Rio Grande do Sul, Porto Alegre.
+
+O presente trabalho aborda os critérios de projeto para o dimensionamento de uma bacia de dissipação por ressalto hidráulico tipo I e apresenta um estudo de caso onde são aplicados estes critérios. Esta estrutura é uma das obras que pode vir a compor o sistema extravasor de uma barragem, que é o dispositivo responsável pela segurança da obra nos períodos de cheias, por onde são descartadas as vazões excedentes. A partir da revisão bibliográfica, foi feita uma análise sobre as obras que compõem este sistema de segurança que são, obrigatoriamente, vertedouro e dissipador de energia, mas dependendo das condições topográficas, geológicas, construtivas e de arranjo podem ser necessárias outras estruturas complementares, tais como canal de aproximação, canal rápido, canal de descarga, entre outros. Na primeira etapa do trabalho são descritas as estruturas que compõem o sistema extravasor e os tipos de dissipadores de energia, que são os dispositivos com a finalidade de dissipar a energia cinética do escoamento vertido e adequá-lo ao curso natural do rio, minimizando os possíveis efeitos erosivos do escoamento que poderiam comprometer a fundação e, consequentemente, a segurança da barragem. Na fase seguinte, parte-se para o detalhamento de bacias de dissipação por ressalto hidráulico, apresentando os modelos existentes mais frequentes classificados de acordo com a United Statates Bureau of Reclamation. Como o dissipador em análise utiliza o ressalto hidráulico, é feita uma descrição deste fenômeno, que ocorre na transição do regime rápido para o regime lento com elevada intensidade de turbulência e, consequentemente, com significativa dissipação de energia. Nesta etapa são abordadas de forma mais minuciosa as bacias de dissipação por ressalto hidráulico tipo I. Após a exposição destas estruturas, são definidos e detalhados os critérios de projeto necessários para um dissipador situado em condições climáticas e geológicas similares às do Brasil, sendo por fim apresentado uma análise em um caso hipotético onde são aplicados os conhecimentos apresentados neste trabalho.
+
+Quadro 4: classificação de barragens de acordo com a capacidade do reservatório e a Quadro 20: raios de transição calculados......................................................................... 80 v Velocidade [L / T] g aceleração da gravidade [L/T²] yr altura conjugada rápida [L] Fr número de Froude
+
+a declividade de montante da soleira terminal s altura da soleira terminal [L] zt diferença de cota entre o topo da soleira terminal e o leito de jusante [L] ts espessura do topo da soleira terminal [L] f folga a ser somada na altura dos muros laterais [L]
+
+1 INTRODUÇÃO
+
+14
+
+2 MÉTODO DE PESQUISA
+
+16
+
+2.1 QUESTÃO
+
+16
+
+2.2 OBJETIVOS DO TRABALHO
+
+16
+
+2.2.1 Objetivo Principal
+
+16
+
+2.2.2 Objetivos Secundários
+
+16
+
+2.3 PREMISSAS
+
+17
+
+2.4 DELIMITAÇÕES
+
+17
+
+2.5 LIMITAÇÕES
+
+17
+
+2.6 DELINEAMENTO
+
+17
+
+3 SISTEMA EXTRAVASOR DE BARRAGENS
+
+20
+
+3.1 VERTEDOURO
+
+2
+
+3.1.1 Vertedouros de Superfície
+
+23
+
+3.1.1.1 Vertedouro Livre
+
+24
+
+3.1.1.2 Vertedouro com Comportas
+
+25
+
+3.1.2 Vertedouros Não Convencionais
+
+26
+
+3.1.2.1 Vertedouro Tulipa
+
+27
+
+3.1.2.2 Vertedouro Sifão
+
+28
+
+3.2 DISSIPADORES DE ENERGIA
+
+29
+
+3.2.1 Dissipadores de Lançamento
+
+30
+
+3.2.1.1 Concha de Arremesso
+
+30
+
+3.2.1.2 Salto de Esqui
+
+31
+
+3.2.2 Dissipação Distribuída ao Longo da Própria Estrutura de Condução
+
+32
+
+Hidráulica no seu Interior
+
+3
+
+4 BACIA DE DISSIPAÇÃO POR RESSALTO HIDRÁULICO TIPO I
+
+38
+
+4.1 O RESSALTO HIDRÁULICO
+
+38
+
+4.1.1 Ressalto Clássico
+
+41
+
+4.1.2 Ressalto a Jusante de Vertedouro (ressalto sobre plano inclinado)
+
+42
+
+4.1.3 Alturas Conjugadas
+
+43
+
+4.1.4 Comprimentos Característicos do Ressalto
+
+4
+
+4.1.4.1 Comprimento do Ressalto (Lj)
+
+45
+
+3.2.3 Estruturas com Finalidade de Conter a Zona de Dissipação de Energia 4.1.4.2 Comprimento do Rolo (Lr)................................................................................... 46
+
+Com objetivo de combater os efeitos das secas no Nordeste e garantir o abastecimento de água nas grandes cidades, no final do século XIX iniciou-se no Brasil a construção de barragens de maior porte, obras que mais tarde serviriam também para gerar energia elétrica. Já a partir do século X, um grande número dessas obras foi construído para as mais diversas finalidades. Hoje as barragens representam um estimável patrimônio público e privado, dada sua importância para a economia e o bem estar da população, pois estas estruturas facilitam a utilização dos recursos hídricos. Entretanto, estas obras devem ser funcionais e seguras.
+
+Entre s causas mais frequentes de acidentes e incidentes que ocorrem em barragens, aproximadamente 56% (INTERNATIONAL COMISSION OF LARGE DAMS, 1983), são devido a problemas de galgamernto, erosões internas (piping) ou a jusante, causadas pelo o mau dimensionamento do vertedouro ou do dissipador de energia (fator hidráulico), má escolha da cheia de projeto (fator hidrológico) e / ou falhas operacionais (fator humano ou elétrico-mecânico no caso de barragens com comportas). Somente em 2004 estima-se que mais de 400 obras, de diversos tamanhos e tipos, tenham se rompido em todo o Brasil (MARQUES, 2010).
+
+Para atender às atuais demandas da sociedade, existe uma grande necessidade de se construir novas barragens, sendo então fundamental que se aprenda com os acidentes e incidentes ocorridos anteriormente, buscando conseguir obras mais seguras. Dentre as inúmeras consequências da ruptura dessas obras cabe salientar os efeitos à jusante (perdas de vidas e econômicas) e o custo envolvido na reconstrução. Neste contexto, o conhecimento aprofundado a respeito dos critérios de dimensionamento contribui para prevenção desses desastres decorrentes de falhas em algum dos elementos integrantes desse conjunto e garantir a segurança do local onde a barragem encontra-se inserida.
+
+Desta forma, o presente trabalho inicia com um capítulo apresentando o método de pesquisa utilizado. Em seguida, um capítulo faz uma abordagem inicial sobre sistemas extravasores de barragens, que são responsáveis pela segurança da obra. É feito um detalhamento deste conjunto através de uma apresentação de sistemas extravasores como um todo e as obras
+
+obrigatórias que os compõem (que são vertedouro e dissipador de energia). Na sequencia do trabalho é apresentado um capítulo dando um foco maior na bacia de dissipação por ressalto hidráulico tipo I, fazendo a exposição desta estrutura, descrição de sua geometria típica e método de funcionamento, além de uma abordagem sobre ressalto hidráulico, que é o fenômeno responsável pela dissipação de energia no escoamento. Por fim, tem-se um capítulo sobre a análise dos critérios de projeto envolvidos, uma aplicação em caso hipotético e apresentação das considerações finais.
+
+16 2 MÉTODO DE PESQUISA
+
+2.1 QUESTÃO DE PESQUISA
+
+A questão de pesquisa deste trabalho é: quais são os critérios de projeto que devem ser considerados para o dimensionamento de uma bacia de dissipação por ressalto hidráulico no sistema extravasor de uma barragem?
+
+2.2 OBJETIVOS DO TRABALHO
+
+2.2.1 Objetivo Principal
+
+O objetivo principal deste trabalho é a apresentação dos critérios de detalhamento do projeto de uma bacia de dissipação por ressalto hidráulico em um sistema extravasor exemplificando em um caso hipotético.
+
+2.2.2 Objetivos Secundários
+
+Os objetivos secundários deste trabalho são:
+
+a) identificação das variáveis envolvidas no dimensionamento de uma bacia de dissipação por ressalto hidráulico em um sistema extravasor; b) detalhamento do fenômeno ressalto hidráulico.
+
+17 2.3 PREMISSAS
+
+O correto dimensionamento e execução do dissipador de energia contribuem para a segurança das barragens e reduz a frequência de acidentes envolvendo estas obras.
+
+2.4 DELIMITAÇÕES
+
+O trabalho ficou delimitado ao estudo de dissipadores de energia em sistemas extravasores de barragens situadas no Brasil ou em regiões com condições climáticas e geológicas semelhantes.
+
+2.5 LIMITAÇÕES
+
+A pesquisa limita-se a consideração de:
+
+a) bacia de dissipação por ressalto hidráulico tipo I; b) não haverá transporte de materiais pela água que escoa sobre o vertedouro; c) não é feita análise de custos; d) não serão mostrados a distribuição longitudinal das pressões do ressalto, o dimensionamento estrutural das lajes de fundo e dos muros laterais.
+
+18 O diagrama da figura 1 mostra o encadeamento entre as etapas da pesquisa.
+
+Figura 1: diagrama de etapas da pesquisa
+
+Desde o início do trabalho e durante o decorrer do mesmo foi desenvolvida a pesquisa bibliográfica, buscando adquirir conhecimento sobre o tema bacia de dissipação por ressalto hidráulico. Esta pesquisa foi feita baseada em informações contidas em livros, periódicos, teses e dissertações relacionadas ao tema. Como o sistema extravasor pode compreender diversas estruturas, o estudo focou dissipadores de energia por ressalto hidráulico, mais especificamente bacias de dissipação do tipo I, que é um dos modelos mais utilizados. Entretanto, uma abordagem inicial sobre vertedouros se fez necessária, visto que estes são condicionantes para escolha das demais estruturas do sistema extravasor. O estudo sobre vertedouros incluiu a apresentação dos modelos mais utilizados e princípios de funcionamento
+
+dos mesmos, pois este conhecimento é indispensável para a etapa seguinte, que é a definição do dissipador de energia.
+
+A pesquisa bibliográfica sobre dissipadores de energia teve como objetivo apresentar as principais configurações, suas características e critérios de dimensionamento que devem ser considerados nos projetos de barragens. Foi realizado, também, um estudo sobre ressalto hidráulico para melhor compreensão deste fenômeno, que determinante para o bom desempenho da bacia de dissipação. A partir das informações obtidas sobre estas estruturas foi feita aplicação do conhecimento adquirido em um caso hipotético. Por fim, foram relatadas as considerações finais sobre o assunto, que foram sendo obtidas durante o decorrer do trabalho.

@@ -1,0 +1,117 @@
+Páginas
+
+sábado, 7 de junho de 2014
+
+Criando um logotipo é uma tarefa comum em Adobe Illustrator.Neste projeto final, vamos resumir o que aprendemos até agora no Illustrator para criar o seu próprio logotipo personalizado.Eu vou te mostrar o processo de desenho de um logotipo e espero que você tenha mais confiança após este tutorial.
+
+Desenhando o logotipo Honey Farm
+
+Primeiro digitalizar o esboço de seu logotipo e salve-o como um jpeg.
+
+Em seguida, precisamos importá-lo para o Illustrator.Ir Arquivo &gt; Inserir e selecione a imagem.Certifique-se de Modelos está marcada para colocá-lo como um modelo.Quando você abre seu Camadas Paleta.Você vai ver que ele está bloqueado e as cores estão desbotadas fora.Isso o torna perfeito para o rastreamento.
+
+Vamos começar com o corpo da abelha.Desenhe uma forma oval.Edite os pontos usando a ferramenta Seleção direta ' para formar o corpo da abelha.
+
+Em seguida, desenhe um formas cirlce para a cabeça.Editar os pontos para torná-lo um pouco apontou.
+
+Para desenhar as antenas, eu uso um oval e desenhe uma linha grossa usando Pen Tool se conectar a ele.
+
+Em seguida, desenhe duas formas ovais e gire-o para formar as asas.Selecione a asa maior e pressione Ctrl / Command + C para copiar.Pressione Ctrl / Command + F para colar na frente.Agora, segure a tecla Shift e selecione a pequena asa.Abra o seu Pathfinder (Janela &gt; Pathfinder) e segure a tecla Alt / Option enquanto você seleciona Subtrair da área da forma.
+
+A parte sobreposição da asa será subtraído.
+
+Vamos seguir em frente para criar as listras do corpo.Desenhe dois retângulos com a altura da espessura da faixa.
+
+Selecione os dois retângulos e ir Efeito &gt; Warp &gt; Arc.Definir Bend a 23% para dobrar o retângulo.Ir Object &gt; Expand Appearance para expandir o efeito.
+
+Gire as listras e coloque-o sobre a abelha.Copie o corpo da abelha, pressionando Ctrl / Command + C.Em seguida, cole-o na frente, pressionando Ctrl / Command + F.Selecione cópia e listras do corpo e com o botão direito para selecionar Fazer Clipping Mask.Isto irá esconder as áreas de extrusão.
+
+Selecione a tecla Shift Ferramenta Polígono e espera que o seu arraste um polígono na tela.Segure Alt / Option e arraste o primeiro polígono para fazer outra cópia do mesmo.Faça isso até que você tem 3 cópias do mesmo.
+
+Agora vamos cortar fora as áreas de sobreposição dos polígonos.Selecione o corpo da abelha e ir Objeto &gt; Caminho &gt; Path Offset e definir o valor de Deslocamento para 10pt.Enviar o novo caminho para o topo, pressionando Ctrl + Shift +] / Command + Shift +].
+
+Selecione o caminho eo polígonos offset e abrir seu Pathfinder (Janela &gt; Pathfinder).Segure Alt / Option enquanto você seleciona Subtrair da área da forma.
+
+Toque ups finais
+
+Finalmente, vamos adicionar o texto para o nosso logotipo final.Repare que eu têm aumentado os cursos para o corpo da abelha ter certeza de que a linha não desaparecer durante a impressão.Também zoom para ver se ele ainda parece clara e nítida quando se é pequeno.Imprima uma cópia em tamanhos diferentes para ver como vai ficar no papel timbrado e continuar ajustes até que você esteja satisfeito.
+
+Limpando o logotipo
+
+Uma vez que eu estou feliz com meu logo, vou começar a limpar o meu logotipo.Salve uma cópia de seu logotipo para que você ainda tem a cópia original para trabalhar com se você precisar fazer quaisquer ajustes.Agora selecione seu texto e delinear-lo pressionando Ctrl + Shift + O / Command + Shift + O para convertê-lo para caminhos.Isso vai evitar que fontes ausentes em outros computadores.
+
+Em seguida, selecione as faixas de abelhas e ir Pathfinder e selecione Trim para aparar as arestas.
+
+Selecione os caminhos de sua abelha que são feitos contém traços de linha e ir Object &gt; Expand e clique em OK.Vamos precisar para expandi-lo para manter a mesma espessura do traçado, ou então as proporções ficam distorcidas quando redimensionar o logotipo.
+
+Depois ampliamos a abelha, segure a tecla Shift e selecione as faixas de abelha.Ir Pathfinder e segure a tecla Alt / Option como seu selecione Adicionar para moldar área.Isto irá combinar as formas de abelhas juntos.
+
+Finalmente, vamos adicionar nas cores para o logotipo e estamos logotipo é feito.
+
+Nesta lição, vamos aprender como cortar o seu trabalho artístico para exportar para JPG para o site ou impressão.Também vamos cobrir cerca de arquivo EPS que é o formato universal para salvar gráficos vetoriais.
+
+Poupança arquivos usando área de corte
+
+Quando você tenta exportar o seu arquivo para um JPG, às vezes você pode observar áreas brancas ao redor da imagem.Isto é devido as imagens escondidas sob a máscara (veja exemplo abaixo).Illustrator exporta a caixa delimitadora de todos os objetos na prancheta independentemente de ele é mascarado de distância.Para resolver esse problema, você terá que definir uma área de recorte para dizer Illustrator esta é a área para exportar em vez de exportar todo o gráfico.
+
+Definição da área de corte
+
+Desenhe um retângulo para definir a área a sua deseja exportar.Selecione-o e vá Area Objetos &gt; Cortar &gt; Criar.
+
+As marcas de corte aparecerá.
+
+Vá em Arquivo &gt; Exportar.Selecione JPEG como tipo de arquivo e clique em Salvar.As Opções JPEG aparecerá.Dependendo se você está economizando para gráfica do site ou de impressão, pode ser necessário alterar as configurações.
+
+Para Website / Tela:Qualidade: 6-8Resolução Profundidade: Tela
+
+Para impressãoQualidade: 12Resolução Profundidade: alta
+
+Salvando como arquivo EPS
+
+Eu apresentei-lhe o arquivo do Illustrator. Formato AI na primeira lição.No entanto, este arquivo só pode ser lido pelo Illustrator.Há também um outro formato universal que Designers normalmente poupar para impressão e exportação de obras de arte Indesign e QuarkXPress.Este é o arquivo EPS.Vá em Arquivo &gt; Salvar como e selecione EPS para o tipo de arquivo.Quando você salva as opções EPS irá aparecer.Salvando no padrão normalmente funcionará.No entanto, você pode precisar salvar em uma versão inferior, se alguém tem problemas para abrir o arquivo.
+
+Versão:Escolha Illustrator 8.0, se você quiser ter certeza de que todos os programas são compatíveis.No entanto, objetos de transparência será achatada.
+
+Preview:Incorpora uma visualização rápida para ver o seu trabalho artístico ao importar a outros softwares
+
+Edição Clipping Mask
+
+Para fazer qualquer alteração para a máscara de corte ir no grupo e selecionar trajeto de grampeamento.Você pode redimensionar o seu caminho de recorte aqui.Para remover o caminho de recorte, vá Objeto &gt; Clipping Mask &gt; Release.
+
+Máscara de opacidade
+
+Opacidade permite criar sua transparência à sua camada.A intensidade de preto vai determinar a opacidade da camada.Preto será transparente e branco será opaca.
+
+Em vez de desenhar um quadrado em nosso exemplo anterior, agora estou indo para desenhar um círculo em vez e preencha com gradiente.
+
+Agora selecione as duas formas e selecione Criar máscara de opacidade, clicando no ícone Opções no canto da Transparência Palette.
+
+Então, agora, eu tenho uma máscara de opacidade que tem as bordas desaparecendo.Máscara de opacidade é uma boa forma de misturar as bordas ao fundo e ele vai ser útil em suas ilustrações.
+
+Com Live Paint, você pode pintar livremente o seu trabalho artístico.É como pintar um livro de colorir infantil onde você tem a arte de linha e você começar a encher deles cores diferentes.Nesta lição, você vai ver como quebrar uma estrela em segmentos diferentes, utilizando Live Paint.
+
+Criando uma estrela chanfrado usando Live Paint
+
+Eu vou te mostrar um exemplo do uso Live Paint para desenhar uma estrela chanfrada.Vamos ativar Guias inteligentes para fazer estalar dos pontos mais fácil.Vá em Exibir &gt; Guia Inteligente para ativar Guias inteligentes.
+
+Desenhe uma estrela na tela.Selecione a ferramenta Line e rolar sobre o ponto de ancoragem superior.O texto âncora aparecerá.Clique uma vez.
+
+Clique no segundo ponto na parte inferior do dispositivo de ancoragem para criar a primeira linha.
+
+Continue fazendo isso para todos os pontos opostos.
+
+Aqui está o wireframe final.
+
+Selecione todas as formas com a ferramenta Seleção.Em seguida clique no Live Paint e preencha a primeira área com cinza claro.
+
+Continue enchendo em diferentes tons para todos os segmentos.
+
+Você percebe o traço preto continua.Seleccione a sua estrela e clique em Nenhum para o AVC.
+
+Uma vez que você está feliz com ele você pode expandir as formas de quebrá-lo em caminhos normais.
+
+Esta é a nossa última estrela chanfrada.
+
+Conclusão
+
+Imaginem desenho esta estrela chanfrada usando apenas Pen Tool, você terá que chamar 10 segmentos diferentes triângulo que vai certamente levar até mais tempo.Você pode até ter problemas de alinhamento dos pontos.Com Live Paint, esta tarefa é feita muito mais simples.

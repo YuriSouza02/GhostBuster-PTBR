@@ -1,0 +1,97 @@
+apostila de tecnologia de bebidas
+
+Considerações sobre as matérias-primas utilizadas no processamento de refrigerantes
+
+AGUA: deve ser declorada, pois o cloro modifica o aroma e o sabor. Não pode ser muito dura, pois pode precipitar os carbonatos. A água de poço subterrâneo (do lençol abaixo da camada rochosa) é a ideal para usar no processamento de refrigerantes.
+
+ACUCAR: Pode usar adoçante (dietéticos). Usar o açúcar cristal, pois tem menor custo, melhor qualidade (no refinado é colocado amido e S02). Não usar açúcar escuro.
+
+SUCOS NATURAIS E CONCENTRADOS: Todo refrigerante com nome da fruta deve ter no mínimo 10% de suco natural. Exceto de limão que tem 2% (Lei Federal).
+
+ÁCIDO CÍTRICO: É o ácido mais utilizado, exceto nas indústrias de “ cola ”, as quais usa ácido fosfórico. O pH menor de 3,0 impede o desenvolvimento de bactérias mas crescem leveduras (não patogênicas).
+
+Benzoato de Na é o conservante usado no refrigerante e atua como ácido benzóico.
+
+Entrando na célula microbiana, que tem pH neutro, e lá se dissocia em ácido e elimina o microrganismo. Assim o ácido cítrico diminui o pH e converte o benzoato em ácido para poder atacar os microrganismos. Adiciona-se o benzoato que é mais apolar e entra na célula, dissociando-se em benzo + Na + e libera ácido benzóico.
+
+CO2: Vem da produção de cervejas, dando o sabor picante devido ao ácido carbônico. Para se liquefazer, deve ter no mínimo 9% de pureza.
+
+TERRA DIATOMACEA: é um material fóssil, extraído do mar. Usado como agente filtrante de partículas em suspensão.
+
+FLAVORIZANTES: - Naturais: essências a base de citrus;
+
+- Artificiais: aromas de coco, framboesas, abacaxi, groselhas. São originados de algumas bactérias mutadas geneticamente que produzem XANTANAS. Essas substâncias bloqueiam o ciclo de Krebs no a-cetoglutamato e este se quebra produzindo o produto que se quer; pois esta com pouco ATP e quer sobreviver (por isso produz bastante flavor).
+
+CARVAO ATIVADO: Carvão vegetal que tem área superficial incrivelmente grande (1 g = 900 a 1200 m2). Isso é bom porque aumenta a área de contato quando se faz uma limpeza. Pela sua alta capacidade de adsorção iônica (em virtude das cargas residuais) consegue reagir com compostos tóxicos (partículas de cargas livres ficam no carvão ativado).
+
+SODA CAUSTICA: Serve para saponificação, remoção. Faz a água chegar onde há gorduras. Usado para limpeza de garrafas e detergência. Neutraliza compostos orgânicos ácidos. E comprado em escamas, pois é mais barato e tem menor probabilidade de acidentes.
+
+CLORO: Como gás (Cl2) é tóxico mas de pouco poder bactericida e por isso usa-se o hipoclorito de sódio, pois é mais eficiente. Usado nas mangueiras e tachos. Após usar o hipoclorito, usar H20, principalmente em produtos açucarados.
+
+ARMAZENAMENTO DAS MATÉRIAS-PRIMAS ÁGUA: armazenada em caixas com azulejos (limo), entupimentos AÇÚCAR: Nunca comprar o açúcar a granel (não sabe a procedência) e sim em sacos (saber se tem açúcar invertido). Ver se tem grumo (umidade), deve ser cristal, sem emboloramento e sabores estranho. SUCOS: Guardar sob refrigeração (&lt; 10 ºC) pois podem fermentar e evaporar. ÁCIDO CÍTRICO: Usar vidros (queima a pele); FLAVORIZANTE E CONSERVANTE: Compostos voláteis, devem ser armazenados no frio (até 10 ºC), volatiliza facilmente. SORBATO de K: Dissolvido na hora pois se for antes ele se degrada. Para dissolver usar água um pouco quente e ácido tartárico. BENZOATO de Na: pode ser armazenado. TERRA DIATOMACLA: por formar pó, deve ser colocada em salas separadas. E muito fina e se espalha facilmente. SODA CÁUSTICA: Cuidar com materiais estanhados. Usar plástico. CLORO: Usar Plástico
+
+Vantagens: armazena bastante CO2 em espaço pequeno. A 23 kgf / cm2 deve estar a – 18 ºC para conseguir armazená-lo.
+
+PRODUÇÃO DE XAROPE SIMPLES Consiste na dissolução de açúcar cristalino em água isenta de cloro, deve ser potável, com médias concentrações de íons Ca +. Aquecido a temperaturas padrões para que ocorra essa dissolução. EQUIPAMENTOS: A) TANQUE DE FERVURA: Deve ser de INOX (o óxido de cromo forma uma oxidação tão linear, tão aderente que só o íon cloreto acaba com esta estabilidade). Deve ser encamisado com vapor, não pode usar fogo direto, que causa escurecimento (DMF). B) LINHA DE XAROPE: graus brix entre 5 e 57ºB (+ / - 1 ºB)
+
+C) FILTRO E BOMBA: Feito em Inox, serve para filtrar o xarope simples que tem impurezas. D) OPERAÇÕES DE PREPARO:
+
+Toma-se o açúcar e adiciona-se água, liga-se o vapor, começa o aquecimento e o açúcar vai se dissolvendo. A temperatura vai até 78-80 0C com agitação. Após adiciona-se Terra Diatomácea (1 / 2 agora e ‘ / 2 na formação da pré-capa) e carvão ativado (todo o carvão).
+
+Depois que o xarope simples é feito deve ser resfriado em recipientes de aço Inox. O xarope simples é a base para o xarope final
+
+É tudo que vai dar o refrigerante final: o gosto, o sabor, aroma, doçura, etc. Contêm o xarope simples mais matérias-primas (exceto os adjuntos)
+
+A) EQUIPAMENTOS: Tanques: Com agitação em tanque inox;
+
+Linha de xarope final: Pronto para colocar na garrafa (15% em volume) e depois H20 carbonatada com gás.
+
+Instrumentos de medida; Acessórios: que facilitam o processo; B) OPERAÇÕES DE PREPARO
+
+Recebimento do xarope simples. Colocar os aromatizantes, sempre com o xarope frio, para não perder aromas.
+
+Técnicas de misturas; mecânico (mexedor) Tabela de mistura: a mesma há anos. Somente ajustamentos. Sorbato de K: mais usado para limão Benzoato de Na: usado no xarope final
+
+Desaerada: para tirar 02, não gerar oxidação e desenvolvimento microbiológico aeróbio. Pode ser feito de duas maneiras:
+
+a) Uso de temperatura alta., o escape do gás é alta, baixa pressão. Não é usado pois é caro (aquece e resfria).
+
+b) Aumento o teor de CO2. Usando gás de outro gás de grande afinidade (ex. CO2 na água e 02 escapa). Porque é 2000 vezes maior a afinidade do CO2 com água que 02. Coloca-se muito CO2 para tirar pouco 02.
+
+Isto é feito no carbonatador. Após resfria-se a H20 para fazer com que CO2 tenha maior afinidade (quanto mais frio, maior a afinidade e mais gostoso é o refrigerante).
+
+Temperatura de 6 ºC é a temperatura ideal da água para entrada no carbonatador, evita o escapamento do CO2 estéril (sem microorganismos, dureza baixa e sem cloro); CO2 acidifica, dar sabor picante (gosto ácido) a) Purgas: eliminar o gás contaminante - 02 b) Tubulação de água carbonatada deve ser de aço INOX c) Causas do mau funcionamento: # trabalhar com água muito quente
+
+# válvula com problemas, o CO2 não consegue penetrar tanto na água · PREMIX: Mistura do xarope final com água gelada. Tem um mecanismo que regula o brix, a entrada do xarope e H20. E tudo controlado. Está pronto para carbonatar. E um método mais eficiente.
+
+- Consumo de CO2 (cuidado pois é invisível, tem odor de amêndoas / leve)
+
+- Perda de CO2 na enchedora Pode perder muito (é muito caro) - Lacradoras automáticas: data de validade
+
+- Rupturas das garrafas no enchimento. Pode romper pela pressão do gás e por falha na embalagem PET, que é devido ao sopramento irregular (não é uniforme) é poroso (perde gás)
+
+LEGISLAÇÃO O DECRETO Nº 2.314, DE 4 DE SETEMBRO DE 1997 que Regulamenta a Lei nº 8.918, de 14 de julho de 1994, que dispõe sobre a padronização, a classificação, o registro, a inspeção, a produção e a fiscalização de bebidas, define e normatiza o refrigerante: Art. 45. Refrigerante é a bebida gaseificada, obtida pela dissolução, em água potável, de suco ou extrato vegetal de sua origem, adicionada de açúcares. § 1º O refrigerante deverá ser obrigatoriamente saturado de dióxido de carbono, industrialmente puro. § 2º Os refrigerantes de laranja, tangerina e uva deverão conter no mínimo dez por cento em volume do respectivo suco na sua concentração natural. § 3º Soda limonada ou refrigerante de limão deverá conter, obrigatoriamente, no mínimo dois e meio por cento em volume de suco de limão.
+
+§ 4º O refrigerante de guaraná deverá conter, obrigatoriamente, uma quantidade mínima de dois centésimos de grama de semente de guaraná (gênero Paullinia), ou seu equivalente em extrato, por cem mililitros de bebida. § 5º O refrigerante de cola deverá conter semente de noz de cola ou extrato de noz de cola.
+
+§ 6º O refrigerante de maçã deverá conter no mínimo cinco por cento em volume em suco de maçã. § 7º Não será permitida a associação de açúcares e edulcorantes hipocalóricos e não calóricos na fabricação de refrigerante. Art. 46. Soda é a água potável gaseificada com dióxido de carbono, com uma pressão superior a duas atmosferas, a vinte graus Celsius, podendo ser adicionada de sais. Parágrafo único. Soda aromatizada é a água potável gaseificada com dióxido de carbono, com uma pressão superior a duas atmosferas, a vinte graus Celsius, devendo ser adicionada de sais e aromatizantes naturais. Art. 47. Água tônica de quinino é o refrigerante que contiver obrigatoriamente de três a cinco miligramas de quinino ou seus sais, expresso em quinino anidro, por cem mililitros de bebida.
+
+De acordo com o decreto Nº 3.510, de 16 de junho de 2000 em seu Art. 10, as bebidas serão classificadas em bebida não alcoólica e bebida alcoólica " (NR). " § 1º Bebida não alcoólica é a bebida com graduação alcoólica até meio por cento em volume, a vinte graus Celsius"(NR).
+
+INTRODUÇÃO O vinagre, assim como o vinho, é conhecido desde a antiguidade. A palavra vinagre provém do francês vinaigre, ou vinho azedo. Originalmente era obtido, além de vinhos, de cervejas deixadas ao ar, isto é formava-se por fermentação espontânea.
+
+O vinagre desde muito, sempre foi utilizado como condimento, conservador, aromatizante, bebida refrescante e medicamento, mas somente no século VIII, Gerber fez a primeira indicação técnica, destilando-o de forma empírica.
+
+Já no século XVII, Glauber obteve vinagre por processos semelhantes aos utilizados ainda hoje, fazendo passar vinho através de rolhas de madeira.
+
+Na segunda metade do século XVII, Backer demonstrou que o ar deveria ser imprescindível para obtenção de vinagres, fato comprovado definitivamente por Lavoisier em 1790.
+
+Pasteur, em l868, demonstrou a necessidade da presença de um ser vivo para transformação do álcool em vinagre, segundo ele Mycoderma aceti.
+
+Vinagre é o produto obtido pela fermentação alcoólica das matérias-primas açucaradas ou amiláceas, seguida de fermentação acética. (oxidação do álcool em ácido acético).
+
+Vinagre de vinho é o resultado da fermentação acética do vinho com no mínimo 4% de acidez, expresso em ácido acético, graduação alcoólica inferior a 1 % e obrigatoriamente pasteurizado. Com mais de 8% de acidez é vinagre concentrado e usado exclusivamente para diluições.
+
+Podem ser utilizados outros líquidos alcoólicos na fermentação acética, devendo, nesse caso, ser acrescido o nome da matéria-prima
+
+No Brasil, não é permitido a fabricação e venda de vinagre artificial, ou seja, aquele derivado da diluição do ácido acético comercial.

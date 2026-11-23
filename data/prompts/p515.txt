@@ -1,0 +1,1 @@
+Explique os princípios fundamentais da análise de circuitos elétricos, incluindo as Leis de Kirchhoff, associações série e paralelo de resistores e fontes, e técnicas como análise nodal e transformações Δ‑Y.

@@ -1,0 +1,1 @@
+Elabore um texto que apresente as principais dicas para controlar um PC remotamente, abordando configuração de roteador, uso de endereço IP fixo e a escolha de softwares como Ultr@VNC e LogMeIn Pro.

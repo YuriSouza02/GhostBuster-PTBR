@@ -1,0 +1,75 @@
+Sobre
+
+O lean startup aumenta a chance de sucesso
+
+O método, desenvolvido para reduzir a taxa de fracasso em lançamentos, consegue lidar bem com contextos de recursos limitados, como os das crises | por EIRAN SIMIS e FILIPE PESSOA
+
+Sinopse: Eiran Simis e Filipe Pessoa usam o lean startup no centro de inovação CESAR, de Recife (PE), ao responder pela aplicação da metodologia de aceleração das startups do CESAR.LABS. Simis é gerente de empreendedorismodo CESAR, curador da Campus Party, professor de pós-graduação da Universidade de Pernambucoe empreendedor da EventPlatz. Pessoa, economista e especialista em finanças corporativas, éexecutivo-chefe de empreendedorismo do CESAR e gerencia seu portfólio de startups.
+
+O método lean startup nasceu da frustração. Steve Blank, um técnico, empreendedor, investidor, consultor e finalmente professor, frustrou-se com centenas de ideias inovadoras que falharam na execução, enxergou padrões nelas e criou uma metodologia para reduzir os fracassos. Consistia em criar clientes com os protótipos de um produto ou serviço a ser lançado. Em 2005, testou-a na prática com um aluno chamado Eric Ries.
+
+Esse aluno, um empreendedor, gostou tanto do que aconteceu que escreveu um livro a respeito, em 2011, e a ferramenta foi logo disseminada no setor de software, no qual sai relativamente barato prototipar uma inovação e fazê-la evoluir. A transversalidade do software, presente de modo crescente em todos os segmentos da economia, leva a demanda a crescer e se diversificar.
+
+Hoje, empresas de hardware vêm adotando o método, graças a tecnologias como a impressão 3D, que tornaram mais acessíveis os custos de protótipos de novos produtos físicos. O buzz em torno do lean startup (que nós tratamos como substantivo masculino) diminuiu – no Vale do Silício, há quem diga que não a aplica, porque o faz inconscientemente –, mas ao menos dois de seus princípios já estão sedimentados no dia a dia de boa parte das empresas: a necessidade de interação constante com os clientes potenciais e os ciclos mais curtos de desenvolvimento de produtos para que estes sejam testados no mercado.
+
+Feita para a incerteza
+
+“ Uma startup é uma instituição desenhada para desenvolver novos produtos e serviços sob condições de extrema incerteza ”, ensina Eric Ries em seu livro. “ Ela serve para aprender, com protótipos e testes, a criar um negócio sustentável e escalável, um aprendizado que é validado cientificamente em experimentos frequentes com os clientes. ”
+
+Uma das principais inovações da metodologia é justamente a introdução desse ciclo de validação “ construir-medir-aprender ” com clientes, com base no qual se decide manter ou alterar o produto ou serviço.
+
+A sequência de ações se repete e se refina até que o resultado pretendido seja alcançado – o lançamento de um produto inovador ou a desistência da iniciativa. Protótipos vão sendo apresentados aos clientes para que digam se a ideia está se transformando no produto que eles desejam ou não. Eis as etapas:
+
+Construir. Da ideia se faz o produto mínimo viável (MVP, na sigla em inglês), gerado como artefato que será entregue a clientes para uma validação. São utilizadas diversas técnicas de design, programação ágil e user experience (UX) que permitem uma rápida prototipagem e desenvolvimento de uma solução utilizável. No caso específico do setor de software, pode-se gerar algum código rudimentar que permita colher feedbacks sobre o produto.
+
+Medir. Utilizando os feedbacks colhidos com os primeiros clientes, geram-se dados quantitativos e qualitativos de maneira sistemática, com ferramentas como o innovation accounting e as métricas piratas, que cobrem perguntas fundamentais, como: “ Os clientes tiveram uma primeira experiência excelente com o produto? ”, “ Eles voltariam a usar o produto? ”, “ Eles contariam a outros sobre o produto? ”. É no uso de métricas mais rígidas que os empreendedores mais derrapam.
+
+Aprender. Com base nos dados coletados com os clientes potenciais, desenvolvem-se novas ideias para as soluções dos problemas percebidos. O ciclo se fecha e começa novamente com um produto evoluído.
+
+É no uso de métricas rigorosas que os empreendedores mais derrapam
+
+Vantagens da metodologia
+
+O lean startup não só oferece um panorama geral do futuro, de como se acredita que o produto ou serviço vai funcionar. Ele encurta o ciclo de planejamento e execução, propiciando correções de rumo de modo ágil e reduzindo o dispêndio de capital – e os desembolsos ocorrem em ritmo mais lento.
+
+A metodologia também amplia a chance de sucesso na criação de produtos que de fato os clientes desejam, uma vez que a fricção com os potenciais consumidores acontece logo no início do processo.
+
+E, por ser mais próxima de um método científico, diminui o papel das vaidades e retóricas próprias do mundo corporativo.
+
+A experiência do CESAR
+
+O CESAR tem quase 20 anos de desenvolvimento de negócios inovadores e mais de 60 empreendimentos de tecnologia no currículo. Começamos a criar novos negócios antes de o método lean startup existir adotando dois modelos: o “ construa o produto e os clientes virão ” e o “ consiga os clientes e o produto virá ”.
+
+O que constatamos de maneira bem prática foi que os negócios que mais cedo entraram em contato com clientes e mostraram-se mais flexíveis para incorporar os aprendizados vindos dessa interação foram os mais bem-sucedidos. As startups que ficaram meses elaborando um novo produto sem sair do prédio e sem abraçar a ideia de que “ nenhuma verdade existe dentro de uma startup, apenas hipóteses ” acabaram, na esmagadora maioria dos casos, falhando.
+
+O fato é que, sem ter um método sistematizado como o lean startup, levamos tempo para aprender a importância de interagir com os clientes desde o início da startup a fim de ampliar sua chance de sucesso.
+
+Foi de 2013 para cá que começamos a utilizar o lean startup na criação de empresas. Em 2014, incorporamos o método em definitivo com o desenho de um programa de aceleração de empresas denominado CESAR.LABS. E, em 2015, aceleramos sete empresas inovadoras, três delas de hardware e quatro de software.
+
+O uso da metodologia, com sua rigorosa abordagem de aproximação dos clientes, fez com que duas empresas – uma de hardware e outra de software – conseguissem introduzir seus produtos no validação mercado de maneira rápida e eficaz. Uma delas foi de um faturamento zero a seu ponto de equilíbrio em menos de seis meses e já se encontra gerando lucros.
+
+Outras duas dessas startups estão em fase de testes piloto com clientes potenciais, depois de identificar, com a ferramenta, os problemas relevantes que os clientes possuem e desenhar produtos mínimos viáveis para resolvê-los.
+
+Agora, o CESAR prepara um programa de aceleração com lean startup para produtos e serviços de corporações que queiram acabar com a frustração dos fracassos. Muitas empresas maduras já sabem que precisam disso.
+
+Empresas que usasm o lean startup
+
+As corporações e a metodologia
+
+As grandes corporações inovadoras, principalmente as norte-americanas, já perceberam que, sem a criação de um ambiente interno adequado ao empreendedorismo, perderão muitos de seus colaboradores mais talentosos, compelidos a ir embora para fundar as próprias startups. São emblemáticos os casos de empresas que foram fundadas por ex-colaboradores do Google, como o Twitter e o Pinterest.
+
+A principal razão identificada para a perda de talentos internos para o empreendedorismo foi apontada por Clayton Christensen em seu best-seller O Dilema da Inovação. Seu argumento central é o de que todas as corporações que conquistaram a liderança do mercado com inovação atingem um ponto em que buscam manter a posição não mais com inovações disruptivas, e sim com inovações incrementais.
+
+Uma das soluções radicais para atacar esse problema é a criação de estruturas internas nas quais seja possível gerar um novo negócio capaz de substituir, ou até mesmo eliminar, uma linha de negócio atual da corporação. Essa prática extrema, que internaliza o processo de destruição criativa observado no mercado com a ajuda da ferramenta lean startup, tem sido adotada por mais companhias maduras baseadas em inovação, como a General Electric.
+
+Lean startup x design thinking
+
+Como metodologia ligada a inovação que coloca pessoas no centro do processo de concepção, o lean startup veio antes do design thinking.
+
+O pensamento do design ganhou uma visão estratégica, nas grandes empresas, duas décadas antes do surgimento do lean startup, que focou empreendedores em busca de criar startups inovadoras – embora hoje grandes empresas usem o método.
+
+Ambas as ferramentas se preocupam com o aspecto da viabilidade e sustentabilidade do que é lançado no mercado e pregam o aprendizado iterativo. No entanto, há diferenças entre elas.
+
+Se, no design thinking, a ação de se colocar no lugar das pessoas é conhecida como empatia e requer a realização de entrevistas, observações contextuais e outras dinâmicas de grupo, no lean startup, ela ocorre de modo ágil: um produto mínimo viável (MVP) é oferecido a usuários e observa-se o comportamento deles; também há coleta de feedbacks nas mídias sociais.
+
+Outra distinção é que, enquanto o lean startup busca descobrir um modelo de negócio em torno da solução criada, o design thinking quer mudar o comportamento do público-alvo por meio do que é projetado.

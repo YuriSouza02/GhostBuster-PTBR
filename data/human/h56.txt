@@ -1,0 +1,133 @@
+O tubo em “ U”éum dos medidores de pressão mais simples entre os medidores para baixa pressão. É constituído por um tubo de material transparente (geralmente vidro) recurvado em forma de U e fixado sobre uma escala graduada
+
+P1 - P2 = ρ*h
+
+Eng. Marcelo Saraiva Coelho
+
+Manômetro tipo Coluna Reta Vertical
+
+O emprego deste manômetro é idêntico ao do tubo em “ U ”.
+
+Nesse manômetro as áreas dos ramos da coluna são diferentes, sendo a pressão maior aplicada normalmente no lado da maior área.
+
+P1 - P2 = ρ*h
+
+P1 - P2 = ρ*h2 *(1 + a / A)
+
+Eng. Marcelo Saraiva Coelho
+
+Manômetro tipo Coluna Inclinada
+
+Este Manômetro éutilizado para medir baixas pressões na ordem de 50 mmH2O. Sua construção é feita inclinando um tubo reto de pequeno diâmetro, de modo a medir com boa precisão pressões em função do deslocamento do líquido dentro do tubo.
+
+A vantagem adicional éa de expandir a escala de leitura o que émuitas vezes conveniente para medições de pequenas pressões com boa precisão (± 0,02 mmH2O).
+
+P1 - P2 = ρ*L *(a/A + senα)
+
+Eng. Marcelo Saraiva Coelho
+
+Manômetro Tubo Bourdon
+
+O Tubo de Bourdonconsiste em um tubo com seção oval, que poderá estar disposto em forma de “ C ”, espiral ou helicoidal, tem uma de sua extremidade fechada, estando a outra aberta àpressão a ser me dida.
+
+Com a pressão agindo em seu interior, o tubo tende a tomar uma seção circular resultando um movimento em sua extremidade fechada. Esse movimento através de engrenagens étransmitido a um ponteiro que iráindicar uma medida de pressão em uma escala graduada.
+
+As variações de temperatura ambiente são responsáveis pela variação na deflexão do tubo de bourdon. A maioria dos materiais tem seu módulo de elasticidade diminuído com a temperatura. O NI-SPAN é uma exceção pois possui módulo de elasticidade constante.
+
+Existe, portanto há possibilidade de, para uma mesma pressão, o bourdon apresentar diferentes deflexões pela simples variação da temperatura ambiente. A correção deste erro é feita através de um bimetálico acoplado ao me ca nismo.
+
+Pressão Atmosférica
+
+O bourdon pode apresentar erro com a mudança da pressão atmosférica, principalmente quando ocorre a variação da temperatura ambiente.
+
+Eng. Marcelo Saraiva Coelho
+
+Manômetro Tubo Bou rdon
+
+Manômetro, Manovacuômetroe Vacuômetro
+
+Série Petroquímica com Contatos Elétricos Magnéticos e ou Indutivos Exx.
+
+Aplicação, tomada de pressão e ou vácuo em linhas de ar, água, gases com necessidade de intretavamentoselétricos de bombas ou pontos de alarmes, etc., em locais com boa necessidade de precisão. Caixa em Aço Inox 316 com internos Aço Inox 316.
+
+• O instrumento deve ser equipado com válvula de bloqueio de 3 (três) vias;
+
+• Quando o elemento for submetido a pressões pulsantes, o mesmo deve ser protegido por um amortecedor de pulsação. Esse amortecedor pode ser uma válvula agulha, servindo também como bloqueio (possibilitando a retirada do instrumento sem parar o processo);
+
+• O elemento não deve ser submetido a uma temperatura que não permita o toque da mão sobre a caixa do medidor, evitando desgaste prematuro do elemento e demais componentes do medidor, além de garantir a confiabilidade da calibração feita à temperatura ambiente. Para resolver este problema é utilizado um tubo sifão entre o medidor e o processo;
+
+Eng. Marcelo Saraiva Coelho
+
+Aplicação dos Manômetros Elásticos (Tubo de Bourdon)
+
+• O elemento deve ser isolado de fluidos corrosivos, com sólidos em suspensão, ou com possibilidade de cristalização e solidificação. Para isolar o elemento destes tipos de processos é utilizado um selo;
+
+• Quando o processo estiver sujeito a sobrecarga, deve-se proteger o elemento com um limitador de sobrecarga;
+
+• Devem ser tomadas precauções especiais quando se trata de medição de petróleo e oxigênio.
+
+Para a indústria de petróleo, o tubo de bourdon não deverá ser soldado com estanho. Para medidas com oxigênio, o elemento deve estar livre de óleo, graxas e outras gorduras, pois existe o risco de explosão. A calibração do instrumento pode ser feita com álcool, água ou óleo de silicone. É recomendável que seja gravado na escala do instrumento:
+
+Em processos industriais que manipulam fluidos corrosivos, viscosos, tóxicos, sujeitos àalta temperatura e / ou radioativos, a medição de pressão com manômetro tipo elástico se torna impraticável pois o Bourdon não éadequado para essa aplicação, seja em função dos efeitos da deformação proveniente da temperatura, seja pela dificuldade de escoamento de fluidos viscosos ou seja pelo ataque químico de fluidos corrosivos. Nesse caso, a solução érecorrer a utilização de algum tipo de isolação para impedir o contato direto do fluido do processo com o Bourdon. Existem basicamente dois tipos de isolação, (que tecnicamente échamado de selagem), utilizada. Um com selagem líquida, utilizando um fluido líquido inerte em contato com o Bourdone que não se mistura com o fluido do processo.
+
+Eng. Marcelo Saraiva Coelho
+
+Os amortecedores de pulsação tem por finalidade restringir a passagem do fluido do processo atéum ponto ideal em que a freqüência de pulsação se torne nula ou quase nula.
+
+Esse acessório éinstalado em conjunto com o manômetro com objetivo de estabilizar ou diminuir as oscilações do ponteiro em função do sinal pulsante. Esta estabilização do ponteiro possibilita a leitura da pressão e também aumenta a vida útil do instrumento.
+
+Os sifões são utilizados, além de selo, para “ isolar”o calor das linhas de vapor d’água ou líquidos muito quentes, cuja temperatura supera o limite previsto para o instrumento de pressão.
+
+O líquido que fica retido na curva do tubo-sifão esfria e éessa porção de líquido que iráter contato com o sensor elástico do instrumento, não permitindo que a alta temperatura do processo atinja diretamente o mesmo.
+
+Eng. Marcelo Saraiva Coelho
+
+Esse acessório tem por finalidade proteger os manômetros de pressões que ultrapassem ocasionalmente, as condições normais de operação. Ele érecomendável nesses casos para evitar ruptura do elemento de pressão.
+
+Seu bloqueio estárelacionado com a velocidade do incremento de pressão. Seu ponto de ajuste deve ser atingido de modo que com incremento lento de pressão seu bloqueio se dê entre 80 a 120% do valor da escala. Nesta condição, o bloqueio se daráem qualquer valor inferior a 80% no caso de incrementos rápidos de pressão.
+
+Para manômetros com escala inferior a 3 kgf / cm2 seu bloqueio poderásituar-se em até130% do valor da escala
+
+Eng. Marcelo Saraiva Coelho
+
+Planilha do Microsoft Excel
+
+Eng. Marcelo Saraiva Coelho
+
+Manômetro tipo Fole
+
+Fole éum dispositivo que possui ruga no círculo exterior e que tem a possibilidade de expandir-se e contrair-se em função de pressões aplicadas no sentido do eixo. Como a resistência àpressão é limitada, éusada para baixa pressão
+
+Eng. Marcelo Saraiva Coelho
+
+Manômetro tipo Diafragma
+
+Diafragma éum disco circular utilizado para medir pressões, geralmente de pequena amplitude, bem como, para separar o fluido medido do mecanismo interno. Éuma membrana fina de material elástico, metálico ou não. No manômetro tipo diafragma esta membrana fica sempre oposta a uma mola. Ao aplicar-se uma pressão no diafragma haveráum deslocamento do mesmo atéum ponto onde a força da mola se equilibrarácom a força elástica do diafragma. Este deslocamento resultante étransmitido a um sistema com indicação (ponteiro) que mostra a medição efetuada
+
+Eng. Marcelo Saraiva Coelho
+
+Esses transmissores, pioneiros na instrumentação, possui um elemento de transferenciaque converte o sinal detectado pelo elemento receptor de pressão em um sinal de transmissão pneumático. A faixa padrão de transmissão (pelo sistema internacional)éde 20 a 100 kPa, porém na prática são usados outros padrões equivalentes de transmissão tais como 3 ~ 15 psi, 0,2 a 1,0 kgf / cm 2 e 0,2 a1,0 bar.
+
+Eng. Marcelo Saraiva Coelho
+
+Os instrumentos de transmissão de sinal de pressão tem a função de enviar informações àdistância das condições atuais de processo dessa variável. Essas informações são enviadas, de forma padronizada, através de diversos tipos de sinais e utilizando sempre um dos elementos sensores jáestudado anteriormente (fole, diafragma, capsula, etc...) associados a conversores cuja finalidade principal étransformar as variações de pressão detectadas pelos elementos sensores em sinais padrões de transmissão.
+
+Esses transmissores convertem o sinal de pressão detectado em sinal elétrico padronizado de 4 a 20 mA dc. Existem vários princípios físicos relacionados com a variações de pressão que podem ser utilizados como elemento de transferência. Os mais utilizados nos transmissores mais recentes são:
+
+CAPACITIVO, INDUTIVO, PIEZORESISITIVO e CÉLULA DE SILÍCIO RESSONANTE
+
+Eng. Marcelo Saraiva Coelho
+
+Eng. Marcelo Saraiva Coelho
+
+A pressão do processo, aplicada no elemento metálico elástico (fole), movimenta / deformao; este movimento étransmitido àbarra de força ou alavanca transmissora por intermédio da lâmina de articulação. A barra de força ou alavanca transmissora éaclopada ao diafragma de selagem que também funciona como seu ponto de apoio (pivô). Esta força étransmitida ao disco de rearme, através da alavanca de deflexão, aproximando o disco de rearme do detector.
+
+Esta aproximação gera um aumento da indutância, com um conseqüente aumento no consumo de corrente e um aumento no sinal de saída do detector. Paralelamente à aproximação do disco de rearme, acontece o afastamento da bobina de realimentação do imã permanente; ao mesmo tempo, o sinal se saída do detector éamplificado e retificado na unidade amplificadora, resultando no sinal de saída do transmissor (4 a 20 mAcc). Este sinal também éaplicado na bobina de realimentação, aumentando a força para equilíbrio do sistema.
+
+Esta força age sobre o braço de rearme, em sentido contrário àvariação do sinal anterior, afastando o disco de rearme do detector; deste modo, o sistema atinge um novo equilíbrio, com o sinal de saída do transmissor ficando proporcional ao valor da pressão medida naquele momento. O sinal de saída do instrumento étransmitido para um receptor eletrônico de faixa compatível, seja para fins de indicação, registro ou co ntrole.
+
+Eng. Marcelo Saraiva Coelho
+
+A medição de pressão utilizando este tipo de sensor se baseia no fato dos cristais assimétricos ao sofrerem uma deformação elástica ao longo do seu eixo axial, produzirem internamente um potencial elétrico causando um fluxo de carga elétrica em um circuito externo.
+
+A quantidade elétrica produzida éproporcional a pressão aplicada, sendo então essa relação linear o que facilita sua utilização. Outro fator importante para sua utilização estáno fato de se utilizar o efeito piezoelétricode semi-condutores, reduzindo assim o tamanho e peso do transmissor, sem perda de precisão.

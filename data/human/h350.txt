@@ -1,0 +1,111 @@
+Caracterização de agregado miúdo de jazida da região de são luiz do purunã em...
+
+A norma destaca ainda que outros processos podem ser empregados, desde que sejam submetidos à avaliação prévia por comparação estatística com corposde-prova capeados pelo processo tradicional porém a superfície resultante deve ser lisa, isenta de riscos ou vazios e não ter falhas de planicidade superiores a 0,05 m em qualquer ponto, e para a presente pesquisa foi utilizado o capeamento com enxofre (Figura 07).
+
+Uma característica importante de uma distribuição normal é que, quanto maior a amostragem, mais uniformemente as ocorrências se distribuem à medida que se afastam da média central.
+
+O “ desvio padrão ”, um valor que quantifica a dispersão dos eventos sob distribuição normal, ou seja, é a média das diferenças entre o valor de cada evento e a média central. Para calcular o “ desvio relativo ” de uma série de quatro resultados de rompimento de corpo de prova, deve-se dividir o valor absoluto da diferença entre a resistência média e a resistência individual pela resistência média, resultado que deve ser apresentado como porcentual. O “ desvio relativo máximo ” é o resultado que apresente o maior porcentual absoluto, ou seja, o maior valor independentemente do sinal, positivo ou negativo. Quando o “ desvio relativo máximo ” for superior a 6%, deve-se calcular uma nova média, desconsiderando o valor discrepante. Recalcula-se o “ desvio relativo ” e o “ desvio relativo máximo ” para a nova série identificando se o mesmo encontra-se dentro do parâmetro de 6% para cima ou para baixo da média. Persistindo o fato, eliminar os corpos de prova de todas as idades, devendo o ensaio ser totalmente refeito (GOMES e SILVA, 2006).
+
+Desvio Relativo Resistência do Corpo de Prova
+
+Resistência Média da Série
+
+Define-se a durabilidade como a capacidade do concreto em resistir à ação intempéries, ataque químico, abrasão, ou qualquer outro processo de deterioração (MEHTA e MONTEIRO, 2008)
+
+A maior compacidade do concreto poderá proporcionar uma maior durabilidade, pois esta propriedade está ligada intimamente a impermeabilidade. A água enquanto agente deteriorante é veículo de transporte de substâncias agressivas. Foi utilizada a NBR 9778:2006 para determinação da massa específica, índices de vazios e absorção de água por imersão do concreto endurecido.
+
+4 RESULTADO E ANÁLISES
+
+Apresentar-se-á todas as análises obtidas durante a realização do programa experimental, conforme metodologia descrita no capitulo 3, cujos resultados serão apresentados em forma de tabelas, gráficos para elucidar melhor a compreensão. A granulometria do agregado da jazida, agregado pó-de-pedra, agregado areia, são apresentadas respectivamente nas Tabelas 05, 06 e 07 e as curvas granulométricas podem ser observadas conforme Figuras 1, 12, 13, 14, 15 e16.
+
+Tabela 05 – Granulometria Agregado Miúdo – Jazida
+
+G R A N U L O M E T R I A D O
+
+A G R E G A D O M I Ú D O
+
+R E A L I Z A Ç Ã O D E E N S A I O S F I S I C O S D O A G R E G A D O M I Ú D O JAZIDA a) massa inicial seca (gr) = 1.0,0 (Vr) (Mrm) (Mra) Faixas - % retidas acumuladas
+
+Os três agregados encontram-se dentro das zonas utilizáveis inferior e superior (Tabela 08).
+
+Agregados jazida, pó de pedra e areia apresentaram o módulo de finura de 2,08, 2,57 e 2,51 respectivamente o que demonstra que o agregado da jazida tem uma granulometria mais fina que os outros dois.
+
+O diâmetro máximo de todos os três agregados miúdos foram de 4,75. Na Figura 17 é possível de identificar as zonas correspondentes aos limites recomendados pela NBR 7211 (2009), e as curvas granulométricas de todos os agregados miúdos ensaiados.
+
+Lembrando que o agregado natural, a areia, será substituído por outro agregado artificial da Jazida e, o que se espera deste, é que, este apresente desempenho e características adequadas para garantir a sua substituição já que essa substituição não pode comprometer o desempenho do concreto convencional
+
+No entanto, verifica-se que, a areia artificial da Jazida tem grãos bem mais finos que a areia natural utilizada pela concreteira, podendo induzir, neste caso, a um aumento de água de amassamento ou de aditivos, pela maior quantidade de finos presentes encontrados no ensaio granulométrico (Tabela 09).
+
+Tabela 09: Teor de Material Pulverulento dos Agregados Miúdos
+
+Agregado da
+
+Agregado
+
+Pó-de -
+
+Jazida
+
+Pedra Agregado Areia
+
+Fonte: do Autor
+
+A amostra o agregado da jazida e areia apresentaram de material pulverulento dentro dos limites aceitáveis da norma. O agregado pó de pedra apresentou valores de material pulverulento um pouco acima, porém bem próximos dos limites superiores da norma e em vista de ter sido mantido as mesmas quantidades desse agregado em todos os traços, esse detalhe não interfere na validação dos resultados, já que a substituição, objetivo específico desse estudo, é entre o agregado da jazida e o agregado areia. Na Tabela 10 é apresentado o material pulverulento dos agregados miúdos proporcionalmente a cada traço, sendo que nos traços com substituição de 100%, houve um aumento 3,65% na quantidade de material pulverulento desse material com relação a massa total de agregados miúdos do traço.
+
+A matéria orgânica pode prejudicar a pega, o endurecimento e a resistência á compressão do concreto. O ensaio colorimétrico, de acordo com a NBR NM49 (2001), indica o percentual de impurezas orgânicas nas areias.
+
+Na comparação da amostra da jazida, com duas amostras preparadas a 1% e 0,5% (100 e 50 ppm respectivamente) é possível identificar que nas Figuras 18 e 19 que tanto o agregado miúdo da jazida como o agregado areia apresentam colocação mais clara que o padrão.
+
+Na Figura 18, a amostra ensaiada encontra-se no meio da amostra com 1%, lado esquerdo, com coloração mais escura e a amostra 0,5%, a direita, com colocação mais clara, observa-se que, por comparação visual, a amostra ensaiada, apresenta uma coloração visual em torno de valores com 0,7% a 0,8% (70 a 80 ppm).
+
+Na Figura 19, a amostra ensaiada da areia, encontra-se à direita das duas amostras, e por comparação, observa-se que se apresenta uma coloração visual em torno de valores com 0,3% a 0,4% (30 a 40 ppm). A amostra com 1% é a da esquerda, com a coloração mais escura e a amostra com 0,5% é a do centro.
+
+As massas unitárias e específicas encontram-se dentro dos parâmetros normais para esse tipo de estudo e de resultado (Tabela 1)
+
+A determinação do percentual de absorção se da, depois de identificado o requisito, agregado saturado superfície seca. Assim os agregados pó de pedra e areia, apresentaram percentuais diferenciados e normais.
+
+Os resultados da análise granulométrica do agregado graúdo estão apresentados na tabela 13, sendo que quanto à origem o agregado é considerado artificial, de origem basáltica, com colocação entre tons de cinza-claro e cinzaescurol.
+
+Foi realizado duas determinações, conforme recomendações da NBR 7211 (2009), onde se identificou diâmetro máximo característico (DMC) do agregado graúdo, obtendo o valor é 19 m.
+
+Manteve-se o mesmo agregado graúdo utilizado pela concreteira no traço do concreto convencional padrão de referência, que segundo a NBR 7211 (2009), podemos classificar o agregado graúdo como brita 01.
+
+Pode-se visualizar melhor a granulometria das duas amostras através dos gráficos das Figuras 2 e 23.
+
+As propriedades físicas do agregado graúdo (Figuras 24 E 25), massa unitárias e específica bem como a absorção encontram-se dentro dos parâmetros normais para esse tipo de estudo e de resultado (Tabela 14).
+
+Analisando a Tabela 15 e a Figura 26, verifica-se que, o abatimento do concreto convencional de referência utilizada pela concreteira foi de 60 m.
+
+Tabela 15: Resultado do Abatimento (Slump) por Traço Estudado
+
+TRAÇO SLUMP (m)
+
+Figura 26: Abatimento (Slump) Fonte: do autor
+
+Figura 27: Comparativo do Abatimento dos Traços Fonte: do autor
+
+Substituindo 50% da areia natural de referencia pela areia artificial da Jazida verificou-se que não houve nenhuma interferência no resultado do abatimento, aliás, mantendo-se os mesmos valores de referência de 60 m.
+
+Substituindo-se totalmente a areia natural (100%) pela areia artificial e, mantendo-se a mesma quantidade de aditivo, o abatimento encontrado no ensaio foi menor, ou seja, com 50 m. Isto se deve, ao fato, de que, a areia artificial da Jazida tem uma quantidade maior de grãos mais finos que a areia natural, e conseqüentemente, para manter o mesmo abatimento de referência, nestas condições, deve-se aumentar a quantidade de água de amassamento.
+
+No entanto, não é objetivo desta pesquisa manter o abatimento do concreto convencional de referência devidas às substituições propostas e, sim, analisar as conseqüências ou alterações comportamentais nos resultados devidas as substituições.
+
+maior em relação ao concreto convencional de referencia
+
+Verifica-se que, ao acrescentar uma maior quantidade de aditivo (0,8% e 1,0%) na massa do concreto com 100% de areia artificial, o abatimento é muito
+
+O aditivo utilizado no traço do concreto convencional padrão de referência foi o Mira RT 65, que age como redutor de água, pois dispersa os aglomerados de cimento com maior eficácia. No entanto, manteve-se a mesma quantidade de água de amassamento para todos os cinco traços adotados e que, conseqüentemente, há aumento do abatimento do tronco de cone, ou seja, ocorre maior fluidez da massa do concreto.
+
+Tabela 16: Massa Específica do Concreto Fresco
+
+Massa Específica do Concreto
+
+Fonte: do autor
+
+A massa especifica do concreto fresco (Tabela 16), apresenta um resultado dentro da normalidade, observando uma proximidade entre todos os resultados, também uma tendência de crescimento (Figura 28), a medida que se aumentou o percentual de substituição, e o percentual de aditivo foi crescendo.
+
+Comentários
+
+Descrição
+
+Buscou-se nesse trabalho pesquisar, caracterizar e avaliar a substituição parcial e total do agregado natural utilizado em um traço de concreto convencional padrão, com fck igual a 25 MPa, por um agregado artificial de uma jazida da região de São Luiz do Purunã 2013 Paraná, verificando a resistência à compressão axial do concreto resultante.

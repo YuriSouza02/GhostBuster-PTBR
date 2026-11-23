@@ -1,0 +1,61 @@
+Nas últimas décadas a expansão de centros urbanos e industrialização de novas áreas tornou-se cada vez maior. A quantidade de projetos de engenharia civil construídos sobre espessas camadas de solo mole ou com baixa capacidade de carga fez-se então necessária a utilização de métodos de melhoramento de solo com o objetivo de aumentar a sua capacidade de carga e de minimizar os efeitos de recalques absolutos, trazendo grandes diferenciais à construção, como economia em reparos e manutenções, conforto para os usuários e estabilidade da edificação.
+
+2. TIPOS DE MELHORAMENTO DE SOLOS
+
+As técnicas de melhoramento de solos são de crucial importância para a resolução de cada vez mais complexos problemas relacionados com os solos de fundação. No que diz respeito às técnicas de melhoramento de solos, os seguintes grupos podem ser distinguidos (Van Impe, 1989):
+
+1. Técnicas de melhoramento temporárias: limitadas ao período de construção;
+
+2. Melhoramento permanente: as técnicas são aplicadas para melhorar o solo natural sem a adição de quaisquer materiais;
+
+3. Melhoramento permanente com adição de materiais ao solo natural.
+
+No estudo em questão os tipos de melhoramentos de solos relacionados são todos subitens do tópico 3, ou seja, aqueles que são permanentes e com adição de materiais ao solo natural. Dentre as técnicas estão: vibrocompactação, estacas de areia e brita (vibrosubstituição), drenos verticais fibroquímicos (solos argilosos moles ou pouco permeáveis), compactação estática e dinâmica.
+
+3. METODOLOGIA PARA CADA TIPO DE MELHORIA
+
+3.1 VIBROCOMPACTAÇÃO
+
+A vibrocompactação é uma técnica de melhoramento do solo realizada por vibração profunda. É aplicável em solos granulares (geralmente com um teor de elementos finos inferior a 10%). O melhoramento do solo é conseguido pela redução dos espaços ocos entre as partículas, graças à vibração produzida pelo vibrador durante o processo de entrada e saída do solo tratado. Durante o tratamento, executado em forma de malha, atinge-se a compactação do solo, resultando em uma redução da espessura da camada tratada, espessura esta que deve ser compactada quando há necessidade de recuperar a cota de partida.
+
+3.2 ESTACA DE AREA E BRITA (VIBROSUBSTITUIÇÃO)
+
+A coluna de brita, também conhecida como vibrossubstituição, é uma técnica de melhoramento de solo, realizada através da vibração profunda e adição de brita ao terreno. São utilizadas no melhoramento de solos muito moles a médios (areias argilosas, lamas argilosas, argilas, aterros heterogêneos, etc.).
+
+As estacas de areia e brita são muito utilizadas em projetos de fundações de edificações no Nordeste, quando se deseja obter apenas a densificação do solo arenoso, isto é, considera-se que a estaca não deverá trabalhar como uma estaca convencional, e portanto não deverá receber carga concentrada, e a sua função será apenas de compactar o solo.
+
+As colunas de brita podem ser implementadas por via úmida ou seca. Atualmente, exceto em casos muito específicos, utiliza-se a via seca na qual a perfuração por vibração é realizada com ar comprimido. Como não há uso de água, elimina-se por completo a gestão das lamas, reduzindo-se significativamente a necessidade de manutenção da explanada.
+
+Além disso, a introdução da brita é realizada através do vibrador, reduzindo assim as operações de extração e reintrodução do vibrador, garantindo também a continuidade da coluna.
+
+3.3 COMPACTAÇÃO DINÂMICA
+
+É uma técnica de melhoramento do solo que consiste na compactação por batimento, distribuído em uma malha, em diversas etapas, dependendo do tipo de terreno e do melhoramento pretendido. Normalmente é aplicada em solo granular e aterros de baixa resistência, uma vez que a energia transmitida pelo batimento percorre apenas alguns metros.
+
+A compactação direta consiste na expulsão do ar existente nas camadas superficiais do solo. Para camadas rasas de solos arenosos a compactação dinâmica oferecerá uma maior resistência ao final do processo devido a maior coesão das partículas após a expulsão dos espaços vazios entre os grãos.
+
+4. RESULTADOS E DISCUSSÕES
+
+As técnicas utilizadas para melhoramento de solos arenosos viabilizam tanto a construção de certa edificação como também podem fornecer uma alternativa quanto ao tipo de fundação que será utilizada para aquela edificação. Em casos onde uma camada de solo mole, arenoso, com baixa capacidade de carga e alta permeabilidade, se estendendo numa faixa entre 2 e 5 metros de profundidade, seria necessária uma fundação profunda para atravessar toda essa camada de solo mole até encontrar numa camada inferior uma resistência maior para a carga calculada da edificação.
+
+Com a melhoria do solo consegue-se então elevar as capacidades de carga daquela camada de solo mole, seja aumentando sua coesão ou densidade, através da implantação de estacas de areia e brita, ou por compactação direta ou dinâmica, fazendo com que a energia de compactação reorganize as partículas, expulsando assim o ar, preenchendo os espaços vazios. Dessa maneira tanto a capacidade de carga é elevada como a taxa de permeabilidade é diminuída.
+
+No caso da compactação, em obras de estradas esse método é bastante utilizado para conferir a camada de base ou subleito uma maior resistência às cargas submetidas a rodovia bem como confere a essas camadas uma certa impermeabilidade, sendo ainda protegidas pela camada de asfalto em pavimentos flexíveis ou com a laje de concreto em pavimentos rígidos. Nos dois casos e também em obras de edifícios a compactação combate diretamente os recalques absolutos, pois é um dos principais fatores para surgimento de patologias nas estruturas.
+
+No processo de melhoramento dos solos, a conferência das resistências é feita através de ensaios geotécnicos antes, durante e depois das melhorias. São utilizados vários métodos para essa investigação. No Brasil, porém, o teste mais utilizado é o SPT (Standart Penetration Test). Esse ensaio geotécnico fornece principalmente o dado de golpes necessários para atravessar camadas de 15cm no solo. Com essa informação do número de golpes é possível através de equações e tabelas das normas técnicas especificar o tipo de solo, seu grau de compressibilidade e consequentemente a sua resistência à carga.
+
+Muito embora, existem vários outros tipos de ensaios geotécnicos que podem ser realizados para verificar as vantagens na melhoria do solo. São alguns deles: CPT (Ensaio de penetração de cone elétrico), DMT (Dilatômetro de Marchetti) e GPR (Ground Penetration Radar). Porém o uso desses testes se torna mais escasso devido ao alto custo comparado ao mais usual e convencional SPT.
+
+5. CONCLUSÃO
+
+O rápido crescimento das cidades, os investimentos no sistema rodoviário de transporte, as intensas explorações de novas áreas tem levado o homem a pensar em novas formas de construir com segurança naqueles locais onde antigamente os solos moles eram descartados para a prática das construções.
+
+Hoje com as novas tecnologias empregadas nos ensaios geotécnicos nos permitem observar e estudar as camadas de solo em qualquer condição, nos dando subsídios para determinar quais melhorias devem ser feitas e de que maneira aquele solo pode suportar às cargas daquela edificação a ser construída. Para cada tipo de solo existe então uma forma de melhoria.
+
+Em uma análise físico-financeira os custos da melhoria do solo e dos ensaios geotécnicos a serem feitos podem ser inferiores aos custos com uma fundação profunda que atravessasse uma certa camada de solo mole. Essa análise e essa escolha pode ser de grande importância para o andamento da obra bem como para economia de prazos e recursos.
+
+Comentários
+
+Descrição
+
+Tipos e características dos melhoramentos superficiais de solos arenosos.

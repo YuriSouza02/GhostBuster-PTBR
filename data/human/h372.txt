@@ -1,0 +1,65 @@
+Sistema: Quantidade fixa de matéria composta pelas mesmas partículas, onde uma fronteira separa o sistema do meio. A fronteira pode ser real ou imaginária, fixa ou móvel, deformável ou indeformável.
+
+Ex. Sistema fechado que troca energia com o meio mas não troca massa.
+
+Volume de Controle (∀C): É uma região de estudo. Separando o ∀C do meio, temos a superfície de controle, que pode ser fixa ou móvel, deformável ou indeformável, real ou imaginária, permeável ou impermeável à massa. Ex.:
+
+b) Regimes variado ou permanente:
+
+Regime Permanente: - Condições do fluido são invariáveis em cada ponto em relação ao tempo - Propriedades do fluido podem variar de ponto para ponto, desde que não haja variações no tempo
+
+Exemplo:
+
+Velocidade e pressão são as mesmas para um ponto em qualquer instante, mas diferentes para pontos distintos.
+
+Regime variado: Condições do fluidos em alguns pontos variam com o tempo
+
+e) Reservatório de Grandes dimensões: - Dimensão muito extensa - Nível não varia sensivelmente com o tempo
+
+- Pode-se considerar regime permanente
+
+c) Escoamento laminar e turbulento: Experiência de Reynolds:
+
+Abertura da válvulaComportamento do líquido coloridoTipo de escoamento
+
+2. Um reservatório cilíndrico com 0,3 m de diâmetro é drenado por um furo no fundo. No instante em que a profundidade da água é 0,6 m, a vazão saindo do tanque é 4 kg / s. Determinar a taxa de variação do nível da água nesse momento. (ρÁgua = 1000 kg / m3).
+
+3. Um recipiente deformável contém ar. No instante t = 0 segundo, esse ar deixa o reservatório através de uma seção de escoamento constante, cuja área é de 6,5 mm2, com velocidade de 30 m / s. Podemos considerar propriedades uniformes no volume de controle, nas superfícies de controle e fluido incompressível. Determinar a taxa de variação instantânea do volume para o instante t = 0 segundo.
+
+4. Um recipiente rígido contém ar. No instante t = 0 segundo, esse ar deixa o reservatório através de uma seção de escoamento constante, cuja área é de 6,5 mm2, com velocidade de 30 m / s. Podemos considerar propriedades uniformes no volume de controle, nas superfícies de controle e fluido compressível. Determinar a taxa de variação instantânea da massa específica para o instante t = 0 segundo. Dados: Volume = 0,05 m3; massa específica para t = 0s é de 1,5 kg / m3
+
+5. Determinar a variação da superfície livre em (3) no instante dado. Indicar se o nível sobe ou desce.
+
+Dados: A1 = A2 = 1 m2 A3 = 2 m2 V1 = 3 m / s Q2 = 4 m3 / s
+
+(3)
+
+(1) (2)
+
+Lista de Exercícios. Cinemática dos Fluidos.
+
+1. Um gás de peso específico 6,5 N / m3 escoa com um fluxo de massa 5 kg / s por uma seção A de um conduto retangular de seção constante de 0,5 m por 1 m. Em outra seção posterior, o peso específico do gás é 10 N / m3. Qual a velocidade média do escoamento nas duas seções? g = 10 m / s2
+
+(V1 = 15,4 m / s e V2 = 10 m / s)
+
+2. Uma torneira enche de água um tanque, cuja capacidade é 1000 litros em 1 hora e 40 minutos. Determinar a vazão, o fluxo de massa e o fluxo de peso no SI, sabendo-se que ρÁgua = 1000 kg / m3 e g = 10 m / s2. (1,67x10-4 m3 / s, 0,167 kg / s, 1,67 N / s)
+
+3. No tubo da figura abaixo, determinar a vazão e a velocidade média na seção (2), sabendo-se que o fluido é água, que o sistema está em regime permanente e as propriedades são uniformes nas seções. Dados:
+
+4. Um fluxo de massa de ar escoa em um tubo convergente. A área da maior seção do tubo é 20 cm2 e da menor 10 cm2. A massa específica do ar na primeira seção é 1,2 kg / m3 e na seção seguinte é 0,9 kg / m3. Sendo a velocidade na primeira seção 10 m / s, determinar a velocidade na segunda seção e o fluxo de massa. (26,7 m / s, 0,024 kg / s)
+
+5. Um tubo admite água (ρ = 1000 kg / m3) em um reservatório com uma vazão de 20 L / s. No mesmo reservatório entra óleo (ρ=800 kg / m3) por outro tubo com uma vazão de 10 L / s. A mistura homogênea é descarregada por outro tubo cuja seção tem área de 30 cm2. Determinar a massa específica da mistura no tubo de descarga e a velocidade média do mesmo. (933 kg / m3 e 10 m / s)
+
+6. Os reservatórios da figura são cúbicos e são enchidos pelos tubos respectivamente em 100s e 500s. Determinar a velocidade da água na seção A, sabendo-se que o diâmetro em A é 1 m. (V = 4,13 m / s)
+
+10 m 5 m(2)
+
+7. Qual a velocidade máxima de um fluido com viscosidade cinemática 10-5 m2 / s para que em um tubo de 2 cm de diâmetro apresente escoamento laminar? (1 m / s)
+
+8. Água escoa por um tubo divergente. Na seção mínima, a velocidade é 1 m / s e o diâmetro é 2 cm. Qual o mínimo diâmetro da seção máxima do divergente para que o escoamento daí para frente seja laminar? A viscosidade cinemática da água é 10-6 m2 / s. (20 cm)
+
+9. Um gás escoa através de um duto quadrado. Em uma seção do duto, o mesmo tem 0,10 m de lado, velocidade média 7,5 m / s e massa específica 1,09 kg / m3. Em uma segunda seção, os lados do duto tem 0,25 m e velocidade de 2,02 m / s. Determine o fluxo de massa do gás e sua massa específica no segundo ponto. (0,0823 kg / s e 0,652 kg / m3)
+
+10. Que velocidade média produziria um escoamento de água de 3785 m3 / dia em um tubo de 152 m de diâmetro? (2,40 m / s)
+
+12. Um tubo de 150 m transporta 0,0813 m3 / s de água. Este se bifurca em um tubo de 50 m de diâmetro e em outro de 100 m de diâmetro. Se a velocidade no tubo de 50 m é de 12,2 m / s, qual é a velocidade no tubo de 100 m? (7,32 m / s)

@@ -1,0 +1,475 @@
+Custo e contabilidade
+
+Índice
+
+Introdução
+
+Custos é a parte mais importante da Contabilidade. Suas especificações são de suma importância para varias tomadas de decisão em uma empresa.
+
+No mercado globalizado, concorre-se com todo o mundo, seus produtos precisam de qualidade superior, competitividade, uma boa imagem da empresa e uma das mais essenciais características é um preço baixo (um custo baixo) para conseguir consumidores e mantê-los.
+
+Na Contabilidade de Custos, existem vários métodos para a apropriação de custos, todos são úteis e importantes para uma empresa.
+
+Os custos por absorção determinam o custo de cada unidade produzida e de seu total, nos mostrando onde foram os gastos produtivos, fixos e variáveis, gastos com mão-de-obra direta, indireta, água, luz, materiais diretos e indiretos, etc.. No sistema por absorção existe uma difícil tarefa, a de diferenciar custo e despesa, isso pois as despesas são, no caso, não são apropriadas diretamente para os produtos.
+
+Já o sistema ABC, Custo Baseado na Atividade, aloca melhor os Custos Indiretos de Fabricação, pois ele os diferencia por centro ou atividade além de distribuir os custos normais e despesas, com isso ele é muito mais completo, nos dizendo realmente todos os gastos e custos do produto e não desconsidera pontos importantes como a parte administrativa e de vendas, assim como a parte publicitária.
+
+Custo por Absorção
+
+Introdução:
+
+Para começar, no método por absorção, é preciso entender a separação entre custos e despesa. Os gastos relativos ao processo de produção são custos, e os relativos à administração, às vendas e aos financiamentos são despesas.
+
+Porém, na prática, ocorre uma série de problemas por não ser possível a separação de forma clara e objetiva. Por exemplo, é comum encontrarmos uma única administração, sem a separação da que realmente pertence à fábrica; surge daí a prática de se ratear o gasto geral da administração, parte para despesa e parte para custo, rateio esse sempre arbitrário, já que não há possibilidade prática de uma divisão científica. Normalmente, a divisão é feita em função da proporcionalidade entre número de pessoas na fábrica, ou com base nos demais gastos, ou simplesmente em porcentagens fixadas pela Diretoria.
+
+Como tentativa de solução ou pelo menos de simplificação, algumas regras básicas podem ser seguidas:
+
+a) Valores irrelevantes dentro dos gastos totais da empresa não devem ser rateados.
+
+Se, por exemplo, o gasto com o departamento pessoal for de 0,3% dos gastos totais, deve-se tratá-lo como despesa integralmente, sem rateio para a fábrica.
+
+b) Valores relevantes, porém repetitivos a cada período, que numa eventual divisão teriam sua parte maior considerada como despesa, não devem também ser rateados, tornando-se despesa pelo seu montante integral.
+
+Por exemplo, a administração é centralizada, incluindo a da produção, representando 6% dos gastos totais da empresa; numa eventual distribuição, 2 / 3 delas ficariam como despesa. Logo, o melhor critério é tratá-la diretamente como despesa.
+
+Por exemplo, a apropriação dos honorários de diretoria só seria relativamente adequada se houvesse um apontamento do tempo e esforço que cada diretor devotasse ao processo de administração e vendas e ao de produção. Como isso é praticamente impossível e já que é extremamente arbitrário qualquer critério de rateio (porcentagem pré-fixada, proporcionalidade com a folha de pagamento etc.), o mais indicado é o seu tratamento como despesa no período em que foram incorridos.
+
+Resumindo, só devem ser rateados e ter uma parte atribuída aos custos de produção e outra às despesas do período os valores relevantes, que visivelmente contêm ambos os elementos e podem, por critérios não excessivamente arbitrários, ser divididos nos dois grupos.
+
+É fácil a visualização de onde começam os custos de produção, mas nem sempre é da mesma maneira simples a verificação de onde eles terminam.
+
+A regra é simples, bastando definir-se o momento em que o produto está pronto para a venda. Até aí todos os gastos são custos. A partir desse momento, despesas.
+
+Por exemplo, os gastos com embalagens podem tanto estar numa categoria como noutra, dependendo de sua aplicação; quando um produto é colocado para venda tanto a granel quanto em pequenas quantidades, seu custo terminou quando do término de sua produção. Como a embalagem só é aplicada após a venda, deve ser tratada como despesa. Isso implica a contabilização do estoque de produtos acabados sem embalagem, e esta é ativada num estoque à parte.
+
+Se, por outro lado, os produtos já são colocados à venda embalados de forma diferente, então seu custo total inclui o do seu acondicionamento, ficando ativados por este montante.
+
+Inúmeras vezes ocorre o uso de instalações, equipamentos e mão-de-obra da produção para elaboração de bens ou execução de serviços não destinados à venda. São exemplos disso os serviços de manutenção do prédio, reforma e pintura de equipamentos não-fabris etc., com uso do pessoal da manutenção da fábrica. Também a produção de máquinas ou dispositivos e moldes para a produção de outros bens ou uso próprio da empresa encontram-se nesse problema.
+
+Se a empresa faz uso do seu Departamento de Manutenção para também fazer reparos em máquinas do Departamento de Contabilidade, por exemplo, ou se usa pessoal ocioso da produção para ampliar as instalações do seu Departamento de Vendas, não pode incluir esses gastos nos custos dos produtos desse período. Deve ser feito um apontamento de mão-de-obra e dos materiais utilizados, e esse montante será tratado como despesa ou imobilização, dependendo do que tiver sido realizado. Além disso, também uma parte deverá ser adicionada ao serviço realizado, dentro dos mesmos critérios em que se basearia a empresa caso um produto tivesse sido fabricado.
+
+Conceito:
+
+O Custeio por Absorção consiste, simplesmente, na apropriação de todos os custos de produção para os produtos e / ou serviços produzidos, levando em conta todas as características da Contabilidade de Custos, algumas das quais citadas acima.
+
+Por essas características, seus custos vão para o ativo no forma de produtos e só podem ser considerados despesas ao ocorrer a venda do produto, Princípio da Realização.
+
+É bom deixar claro que uma empresa não deve alterar sua maneira de apropriar os custos constantemente, isso pois existe diferenças entre eles e, quase sempre, essas mudanças podem dar uma falsa impressão dos resultados obtidos.
+
+Exemplo de Custo por Absorção:
+
+Gastos da Empresa “ KRB ” no mês de janeiro de 1995:
+
+Comissões de Vendedores........................................
+
+40.000,00
+
+Salários de Fábrica.................................................
+
+60.000,00
+
+Matéria-prima consumida.......................................
+
+175.000,00
+
+Salários da Administração......................................
+
+45.000,00
+
+Depreciação na Fábrica..........................................
+
+30.000,00
+
+Seguros da Fábrica..................................................
+
+5.000,00
+
+Despesas Financeiras..............................................
+
+25.000,00
+
+Honorários da Diretoria..........................................
+
+20.000,00
+
+Materiais Diversos – Fábrica..................................
+
+7.500,00
+
+Energia Elétrica – Fábrica......................................
+
+42.500,00
+
+Manutenção – Fábrica............................................
+
+35.000,00
+
+Despesas de Entrega................................................
+
+22.500,00
+
+Correios, Telefone e Telex.......................................
+
+2.500,00
+
+Material de Consumo – Escritório...........................
+
+2.500,00
+
+Total gastos / janeiro...............................................
+
+512.500,00
+
+Primeiro precisamos separar custos e despesas:
+
+Custos:
+
+Mão-de-obra Direta..................................................
+
+45.000,00
+
+Mão-de-obra Indireta................................................
+
+15.000,00
+
+Matéria-prima consumida.........................................
+
+175.000,00
+
+Depreciação na Fábrica............................................
+
+30.000,00
+
+Seguros da Fábrica....................................................
+
+5.000,00
+
+Materiais Diversos – Fábrica....................................
+
+7.500,00
+
+Energia Elétrica – Fábrica.........................................
+
+42.500,00
+
+Manutenção – Fábrica..............................................
+
+35.000,00
+
+Total........................................................................
+
+355.000,00
+
+Despesas:
+
+Salários da Administração.........................................
+
+45.000,00
+
+Honorários da Diretoria............................................
+
+20.000,00
+
+Correios, Telefone e Telex.........................................
+
+2.500,00
+
+Material de Consumo – Escritório.............................
+
+2.500,00
+
+Comissões de Vendedores..........................................
+
+40.000,00
+
+Frete de Entrega........................................................
+
+A Energia Elétrica possui uma particularidade entre os componentes do CIF. Parte dela é apropriada diretamente aos produtos por serem consideradas custo fixo:
+
+Energia Elétrica Indireta:
+
+Custo Indireto...............................................
+
+20.000,00
+
+Energia Elétrica Direta:
+
+Produto A.....................................................
+
+9.000,00
+
+Produto B.....................................................
+
+10.000,00
+
+Produto C.....................................................
+
+3.500,00
+
+Total.............................................................
+
+22.500,00
+
+Por se tratar do método clássico do Custeio por Absorção, isto é, não se considera despesas como custo, para a apropriação dos custos diretamente aos produtos, ignora-se as despesas, apenas consideradas no Sistema ABC, que explicaremos depois.
+
+Vamos, agora, resumir as informações obtidas até agora:
+
+Custos Diretos
+
+A
+
+B
+
+C
+
+Matéria-prima
+
+37.500,00
+
+67.500,00
+
+70.000,00
+
+Mão-de-obra
+
+11.000,00
+
+23.500,00
+
+10.500,00
+
+Energia Elétrica
+
+9.000,00
+
+10.000,00
+
+3.500,00
+
+Total
+
+57.500,00
+
+101.000,00
+
+84.000,00
+
+Iremos demonstrar como diferentes métodos geram diferentes resultados:
+
+No primeiro método, iremos alocar os Custos Indiretos de Fabricação, CIFs, de acordo com os Custos Diretos, já que o valor do CIF é muito inferior:
+
+Custos Diretos
+
+Custos Indiretos
+
+Total
+
+R$
+
+%
+
+%
+
+R$
+
+A
+
+57.500,00
+
+23,71
+
+23,71
+
+26.675,50
+
+84.175,50
+
+B
+
+101.000,00
+
+41,65
+
+41,65
+
+46.855,50
+
+147.855,50
+
+C
+
+84.000,00
+
+34,64
+
+34,64
+
+38.969,00
+
+122.969,00
+
+Total
+
+242.500,00
+
+100,00
+
+100,00
+
+112.500,00
+
+355.000,00
+
+Já no segundo caso, os Custos Indiretos são distribuídos conforme as horas gastas pela mão-de-obra direta na produção de cada produto. Esse dado está implícito no problema, já que foi o mesmo critério utilizado para a distribuição da própria mão-de-obra:
+
+Mão-de-obra Direta
+
+Custos Indiretos
+
+R$
+
+%
+
+%
+
+R$
+
+A
+
+11.000,00
+
+24,44
+
+24,44
+
+27.500,00
+
+B
+
+23.500,00
+
+52,22
+
+52,22
+
+58.750,00
+
+C
+
+10.500,00
+
+23,33
+
+23,33
+
+26.250,00
+
+Total
+
+45.000,00
+
+100,00
+
+100,00
+
+112.500,00
+
+Custos Diretos
+
+Custos Indiretos
+
+Total
+
+A
+
+57.500,00
+
+27.500,00
+
+85.000,00
+
+B
+
+101.000,00
+
+58.750,00
+
+159.750,00
+
+C
+
+84.000,00
+
+26.250,00
+
+110.500,00
+
+Total
+
+242.500,00
+
+112.500,00
+
+355.000,00
+
+Como já dissemos, os vários métodos possuem diferenças que implicam nos resultados diferentes. No exemplo acima as diferenças foram as seguintes:
+
+Com Base nos Custos Diretos
+
+Com Base nas Horas MOD
+
+Total
+
+A
+
+85.000,00
+
+84.175,50
+
+1.824,50
+
+B
+
+159.750,00
+
+147.855,50
+
+11.894,50
+
+C
+
+110.500,00
+
+122.969,00
+
+(12,469,00)
+
+Total
+
+355.000,00
+
+355.000,00
+
+-
+
+Custo por Encomenda: Ordem de Produção
+
+É um sistema onde a produção é feita de acordo com as características fornecidas pelo cliente. Basicamente consiste na apropriação de cada custo em uma Ordem de Produção (OP), o que torna mais fácil sua visualização.
+
+Precisamos esclarecer que é mais apropriado utilizá-lo quando os produtos diferem no tipo de material e trabalho utilizado. Como exemplo temos marcenarias, gráficas, etc.
+
+Tem como pontos principais o Material Direto, a MOD e o CIF (é bom lembrar que o CIF pode ser departamentalizado de acordo com as características da empresa).
+
+As características diferenciadas dos outros sistemas são:
+
+Identifica a produção de diferentes lotes de produtos;
+
+Em cada OP são acumulados o Material Direto, a MOD correspondente e o CIF, calculado por uma taxa de absorção (que no exemplo 1 tinha como base Horas MOD ou Material Direto);
+
+Só se pode obter o custo do produto a partir do momento em que a OP é encerrada (Princípio da Realização);
+
+Enquanto a OP não é encerrada, os supostos “ custos ” são acumulados na conta de Produtos em Processo;
+
+Este é um sistema cansativo e trabalhoso pois gera uma grande burocracia, principalmente para o registro de suas informações.
+
+Dependendo do tipo de produção e atividade de serviços executados, uma empresa industrial pode ter como tipos de ordem produção:

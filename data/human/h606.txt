@@ -1,0 +1,149 @@
+, E proibida a duplicação ou reprodução deste volume, no todo ou em parte, sob quaisquer formas ou por quaisquer meios (eletrônico, mecânico, gravação, fotocópia, distribuição na Web e outros), sem permissão expressa da Editora.
+
+Derivado do Current / Medicina: diagnóstico e tratamento (CMDT), o principal livro-texto para o ensino de medi cina hospitalar e ambulatorial, Medicina: diagnóstico e tratamento - referência rápida destaca-se pelo formato em tópicos, que facilita a pesquisa e possibilita a aplicação imediata do conteúdo. Alfabeticamente organizada, esta referência rápida oferece informação diagnóstica e de tratamento baseada em evidências para mais de 500 doenças e sintomas normalmente encontrados nos contextos hospitalar e ambulatorial.
+
+Em complemento à estrutura de tópicos, foi elaborada uma seção com tabelas e figuras, que exibem as opções espe cíficas de diagnóstico e tratamento, incluindo fármacos e dosagens.
+
+A McGraw-Hill deseja agradecer as contribuições feitas pelos autores do Current Consult Medicine 2007 (que não fizeram parte da autoria dos tópicos atuais) e também a Maxine A. Papadakis e Stephen J. McPhee, consultores desta edição.
+
+* N. de R. T. Para agilizar a localização do conteúdo, nos casos de assuntos referentes a infecções, superdosagem e intoxicação, o lei tor é aconselhado a buscar os tópicos a partir dos agentes causadores e das substâncias (p. ex., " Gonococos, infecções por "); no caso de doenças e síndromes com epônimos, o leitor pode buscar o tópico a partir do nome próprio (p. ex., " Gaucher, doença de ").
+
+8 INTRODUÇÃO Autores do conteúdo adaptado dos capítulos do CMDT 2008:
+
+Daniel C. Adelman, MD Michael J. Aminoff, MD, DSc, FRCP
+
+Robert B. Baron, MD, MS Thomas M. Bashore, MD
+
+Timothy G. Berger, MD
+
+Henry E Chambers, MD Catherine K. Chang, MD
+
+Mark S. Chesnutt, MD Peter V. Chin-Hong, MD
+
+William R. Crombleholme, MD Stuart J. Eisendrath, MD
+
+Paul A. Fitzgerald, MD Lawrence S. Friedman, MD
+
+Masafumi Fukagawa, MD, PhD
+
+Armando E. Giuliano, MD Ralph Gonzales, MD, MSPH
+
+Christopher B. Granger, MD B. Joseph Guglielmo, PharmD
+
+Richard J. Hamill, MD G. Michael Harper, MD
+
+David B. Hellmann, MD, MACP Patrick Hranitzky, MD
+
+John B. Imboden, Jr., MD
+
+Robert K. Jackler, MD Richard A. Jacobs, MD, PhD
+
+C. Bree Johnston, MD, MPH Christopher J. Kane, MD
+
+Michael J. Kaplan, MD Mitchell H. Katz, MD
+
+Jeffrey L. Kishiyama, MD
+
+Hoonmo Koo, MD
+
+Kiyoshi Kurokawa, MD, MACP C. Seth Landefeld, MD
+
+Jonathan E. Lichtmacher, MD Charles A. Llnker, MD
+
+Lawrence Lustig, MD
+
+H. Trent MacKay, MD, MPH Umesh Masharani, MB, BS, MRCP (RU)
+
+Kenneth R. McQuaid, MD Maxwell V. Meng, MD
+
+Brent R. W. Moelleken, MD, FACS Gail Morrison, MD
+
+James A. Murray, DO Kent R. Olson, MD
+
+Maxine A. Papadakis, MD
+
+Susan S. Philip, MD, MPH Thomas J. Prendergast, MD
+
+Reed E. Pyeritz, MD, PhD Joseph H. Rapp, MD
+
+Paul Riordan-Eva, FRCS, FRCOphth
+
+Philip J. Rosenthal, MD Hope Rugo, MD
+
+Rajabrata Sarkar, MD, PhD Joshua Schindler, MD
+
+Wayne X. Shandera, MD Samuel A. Shelburne, MD
+
+Marshall L. Stoller, MD Michael Sutters, MD
+
+Suzanne Watnick, MD Andrew R. Zolopa, MD
+
+10 LANGE
+
+Abortamento • o � CARACTERÍSTICAS PRINCIPAIS
+
+• Nos Estados Unidos, 87º / o dos abor tamentos são executados antes de 13 semanas de gestação e somente l,4ºAi depois de 20 semanas
+
+• Se o abortamento for escolhido, todos os esforços devem ser feitos para enco rajar um procedimento precoce
+
+• A taxa de mortalidade materna rela cionada com abortamento caiu nota darnente desde a legalização do aborto nos Estados Unidos em 1973
+
+• Apesar de diversas leis estaduais que limitam o acesso ao aborto e de urna lei federal, que proíbe urna variação de dilatação e a evacuação raramente utili zada, o abortamento permanece legal e disponível até a viabilidade fetal e caso Roe vs. Wade)
+
+• As sequelas a longo prazo dos repetidos abortos induzidos são incertas em rela ção às taxas aumentadas de perda fetal ou de trabalho de parto pré-termo
+
+• Os efeitos colaterais adversos podem ser reduzidos pela realização precoce do aborto com dilatação cervical míni ma ou pelo uso de dilatadores osmó ticos para induzir a dilatação cervical gradual
+
+• Gravidez abaixo da idade gestacional de viabilidade
+
+* N. de R.T. Diferentemente dos Estados
+
+Unidos, onde o abortamento é considerado legal na maioria dos Estados desde a década de 1970, no Brasil, o abortamento é tipifica do como crime pelo Código Penal, somente não havendo punição nos termos do artigo 128 - Aborto praticado por médico quando:
+
+D Não há outro meio de salvar a vida da gestante; I) Gravidez resultante de estupro, precedido do consentimento da gestante ou de seu representante legal.
+
+- A combinação tem urna taxa de sucesso de 95o / o em terminar ges tações de até 9 semanas de dura ção com complicações mínimas
+
+• Embora não aprovada pelo FDA para essa indicação, urna combinação de rnetotrexato intramuscular, 50 rng!rn2 de área corporal, seguido 7 dias mais tarde por rnisoprostol vaginal, 800 µg, apresenta urna taxa de sucesso de 98% em terminar gestações de 8 semanas ou menos
+
+- Existe urna incidência de 5-10% de hemorragia ou abortamento incompleto que necessita de cure tagern, mas não há complicações conhecidas a longo prazo
+
+• O abortamento no primeiro trimestre é realizado por aspiração a vácuo, sob anestesia local
+
+• Uma técnica similar, dilatação e evacua ção, é geralmente usada no segundo tri mestre, com anestesia geral ou local
+
+• As técnicas que usam a instilação intra - arnniótica de solução salina hipertôni ca ou vários regimes de prostaglandina, junto com dilatadores osmóticos, tam bém são ocasionalmente empregadas depois de 18 semanas da DUM, porém são mais difíceis para a paciente
+
+• Retenção de produtos da concepção (frequentemente associada a infecção e sangrarnento intenso) • Gravidez ectópica não reconhecida; a análise imediata do tecido removido para busca de placenta pode excluir ou confirmar o diagnóstico de gravidez ec-top1ca
+
+• As mulheres com febre, sangramento ou dor abdominal depois do aborto devem ser examinadas; o uso de antibióticos de amplo espectro e a reaspiração do útero são frequentemente necessários • Endornetrite e choque tóxico causado por Clostridium sordellii após aborta mento médico (complicações raras)
+
+• O abortamento legal tem urna taxa de mortalidade de &lt; 1:100.0 • As taxas de rnorbidade e mortalidade sobem com o decorrer da gestação
+
+• A hospitalização é aconselhável se a salpingite aguda exigir administração de antibióticos IV
+
+• Não existe evidência de que estímulos psíquicos como medo, tristeza, raiva ou ansiedade extrema possam induzir o término da gestação
+
+• Não existe evidência de que campos eletromagnéticos estejam associados a um risco aumentado de término da gestação, • E importante distinguir as mulheres com cérvice incompetente daquelas com abortamento precoce mais típico, trabalho de parto prematuro ou ruptu ra das membranas
+
+• Fatores predisponentes - História de cérvice incompetente
+
+- Conização ou cirurgia cervical
+
+- Lesão cervical - Exposição ao dietilestilbestrol
+
+- Anormalidades anatômicas da cervice
+
+• Cérvice incompetente
+
+- Classicamente se apresenta como dilatação cervical " silenciosa " (sem contrações) entre as semanas 16 e 28
+
+• Ameaça de abortamento
+
+- Sangramento ou contrações sem término da gestação - A cérvice não está dilatada
+
+• Abortamento inevitável
+
+- A cérvice está dilatada e as mem branas podem estar rompidas
+
+- A passagem de produtos da con cepção ainda não ocorreu, mas é considerada inevitável

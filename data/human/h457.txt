@@ -1,0 +1,83 @@
+Gráfico 06: Percentual do grau de Formação dos Docentes Entrevistados Fonte: criação do autor, a partir dos resultados do questionário.
+
+Um outro ponto importante: O grau de instrução graduando está presente apenas nas escolas públicas. È a condição de Estagiário. Muitas das escolas públicas estão sem professores de Física em seu quadro permanente. Assim, para que os alunos tenham aula e Física, a Secretaria de Educação realiza contratos temporários de estagiários para atuarem, como professores e muitas vezes estes estagiários não chegam nem a serem alunos dos cursos de física. E, quando chegam, se deparam logo coma a inexperiência. Ensinar Física Moderna nessas circunstâncias se torna bastante difícil, já que os alunos-professores não possuem (ainda) condições para cobrir a física clássica, quanto mais a moderna, que geralmente é vista no fim dos cursos de graduação.
+
+Por fim, como se pode ver, a proporção de graduados é basicamente a mesma para ambas as escolas (59% para as Públicas e 60% para as privadas). Esses profissionais se formaram basicamente na mesma instituição, logo, possuem iguais condições de trabalharem bem os conteúdos da Física Clássica e ainda sim, a Física Moderna, abrangendo dessa forma a Física e suas aplicações tecnológicas como um todo.
+
+Com relação à área de formação dos docentes, é possível notar no gráfico 7 que a maior parte dos profissionais entrevistados possuem formação em Física.
+
+Area de Formação
+
+6% Física
+
+Matemática
+
+Outro curso da Área Tecnológica, curso de um outra Área,
+
+1% Privada
+
+Gráfico 07: Dados sobre a Formação dos Docentes Entrevistados Fonte: criação do autor, a partir dos resultados do questionário.
+
+O fato de termos 8% dos profissionais com formação em Física é um ponto positivo que encontramos nesta pesquisa, já que um profissional de uma outra área não cursou as disciplinas mínimas necessárias para adquirir um conhecimento razoável sobre a Física Moderna a ponto de ensinar isso para os alunos de uma forma clara e correta. Vale a pena perceber que nas escolas privadas têm-se apenas profissionais que possuem formação em Física.
+
+No caso as Escolas públicas, temos a ocorrência de 1% de professores com formação em matemática e outros 1% que formados em algum outro curso de uma outra área. Esses 1% equivalem a um dos entrevistados. O que possui formação em Matemática é especialista. Sua especialização o capacita para ensino de Física. Até então, nada agravante. O problema e que o profissional que graduado “ em um curso de uma outra área ” é formado em Agronomia. Se é possível ver isso entre as escolas públicas pesquisadas, que são as que mais aprovam no vestibular da UFRN, não seria surpresa encontrar docentes que nem mesmos sejam formados, lecionando pelo Rio Grande do Norte a fora. Se a cinemática fica prejudicada nesse contexto, o que dizer da relatividade ou do principio da incerteza?
+
+4.2.3 Conteúdos Abordados em sala de aula
+
+É importante destacar que, a questão de número quatro aplicado no questionário é a mais importante desse trabalho, pois ela vem nos trazer algumas respostas sobre quais os conteúdos de Física Moderna são abordados (ou não) nas salas de aula dessas escolas selecionadas.
+
+Essa questão é um divisor de águas no questionário, já que, caso o professor responda a questão afirmando que não ministra nenhum conteúdo de Física Moderna, ele deverá deixar o campo das questões cinco a doze em branco do questionário e chegar à última questão (a de nº 13), já que as outras questões são referentes à didática e metodologia no ensino de Física Moderna. Como se vê nas colunas do gráfico 08, temos aqui uma divergência enorme quando em ensino de Física Moderna. O número acima das colunas indica o número de professores que afirmaram ensinar o conteúdo expresso abaixo das colunas.
+
+34 Conteudos Abordados em Sala de Aula
+
+Relatividade
+
+Teoria de Plan ck Efeit o Fotoelétr i co Modelo de Bohr
+
+Dualidadeonda partí c ula Principio da Incerte
+
+Radioatividade
+
+Nebh um
+
+Pública
+
+Privada Gráfico 08: Relação dos conteúdos de Física Moderna abordados pelos Professores
+
+Fonte: criação do autor, a partir dos resultados do questionário.
+
+Todos os professores das escolas privadas afirmaram ensinar os conteúdos de Física
+
+Moderna. Interessante que destacaram também ensinar todos os conteúdos agrupados no questionário. Os números oito acima das colunas vermelhas são as oito escolas privadas que tiveram seus docentes entrevistados.
+
+Já o número oito acima da coluna azul, são oito das nove escolas públicas vistas, que afirmaram não ensinar nenhum conteúdo de Física Moderna. Quando questionados sob o porque de não ensinar Física Moderna, os docentes da rede pública de ensino deram os mais diferentes motivos, como também sugeriram diversas soluções. Os motivos vão deste a falta de estrutura das escolas, passando pelo desinteresse dos alunos e chegando a falta do livro didático esperado pelo programa federal de livros didáticos para as escolas públicas. Estes comentários “ extra-questionário ” serão levados em conta nas conclusões desse trabalho.
+
+O número um acima das pequenas colunas azuis é o número um do CEFET-RN, única escola pública, dentre as entrevistada, que ministra os conteúdos de Física Moderna para os seus alunos. Devido a esses fatos, a análise os resultados de agora em diante leve em conta apenas as oito escolas privadas entrevistadas mais o CEFET-RN, não fazendo mais distinção entre públicas e privadas, exceto se for necessário citar o CEFET-RN em particular.
+
+4.2.4 Distribuição dos conteúdos
+
+Constatamos que nove escolas ministram os conteúdos de Física Moderna. Não apenas abordam os conteúdos como, dizem, ensinam TODOS os conteúdos de Física Moderna presente no questionário. Resta agora analisar como estão sendo trabalhados esses conteúdos.
+
+Nesse primeiro ponto a respeito da didática, vemos como estão distribuídos os conteúdos de Física Moderna durante o Ensino Médio. O questionário apresenta três possibilidades: Diluída durante todo o ensino médio, diluída durante o terceiro ano do ensino médio ou se é dada tudo em um único momento, como um conteúdo “ pós-física ” ou “ extra ”. Os resultados estão expressos no gráfico 09.
+
+Distribuição dos Conteúdos 1%
+
+3% Diluída no
+
+Ensino Meio
+
+Diluída no 3º Ano
+
+Concentrada
+
+Gráfico 09: Distribuição dos conteúdos de Física Moderna no Ensino Médio Fonte: criação do autor, a partir dos resultados do questionário.
+
+A maior parte dos professores das escolas (privadas) ministra os conteúdos de
+
+Moderna no terceiro ano do nível médio. Isto se deve ao fato de o terceiro ano ser dado como se fosse “ um cursinho pré-vestibular ”, revisando todos os conteúdos do ensino médio. É comum os alunos terem dois ou três professores diferentes de Física. Em algumas escolas existe uma aula e física moderna no horário semanal. Na maior parte dos casos o professor responsável por ensinar eletromagnetismo é o que ensina Física Moderna. Algumas outras escolas (3%) a Física Moderna é dada toda de uma vez em um período a parte. Ensinada dessa forma, parece que Moderna é uma Física sem nexo nenhum com a Física Clássica, algo extra, ou algo “ depois da Física’normal ’ ”.
+
+A única escola que trabalha os conteúdos de Física Moderna diluídos em todo o ensino médio (1%) é o CEFET-RN. Por exemplo: o professor ensina mecânica relativística no primeiro ano, em conjunto com a mecânica clássica. Noções de quântica são trabalhadas quando se fala em ótica, luz e cores.
+
+4.2.5 Material de Apoio e recursos didáticos
+
+Os entrevistados também foram questionados a respeito dos recursos didáticos que utilizam nas aulas de Física Moderna, tais como livros e apostilas que usam para se basear ou disponibilizar para os alunos. Com relação ao material de apoio, vemos as opções e respostas no gráfico 10.

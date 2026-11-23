@@ -1,0 +1,69 @@
+Os limites legais para o segredo de Justiça
+
+A publicidade dos atos processuais é mais do que uma regra, é uma garantia importante para o cidadão, na medida em que permite o controle dos atos judiciais por qualquer indivíduo integrante da sociedade. Ela está prevista na Constituição Federal, em seu artigo 5º, dedicado às garantias individuais, e também tem previsão legal no Código de Processo Civil (CPC), nos artigos 144 e 444.
+
+“ A publicidade gera a oportunidade não só de conhecimento, mas, sobretudo, de controle, na forma legal, de decisões, o que é inerente ao processo legal e à própria essência do Estado de Direito, pois se trata de serviço público, vale dizer, para o público, primordial ”, avalia o ministro Arnaldo Esteves Lima, do Superior Tribunal de Justiça (STJ), ao discorrer sobre o tema.
+
+Tamanha é a importância da publicidade que o ordenamento brasileiro considera nulos os atos realizados sem a observância dessa garantia processual, com exceção das hipóteses de sigilo legalmente permitidas (Constituição Federal (CF), artigo 93, IX, e Código de Processo Civil, artigo 155).
+
+Entretanto, existem situações em que o sigilo interessa ao próprio cidadão, para resguardar-lhe aspectos muito importantes, nos quais a publicidade poderia ferir sua intimidade. O segredo de Justiça é decretado justamente nessas situações, em que o interesse de possibilitar informações a todos cede diante de um interesse público maior ou privado, em circunstâncias excepcionais.
+
+O segredo de Justiça se baseia em manter sob sigilo processos judiciais ou investigações policiais, que normalmente são públicos, por força de lei ou de decisão judicial. Segundo Esteves Lima, ele deve ocorrer apenas em casos excepcionais, quando se questiona, em juízo, matéria que envolva a intimidade das pessoas ou, ainda, nos casos de sigilos de comunicação, fiscais e de dados, conforme prevê a própria Constituição da República (artigos 5º e 93).
+
+“ Em tais casos, justifica-se a publicidade restrita aos atores do processo, considerando-se que, em última análise, preserva-se a própria dignidade das partes envolvidas, pois não seria justo que questões pessoais fossem desnudadas ao grande público. Em síntese, o interesse, aí, é, primordialmente, particular, o que torna válido e, mais do que isso, legítimo aplicar a exceção, que é o sigilo processual, em detrimento da regra, que é quase absoluta, da sua ampla publicidade ”, afirma o ministro.
+
+No fundo, o legislador resguarda a intimidade do indivíduo e também a integridade da família. Não faz sentido, por exemplo, levar ao conhecimento público toda a intimidade de um casal que enfrenta uma separação litigiosa e / ou disputa a guarda dos filhos. Esse tipo de demanda tem, geralmente, interesse somente para as partes do processo. Ainda que assim não seja, eventual interesse de terceiros fica suplantado pela necessidade de preservar a intimidade dos envolvidos.
+
+Acesso aos processos
+
+A aplicação do segredo de Justiça deve ser sempre avaliada com muita prudência pelo magistrado. Nas investigações policiais, por exemplo, o objetivo é colher provas, regra geral em inquérito policial, sem a interferência da defesa, uma vez que, nesta fase, ainda não há o contraditório.
+
+Entretanto, os advogados reivindicam o direito ao acesso aos inquéritos policiais e civis. Ao julgar um recurso em mandado de segurança (RMS n. 28.949) interposto pela E. Ltda. e outro, a ministra aposentada Denise Arruda garantiu aos advogados da empresa o acesso ao inquérito civil instaurado contra eles. Entretanto, a ministra limitou a garantia de acesso aos documentos já disponibilizados nos autos, não possibilitando à defesa o acesso “ à decretação e às vicissitudes da execução de diligências em curso ”.
+
+Em seu voto, a ministra destacou que é direito do advogado, no interesse do cliente envolvido no procedimento investigatório, ter acesso a inquérito instaurado por órgão com competência de polícia judiciária ou pelo Ministério Público, relativamente aos elementos já documentados nos autos que digam respeito ao investigado, e não a dados de outro investigado ou a diligências em curso, dispondo a autoridade de meios legítimos para garantir a eficácia das respectivas diligências. A ministra ressaltou, ainda, que a utilização de material sigiloso, constante de inquérito, para fim diverso da estrita defesa do investigado, constitui crime, na forma da lei.
+
+No julgamento do Recurso Especial n. 656.070, o ministro aposentado Humberto Gomes de Barros definiu que é permitida a vista dos autos em cartório por terceiro que tenha interesse jurídico na causa, desde que o processo não tramite em segredo de Justiça. No caso, o Banco F. Ltda. ajuizou uma ação de busca e apreensão de veículo objeto de alienação fiduciária. Exercida a ação, prepostos do banco foram até o cartório verificar se a medida liminar fora deferida. Entretanto, não tiveram acesso aos autos, sob o argumento de que somente advogados e estagiários inscritos na Ordem dos Advogados do Brasil poderiam fazê-lo.
+
+Já no julgamento de um recurso em mandado de segurança, o ministro Humberto Martins entendeu que não evidencia restrição à liberdade profissional do advogado a não autorização judicial para o acesso aos autos que corram em segredo de Justiça nos quais ele não figurou como patrono. No caso, o advogado recorreu de decisão que não autorizou o seu pedido de vista, bem como a expedição de certidão da sentença de um processo de separação judicial que tramitou em segredo de Justiça. Ele não era o advogado de nenhuma das partes, e sim de um cidadão interessado no processo.
+
+Em seu voto, o ministro lembrou que o artigo 115 do CPC limitou a presença das próprias partes e a de seus advogados em determinados atos, resguardando a privacidade e a intimidade daquelas. Acrescentou que o direito de vista e exame dos autos do processo, nesses casos, restringe-se tão somente às partes e a seus procuradores.
+
+Quebra de sigilo
+
+O segredo de Justiça pode ser retirado quando não mais se justificar, concretamente, a sua manutenção, uma vez que, a partir de determinada fase processual, em lugar da preponderância do interesse particular das partes, sobreleva-se o interesse público da sociedade, que tem direito, em tese, de ficar sabendo do que ocorre naquele processo. “ A situação concreta é que permitirá ao juiz da causa fazer tal avaliação e, motivadamente, retirar tal segredo, se for o caso ”, afirma o ministro Arnaldo Esteves Lima.
+
+Ao analisar um agravo de instrumento em ação penal, a ministra Nancy Andrighi destacou que, com a determinação da quebra de sigilo fiscal dos investigados, impõe-se a decretação do segredo de Justiça para a tramitação da ação. No caso, o Ministério Público Federal ofereceu denúncia contra quatro pessoas, entre elas um governador de Estado. A juíza da 2ª Vara Federal de Mato Grosso do Sul determinou o segredo de Justiça com base no que estabelece o artigo 1º da Lei n. 9.296/1996.
+
+Inconformado, o Ministério Público sustentou a revogação do decreto de segredo de Justiça, sob o fundamento de que, com a edição da Lei Complementar n. 135 / 2010, denominada “ Lei da Ficha Limpa ”, a matéria discutida deve ter outro tratamento, adequando-se à iniciativa popular refletida na nova lei.
+
+Em seu voto, a ministra ressaltou que o fato de o denunciado ocupar cargo de natureza política e a edição da Lei Complementar n. 135 / 2010 não impedem o exercício do direito à informação nem transformam os fundamentos da certidão requerida por interesse particular em interesse coletivo ou geral – tampouco autorizam a quebra do segredo de Justiça.
+
+No último mês de setembro, o ministro João Otávio de Noronha acatou parcialmente a manifestação do Ministério Público e retirou o sigilo, em parte, do Inquérito n. 681, que investiga denúncia de desvio de verbas públicas no estado do Amapá, fato esse apurado pela Polícia Federal na “ Operação Mãos Limpas ”.
+
+O ministro explicou que o sigilo era necessário para resguardar a atividade de colheita de provas, visto que a publicidade das ações poderia prejudicar a apuração do delito e sua respectiva autoria. Ao acolher o pedido do Ministério Público, nesta fase de investigação, o ministro João Otávio ressaltou que, com a realização das buscas e apreensões e as prisões, o caso caiu em domínio público, “ e a imprensa tem noticiado fatos com restrição de informações, o que enseja a distorção delas ”.
+
+O relator ressalvou, no entanto, que há no inquérito documentos que não podem ser expostos, seja porque ainda não foram concluídas as investigações, seja pela proteção imposta pela Constituição Federal de preservação da intimidade dos investigados.
+
+Outros casos
+
+No julgamento do Recurso Especial n. 253.058, a Quarta Turma definiu que não fere o segredo de Justiça a notícia da existência de processo contra determinada pessoa, somente se configurando tal vício se houver análise dos fatos, argumentos e provas contidos nos autos da demanda protegida.
+
+No caso, uma cidadã escreveu uma carta, enviada a diversos jornais, criticando as festividades de Carnaval na cidade de Caxambu (MG), na qual haveria, também, ofensas pessoais ao prefeito da cidade, bem como ao vice-prefeito e à secretária do Departamento de Cultura, que, em razão disso, ingressaram com uma ação de indenização.
+
+A ação foi julgada procedente, com a condenação da ré ao pagamento de R$ 15 mil por danos morais e R$ 5 mil para cada uma das autoridades. O extinto Tribunal de Alçada de Minas Gerais reformou a sentença, concluindo que, em relação ao prefeito, não foi caracterizado o dano moral, porquanto “ a apelante narra a existência de fato que está sendo objeto de impugnação do mandato na Justiça Eleitoral, cujo processo não é protegido por segredo de Justiça, sendo que a natureza pública do processo afasta a alegada ofensa à honra do prefeito, ainda que posteriormente não venha a ser considerado crime eleitoral ”.
+
+No recurso especial ao STJ, o ministro Fernando Gonçalves considerou que, no caso de pessoas públicas, o âmbito de proteção dos direitos da personalidade se vê diminuído, sendo admitida, em tese, a divulgação de informações aptas a formar o juízo crítico dos eleitores sobre o caráter do candidato.
+
+Em outro julgamento, a Terceira Turma admitiu o processamento, em segredo de Justiça, de ações cuja discussão envolva informações comerciais de caráter confidencial e estratégico. No caso, o pedido de sigilo foi deferido no âmbito de ação indenizatória.
+
+A relatora do recurso, ministra Nancy Andrighi, destacou que dados de caráter estratégico podem causar sérios prejuízos à empresa se chegarem ao conhecimento de terceiros, em especial de concorrentes. “ Seja como for, é incontestável que os fatos discutidos neste processo incluem informações de natureza confidencial, conforme consignado no contrato de ‘ joint venture ’ celebrado entre as partes. Desta forma, nada obsta a inclusão da hipótese dos autos na esfera de proteção conferida pelo artigo 155 do CPC ”, afirmou a ministra.
+
+Preservação da confidencialidade
+
+Em junho de 2010, a ministra Nancy Andrighi levou uma proposta ao Conselho de Administração do STJ, com o objetivo de preservar a confidencialidade dos processos sigilosos. A ministra, fazendo referência a uma questão de ordem suscitada na sessão da Corte Especial, realizada em 16 de junho de 2010, relativa a um determinando inquérito de sua relatoria, propôs a edição de uma resolução, pelo Tribunal, regulamentando a extração de cópias reprográficas de processos sigilosos, bem como limitando a disponibilização de cópias por mídia eletrônica.
+
+“ Naquela ocasião, sugeri que as cópias extraídas de processos sigilosos passem a ser impressas em papel contendo marca-d’água, capaz de lhes identificar e individualizar. A filigrana, a ser reproduzida repetidas vezes ao longo de todo o papel, apontará o advogado que requereu as cópias, mediante indicação do número de seu registro junto à OAB, inclusive com a seccional à qual pertence ”, afirma a ministra.
+
+A ministra destacou, ainda, que esse procedimento, infelizmente, não se harmoniza com a disponibilização de cópia digital dos autos, pois, ao menos com os recursos de informática atualmente existentes, não há como impedir que o arquivo venha a ser editado de maneira a suprimir a marca-d’água.
+
+A proposta da ministra Nancy Andrighi foi incorporada ao projeto em andamento no Conselho de Administração.
