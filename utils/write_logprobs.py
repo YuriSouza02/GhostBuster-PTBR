@@ -52,7 +52,7 @@ def load_llama_model(sabia_dir=None, n_ctx=768, n_batch=512):
     from llama_cpp import Llama
 
     if sabia_dir is None:
-        sabia_dir = os.path.join(os.getcwd(), "Sabia")
+        sabia_dir = os.path.join(os.getcwd(), "Sabia", ".cache", "huggingface", "download")
 
     q4_path = os.path.join(sabia_dir, "sabia-7b.Q4_K_M.gguf")
     q3_path = os.path.join(sabia_dir, "sabia-7b.Q3_K_M.gguf")
