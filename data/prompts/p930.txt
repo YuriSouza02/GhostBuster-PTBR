@@ -1,0 +1,1 @@
+Descreva a função dos marcadores preto e branco nas opções de mistura (Blending) do Photoshop e como eles permitem controlar a opacidade de áreas específicas de uma camada.

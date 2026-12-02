@@ -1,0 +1,68 @@
+A compreensão dos fenômenos quânticos que regem sistemas compostos por partículas idênticas tem sido, ao longo do último século, um dos pilares do desenvolvimento da física estatística e da teoria da matéria condensada. Entre tais sistemas, o gás de bósons destaca‑se por apresentar, sob determinadas condições de temperatura e densidade, uma reorganização macroscópica de sua ocupação de estados quânticos que culmina na chamada condensação de Bose‑Einstein (BEC). Essa transição de fase, prevista teoricamente por Satyendra Nath Bose e Albert Einstein na década de 1920, revela‑se na abrupta concentração de uma fração macroscópica de partículas no estado de energia mais baixa – o orbital fundamental – quando a temperatura do sistema é reduzida abaixo de um valor crítico. O presente artigo tem por objetivo analisar, de forma detalhada, como a ocupação desse orbital fundamental varia com a temperatura em um gás ideal de bósons, enfatizando os aspectos teóricos que elucidam o papel da condensação de Bose‑Einstein nesse processo. Para tanto, será abordada a formulação estatística da distribuição de ocupação de partículas bosônicas, a definição do ponto crítico de condensação, a evolução da fração condensada em função da temperatura e, finalmente, as implicações experimentais e conceituais que decorrem desse fenômeno.
+
+A descrição estatística de um gás de bósons em equilíbrio termodinâmico requer a utilização da estatística de Bose‑Einstein, a qual difere fundamentalmente da estatística de Fermi‑Dirac por permitir que múltiplas partículas ocupem simultaneamente o mesmo estado quântico. Em termos formais, a ocupação média \(\langle n_i \rangle\) do estado \(i\) de energia \(\varepsilon_i\) é dada por
+
+\[
+\langle n_i \rangle = \frac{1}{e^{\beta(\varepsilon_i-\mu)}-1},
+\]
+
+onde \(\beta = 1/k_B T\) (com \(k_B\) a constante de Boltzmann e \(T\) a temperatura absoluta) e \(\mu\) representa o potencial químico. Essa expressão evidencia que, ao se aproximar \(\mu\) de \(\varepsilon_0\) – energia do estado fundamental – o denominador tende a zero, implicando uma divergência da ocupação média. Contudo, a condição de normalização da distribuição impõe que \(\mu\) nunca ultrapasse \(\varepsilon_0\), de modo que a divergência só pode ser regularizada por um número finito de partículas que se acumulam no estado fundamental. Essa é a essência da condensação de Bose‑Einstein: a impossibilidade de acomodar todas as partículas nos estados excitados disponíveis força a formação de um reservatório macroscópico no orbital de menor energia.
+
+Para um gás ideal de bósons em um volume \(V\) suficientemente grande, a energia dos estados excitados pode ser aproximada por uma relação de dispersão livre, \(\varepsilon_{\mathbf{k}} = \frac{\hbar^2 k^2}{2m}\), onde \(\mathbf{k}\) é o vetor de onda e \(m\) a massa da partícula. A densidade de estados no espaço de momentos tridimensional é então
+
+\[
+g(\varepsilon) = \frac{V}{4\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\varepsilon^{1/2}.
+\]
+
+A integral da ocupação média sobre todos os estados excitados, excluindo o orbital fundamental, fornece o número de partículas que permanecem fora da condensação:
+
+\[
+N_{\text{exc}}(T) = \int_{0}^{\infty}\frac{g(\varepsilon)}{e^{\beta(\varepsilon-\mu)}-1}\,d\varepsilon .
+\]
+
+No regime de temperaturas acima do ponto crítico, o potencial químico permanece negativo e suficientemente afastado de \(\varepsilon_0\) para que a integral converja e \(N_{\text{exc}} = N\), onde \(N\) é o número total de bósons. Quando a temperatura é reduzida, \(\mu\) aumenta progressivamente até se aproximar de \(\varepsilon_0\). O ponto crítico \(T_c\) é definido como a temperatura na qual \(\mu\) atinge o valor máximo permitido, \(\mu \rightarrow \varepsilon_0\), e a integral \(N_{\text{exc}}(T_c)\) assume o valor máximo que pode ser suportado pelos estados excitados. Assim, impondo \(\mu = \varepsilon_0\) na expressão acima, obtém‑se
+
+\[
+N = N_{\text{exc}}(T_c) = \frac{V}{\lambda_{T_c}^3}\,\zeta\!\left(\frac{3}{2}\right),
+\]
+
+em que \(\lambda_T = \sqrt{2\pi\hbar^2/(mk_B T)}\) é o comprimento de onda térmico e \(\zeta(s)\) a função zeta de Riemann. Daí decorre a famosa relação para a temperatura crítica:
+
+\[
+T_c = \frac{2\pi\hbar^2}{mk_B}\left[\frac{n}{\zeta(3/2)}\right]^{2/3},
+\]
+
+onde \(n = N/V\) representa a densidade numérica do gás. Essa expressão demonstra que a ocorrência da BEC depende simultaneamente da densidade de partículas e da massa das mesmas, sendo que, para densidades tipicamente alcançáveis em experimentos com átomos ultracriogênicos, \(T_c\) situa‑se na faixa de alguns nanokelvins a microkelvins.
+
+A partir do ponto crítico, a variação da ocupação do orbital fundamental com a temperatura pode ser descrita de forma simples. Para \(T < T_c\), o número de partículas que permanecem nos estados excitados é fixado pelo valor que a integral assume em \(T_c\), mas escalado de acordo com a temperatura corrente através da dependência do comprimento de onda térmico. Explicitamente,
+
+\[
+N_{\text{exc}}(T) = \frac{V}{\lambda_T^3}\,\zeta\!\left(\frac{3}{2}\right) = N\left(\frac{T}{T_c}\right)^{3/2}.
+\]
+
+Consequentemente, a fração de partículas que ocupa o estado fundamental, denotada por \(N_0/N\), segue a lei
+
+\[
+\frac{N_0}{N} = 1 - \left(\frac{T}{T_c}\right)^{3/2},
+\qquad T\leq T_c.
+\]
+
+Essa relação evidencia que, à medida que a temperatura diminui, a fração condensada cresce de forma contínua, aproximando‑se de 1 quando \(T\) tende a zero absoluto. Em termos de ocupação média do orbital fundamental, tem‑se ainda que \(\langle n_0\rangle = N_0\), pois, no regime de condensação, a maioria das partículas reside naquele estado. A dependência \(\propto (T/T_c)^{3/2}\) reflete a dimensionalidade tridimensional do sistema e a forma da densidade de estados; em dimensões menores, a condensação pode ser suprimida ou assumir características diferentes, como ocorre em gases bidimensionais confinados.
+
+É pertinente observar que, embora a fórmula acima descreva a variação macroscópica da ocupação do orbital fundamental, ela não captura os detalhes de flutuações finitas e correlações que surgem próximo ao ponto crítico. A teoria de campo médio subjacente à estatística de Bose‑Einstein assume que as interações entre partículas são desprezíveis; na prática, entretanto, mesmo frações extremamente pequenas de interação podem modificar a forma da curva de \(N_0(T)\). Modelos mais refinados, como a teoria de Bogoliubov ou a aproximação de Hartree‑Fock, introduzem correções de ordem \(a n^{1/3}\) (onde \(a\) é o comprimento de espalhamento) que deslocam levemente o valor de \(T_c\) e alteram a dependência da fração condensada, especialmente nas proximidades de \(T_c\). Ainda assim, a tendência geral de crescimento da ocupação do orbital fundamental ao esfriar o gás permanece robusta, sendo corroborada por experimentos que medem diretamente a distribuição de momento de átomos ultracriogênicos.
+
+Do ponto de vista experimental, a primeira observação da condensação de Bose‑Einstein em gases atômicos – realizada em 1995 por Cornell e Wieman com rubídio‑87 e, simultaneamente, por Ketterle com sódio‑23 – empregou técnicas de resfriamento laser seguidas de evaporativa em armadilhas magnéticas. A assinatura da BEC foi identificada por meio da análise de imagens de absorção após expansão livre dos átomos. Quando o sistema estava acima de \(T_c\), a distribuição de velocidades apresentava um perfil gaussiano típico de um gás térmico clássico. Ao ser resfriado abaixo de \(T_c\), surgiu um pico central muito mais estreito, correspondente ao componente condensado, sobreposto ao fundo térmico mais amplo. Esse pico central representa, literalmente, a ocupação macroscópica do orbital fundamental: uma fração significativa de átomos compartilha o mesmo estado quântico, exibindo coerência de fase em escala macroscópica. A variação quantitativa da altura e da largura desse pico com a temperatura confirma a lei \(\propto 1-(T/T_c)^{3/2}\) prevista teoricamente, dentro dos limites de precisão experimental.
+
+Além dos gases atômicos, a condensação de Bose‑Einstein tem sido observada em sistemas de quasipartículas, como polarões excitônicos, magnons e fônons. Nesses casos, a ocupação do orbital fundamental pode ser interpretada como a macroscopia de um modo coletivo específico. Por exemplo, em condensados de polarões excitônicos em microcavidades, a densidade de polarões pode ser controlada por bombeamento óptico, permitindo que a população do estado de menor energia – o modo de cavidade de frequência mínima – aumente abruptamente quando o bombeamento excede um limiar que desempenha o papel de temperatura efetiva. A analogia com a BEC tradicional reforça a universalidade do mecanismo de ocupação macroscópica do estado fundamental, independentemente da natureza das partículas envolvidas.
+
+A relevância da análise da ocupação do orbital fundamental transcende a mera descrição estatística; ela está intimamente ligada a propriedades emergentes do condensado. A presença de um número macroscópico de partículas no mesmo estado quântico confere ao sistema propriedades de coerência de fase, superfluidez e, em certas circunstâncias, de supercondutividade. No caso dos gases atômicos, a existência de um condensado permite a observação de fenômenos como vortices quantizados, interferência entre condensados separados e transições de fase de ordem superior associadas a interações não lineares. Cada um desses efeitos depende diretamente da fração condensada, pois a magnitude da ordem parâmetro macroscópico – tipicamente denotada por \(\psi(\mathbf{r}) = \sqrt{n_0(\mathbf{r})} e^{i\theta(\mathbf{r})}\) – é proporcional à raiz quadrada da densidade do condensado. Assim, a diminuição da temperatura, ao aumentar \(N_0\), intensifica a amplitude do parâmetro de ordem e, por conseguinte, a robustez das propriedades coletivas.
+
+Um aspecto particularmente interessante da variação da ocupação do orbital fundamental refere‑se ao comportamento de sistemas confinados por potenciais externos não homogêneos. Em armadilhas harmônicas, por exemplo, a energia dos estados excitados não segue a relação livre \(\varepsilon \propto k^2\), mas sim \(\varepsilon_{n_x,n_y,n_z} = \hbar\omega (n_x + n_y + n_z + 3/2)\), onde \(\omega\) é a frequência de confinamento. Nesse cenário, a densidade de estados assume uma forma diferente, e a temperatura crítica passa a ser
+
+\[
+k_B T_c = \hbar\omega \left(\frac{N}{\zeta(3)}\right)^{1/3}.
+\]
+
+A dependência da fração condensada ainda segue uma lei de potência, porém com expoente \(3\) em vez de \(3/2\), refletindo a mudança na contagem de estados. Essa sensibilidade ao potencial externo demonstra que a ocupação do orbital fundamental não é apenas uma função da temperatura, mas também do ambiente físico que define a estrutura de energia do sistema. Experimentos que utilizam armadilhas ópticas de geometria anisotrópica têm explorado essa dependência para gerar condensados em regimes quasi‑unidimensionais ou quasi‑bidimensionais, nos quais a transição de fase pode se tornar de natureza Kosterlitz‑Thouless, com a ocupação do estado fundamental não atingindo 100 % mesmo a zero kelvin.
+
+A partir da perspectiva termodinâmica, a condensação de Bose‑Einstein pode ser interpretada como uma transição de fase de segunda ordem, caracterizada por uma descontinuidade na derivada segunda da energia livre em relação à temperatura. O calor específico, por exemplo, apresenta um salto no ponto crítico, refletindo a mudança na capacidade do sistema de

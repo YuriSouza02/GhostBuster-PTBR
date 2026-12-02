@@ -1,16 +1,26 @@
 """
 Diretório: text | Arquivo: gerar_textos_ia.py
-Propósito: Gera textos em português usando IA (API da Groq) a partir de prompts previamente criados, salvando os resultados na pasta data/IA para uso no classificador.
+Propósito: Gera textos em português usando IA (API do Google Gemini) a partir de prompts previamente criados,
+salvando os resultados na pasta data/IA para uso no classificador.
 """
 
 import os
 import time
+from google import genai
+from google.genai import types
 from groq import Groq
 
-CHAVE_API_GROQ = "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"
-MODELO = "openai/gpt-oss-120b"
 
-client = Groq(api_key=CHAVE_API_GROQ)
+#CHAVE_API_GROQ = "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"
+#MODELO = "openai/gpt-oss-120b"
+#client = Groq(api_key=CHAVE_API_GROQ)
+
+CHAVE_API_GEMINI = "AQ.Ab8RN6J7npXvl_vWCE1twc0QwWyDTetWvd7YJDjnLO7hodYcAQ"
+MODELO = "gemini-3.1-flash-lite"
+#"gemini-3.1-flash-lite"
+#"gemini-2.5-flash"
+#"gemma-4-31b-it"
+client = genai.Client(api_key=CHAVE_API_GEMINI)
 
 pasta_human = "../data/human"
 pasta_prompts = "../data/prompts"
@@ -18,7 +28,6 @@ pasta_ia = "../data/IA"
 
 os.makedirs(pasta_ia, exist_ok=True)
 
-# Verifica se a pasta de prompts existe e conta os arquivos
 if not os.path.exists(pasta_prompts):
     print(f"Erro: A pasta '{pasta_prompts}' não foi encontrada.")
     exit()
@@ -44,9 +53,7 @@ print(f"Total de prompts encontrados para processar: {total_arquivos}\n")
 
 for i in range(1, total_arquivos + 1):
     caminho_prompt = os.path.join(pasta_prompts, f"p{i}.txt")
-    # Ajustado para buscar o arquivo humano com o prefixo 'h' criado no passo anterior
     caminho_humano = os.path.join(pasta_human, f"h{i}.txt")
-    # Adicionado o prefixo 'i' para salvar o arquivo da IA
     caminho_ia = os.path.join(pasta_ia, f"i{i}.txt")
 
     if os.path.exists(caminho_ia):
@@ -81,17 +88,21 @@ DIRETRIZES:
 
     sucesso = False
     tentativas = 0
-
     while not sucesso and tentativas < 3:
         try:
-            chat_completion = client.chat.completions.create(
-                messages=[{"role": "user", "content": instrucao_geracao}],
+            response = client.models.generate_content(
                 model=MODELO,
-                temperature=0.7,
+                contents=instrucao_geracao,
+                config=types.GenerateContentConfig(
+                    temperature=0.5,
+                ),
             )
 
-            texto_ia = chat_completion.choices[0].message.content.strip()
+            if not response.text:
+                raise ValueError("A API retornou uma resposta vazia.")
 
+            texto_ia = response.text.strip().replace('"', "")
+    
             with open(caminho_ia, "w", encoding="utf-8") as f_out:
                 f_out.write(texto_ia)
 
@@ -101,7 +112,7 @@ DIRETRIZES:
             )
             sucesso = True
 
-            time.sleep(2.0)
+            time.sleep(5.0)
 
         except Exception as e:
             tentativas += 1

@@ -1,0 +1,1 @@
+Analise as diferentes configurações de conversores de frequência em sistemas de bombeamento fotovoltaico, abordando a integração de motores CC e CA, o papel de baterias e controladores de carga, e a influência dos seguidores solares.

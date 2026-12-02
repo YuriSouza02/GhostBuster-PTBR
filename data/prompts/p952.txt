@@ -1,0 +1,1 @@
+Descreva o processo de verificação e as possíveis causas das paradas sucessivas de um grupo gerador de 20 kVA que desliga por alarme de baixa tensão, mesmo com carga claramente baixa.

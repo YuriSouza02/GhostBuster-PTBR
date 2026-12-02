@@ -1,0 +1,94 @@
+A compreensão dos fenômenos que envolvem a movimentação de fluidos requer a definição clara de alguns conceitos fundamentais da mecânica dos fluidos, entre os quais se destacam o de sistema, o de volume de controle e os regimes de escoamento. Esses conceitos constituem o arcabouço teórico que permite a formulação de equações de conservação e, consequentemente, o cálculo de grandezas de interesse prático, como a taxa de variação do nível d’água em um reservatório drenado ou a variação instantânea de volume em um recipiente deformável. Este artigo tem por objetivo expor, de forma sistemática, os referidos conceitos e demonstrar sua aplicação em dois problemas típicos de engenharia hidráulica e de processos industriais, enfatizando as hipóteses adotadas, as equações de balanço e as interpretações físicas dos resultados obtidos.
+
+O ponto de partida para qualquer análise de fluxo é a definição de um sistema. Na mecânica dos fluidos, um sistema pode ser entendido como um conjunto de partículas de fluido que são acompanhadas ao longo do tempo, independentemente de sua localização espacial. Quando se adota essa perspectiva material, todas as partículas que compõem o sistema permanecem dentro dele, ainda que se desloquem. Essa abordagem é particularmente útil quando se deseja analisar a evolução interna de um volume de fluido, pois permite aplicar diretamente as leis de conservação de massa, quantidade de movimento e energia a um conjunto bem definido de partículas. Entretanto, a prática de acompanhar cada partícula ao longo de sua trajetória pode ser inviável, sobretudo em escoamentos complexos ou em situações nas quais a fronteira do conjunto de partículas varia de forma arbitrária.
+
+Para contornar essa dificuldade, introduz‑se o conceito de volume de controle (VC), também conhecido como controle de fluxo. O volume de controle consiste em uma região espacial fixa ou móvel, delimitada por uma superfície imaginária – a superfície de controle – através da qual o fluido pode entrar ou sair. Ao contrário do sistema material, o volume de controle não acompanha as partículas individuais; em vez disso, observa‑se o fluxo que atravessa suas fronteiras. Essa distinção permite a aplicação das equações de conservação em forma integral, onde os termos de fluxo são expressos por integrais de superfície que representam a taxa de entrada e saída de massa, energia ou quantidade de movimento. O volume de controle pode ser estático, quando sua fronteira permanece fixa no espaço, ou deformável, quando a própria fronteira se desloca ou varia em forma, como ocorre em recipientes flexíveis submetidos a pressões variáveis.
+
+A escolha entre analisar o problema a partir de um sistema ou de um volume de controle depende da natureza da questão a ser resolvida. Quando se deseja conhecer a variação de propriedades internas de um conjunto de partículas – por exemplo, a variação de temperatura de um lote de água que está sendo aquecido – o sistema material pode ser mais adequado. Por outro lado, quando o interesse recai sobre as interações entre o fluido e seu entorno – como a taxa de descarga de um reservatório – o volume de controle oferece uma abordagem mais prática, pois permite quantificar diretamente os fluxos que atravessam a superfície de controle.
+
+Outro elemento essencial para a modelagem de escoamentos é a classificação dos regimes de fluxo, que se baseia na relação entre as forças viscosas e as forças inerciais que atuam sobre o fluido. O número de Reynolds (Re) constitui a principal grandeza adimensional utilizada para essa classificação, sendo definido como Re = ρVL/μ, onde ρ é a densidade do fluido, V a velocidade característica, L a dimensão característica do escoamento e μ a viscosidade dinâmica. Quando Re é pequeno (geralmente Re < 2000), as forças viscosas predominam e o fluxo apresenta caráter laminar, caracterizado por linhas de corrente paralelas e ausência de mistura turbulenta. Em contraste, para valores elevados de Re (Re > 4000), as forças inerciais dominam, gerando um fluxo turbulento, marcado por flutuações aleatórias de velocidade e mistura intensa. Entre esses limites, existe uma zona de transição onde o fluxo pode alternar entre laminar e turbulento.
+
+A natureza do regime de escoamento influencia diretamente a forma como se modela o termo de perda de carga ou a distribuição de velocidade ao longo da seção transversal. Em regime laminar, a distribuição de velocidade em um tubo circular segue a lei de Poiseuille, permitindo a determinação analítica da vazão a partir da diferença de pressão. Já em regime turbulento, a distribuição tende a ser plana no centro do tubo e decai rapidamente próximo às paredes, exigindo o uso de correlações empíricas, como a equação de Darcy‑Weisbach ou o fator de fricção de Colebrook‑White, para estimar as perdas de energia.
+
+Com esses fundamentos estabelecidos, podemos aplicar os conceitos de sistema, volume de controle e regimes de escoamento ao cálculo da taxa de variação do nível d’água em um reservatório drenado. Considere um reservatório de forma aproximada cilíndrica, com área da superfície livre A_s, que está sendo esvaziado por meio de um orifício de descarga localizado na base. Para analisar a variação do nível, adotamos como volume de controle o próprio reservatório, cujas fronteiras são fixas, exceto pela superfície livre, cuja posição varia com o tempo. O princípio da conservação da massa, na forma diferencial para um volume de controle deformável, estabelece que a taxa de variação da massa dentro do VC é igual à soma das taxas de fluxo de massa que atravessam sua superfície:
+
+\[
+\frac{d}{dt}\int_{V(t)} \rho \, dV = - \int_{S(t)} \rho \mathbf{v}\cdot \mathbf{n}\, dS .
+\]
+
+Como a densidade da água pode ser considerada constante (ρ ≈ 1000 kg·m⁻³) e a variação de volume decorre exclusivamente da mudança do nível h(t), temos
+
+\[
+\rho A_s \frac{dh}{dt}= - \rho Q(t),
+\]
+
+onde Q(t) representa a vazão volumétrica que sai pelo orifício. Simplificando, obtém‑se
+
+\[
+\frac{dh}{dt}= -\frac{Q(t)}{A_s}.
+\]
+
+Para determinar Q(t), recorre‑se ao regime de escoamento que prevalece na saída. Se o número de Reynolds calculado a partir da velocidade média na saída for inferior ao limite de transição, o fluxo pode ser tratado como laminar; entretanto, em situações típicas de drenagem de reservatórios, a velocidade na abertura costuma ser suficientemente alta para que o regime seja turbulento. Nesse caso, aplica‑se a equação de Torricelli, que deriva da energia mecânica conservada entre o ponto de superfície livre e a saída:
+
+\[
+v_{\text{saída}} = C_d \sqrt{2g\,h(t)},
+\]
+
+em que C_d é o coeficiente de descarga (valor adimensional que incorpora perdas por contra‑vazão e viscosidade) e g a aceleração da gravidade. A vazão volumétrica, então, é dada por
+
+\[
+Q(t)= C_d A_o \sqrt{2g\,h(t)},
+\]
+
+onde A_o é a área do orifício. Substituindo na expressão de dh/dt, chega‑se à equação diferencial ordinária
+
+\[
+\frac{dh}{dt}= -\frac{C_d A_o}{A_s}\sqrt{2g\,h(t)}.
+\]
+
+A integração desta equação, com a condição inicial h(0)=h_0, resulta na lei de variação do nível:
+
+\[
+h(t)=\left[ \sqrt{h_0} - \frac{C_d A_o}{2A_s}\sqrt{2g}\;t \right]^2.
+\]
+
+A solução evidencia que o nível decai de forma quadrática em função do tempo, até que o termo entre colchetes se anule, momento em que o reservatório está vazio. Essa formulação demonstra como a escolha do volume de controle (o reservatório) e a consideração do regime turbulento de escoamento na saída conduzem à determinação da taxa de variação do nível d’água.
+
+O segundo problema a ser analisado refere‑se à variação instantânea de volume em um recipiente deformável, como um tanque flexível submetido a variações de pressão interna. Neste caso, o volume de controle não é fixo; ele acompanha a deformação das paredes do recipiente, que se deslocam conforme a pressão varia. A abordagem mais adequada consiste em tratar o recipiente como um sistema material que contém uma quantidade de fluido que pode mudar de forma, mas cuja massa total permanece constante se não houver troca com o exterior. Assim, a conservação da massa impõe que
+
+\[
+\frac{d}{dt}\int_{V(t)} \rho \, dV = 0,
+\]
+
+ou, considerando ρ constante, que a taxa de variação do volume V(t) é nula em ausência de fluxo de entrada ou saída. Contudo, a pressão interna p(t) pode variar devido a processos termodinâmicos ou mecânicos, provocando a expansão ou contração das paredes. Para relacionar a variação de volume à variação de pressão, recorre‑se à lei de compressibilidade do fluido ou à equação de estado apropriada. Quando o fluido pode ser considerado incompressível, a variação de volume do recipiente decorre quase exclusivamente da deformação das paredes, que pode ser descrita por uma relação elástica entre pressão e deslocamento radial.
+
+Considere, por exemplo, um cilindro flexível de raio inicial R_0 e comprimento L, cujas paredes são feitas de um material elástico caracterizado por um módulo de elasticidade E e espessura t. Sob uma pressão interna p(t), o raio se expande para R(t)=R_0+ΔR(t). A lei de Hooke para uma membrana fina estabelece que a tensão circunferencial σ = p(t)R(t)/t, e que σ = E (ΔR(t)/R_0). Igualando as duas expressões, obtém‑se
+
+\[
+\frac{ΔR(t)}{R_0}= \frac{p(t)R_0}{E t}.
+\]
+
+O volume do cilindro deformado é V(t)=πR(t)^2 L ≈ πR_0^2 L \bigl[1+2ΔR(t)/R_0\bigr] para pequenas deformações. Diferenciando em relação ao tempo, chega‑se à taxa instantânea de variação de volume:
+
+\[
+\frac{dV}{dt}= 2πR_0^2 L \frac{d}{dt}\!\left(\frac{ΔR(t)}{R_0}\right)
+           = 2πR_0^2 L \frac{1}{E t} \frac{dp}{dt} R_0,
+\]
+
+ou, simplificando,
+
+\[
+\frac{dV}{dt}= \frac{2πR_0^3 L}{E t}\,\frac{dp}{dt}.
+\]
+
+Essa expressão evidencia que a variação instantânea de volume está diretamente proporcional à taxa de variação da pressão interna e inversamente proporcional ao módulo de elasticidade e à espessura da parede. Caso o fluido não seja perfeitamente incompressível, a equação de estado pV=nRT pode ser incorporada, de modo que a variação de volume seja a soma da contribuição elástica das paredes e da compressibilidade do fluido. Nesse cenário, o balanço de massa ainda impõe que a massa permaneça constante, mas a relação entre p e V passa a incluir o coeficiente de compressibilidade β = -(1/V)(∂V/∂p)_T, resultando em
+
+\[
+\frac{dV}{dt}= \frac{V}{β}\frac{dp}{dt}+ \frac{2πR_0^3 L}{E t}\,\frac{dp}{dt}.
+\]
+
+A presença do termo β evidencia que, para fluidos ligeiramente compressíveis, a variação de volume pode ser mais sensível à pressão do que em um recipiente rígido.
+
+A análise dos dois casos ilustra a importância de se escolher adequadamente o modelo de controle – sistema ou volume de controle – e de reconhecer o regime de escoamento predominante. No reservatório drenado, o volume de controle fixo permite a aplicação direta da equação de continuação, enquanto o regime turbulento na saída determina a forma da vazão por meio do coeficiente de descarga. No recipiente deformável, a deformação das paredes impõe um volume de controle móvel, exigindo a consideração da elasticidade do material e, possivelmente, da compressibilidade do fluido. Em ambos os cenários, a aplicação rigorosa das leis de conservação conduz a expressões que relacionam a taxa de variação de nível ou de volume a parâmetros físicos mensuráveis, como áreas, coeficientes de descarga, módulo de elasticidade e pressões.
+
+Conclui‑se que os conceitos de sistema, volume de controle e regimes de escoamento são instrumentos essenciais para a modelagem de fenômenos hidráulicos e de processos envolvendo fluidos. A distinção entre um conjunto material de partículas e um volume de controle permite escolher a abordagem mais conveniente para cada situação, facilitando a formulação de balanços de massa, energia e quantidade de movimento. O número de Reynolds, ao indicar o regime laminar ou turbulento, orienta a escolha das correlações adequadas para a determinação das vazões e das perdas de carga. Quando aplicados ao cálculo da taxa de variação do nível d’água em um reservatório drenado, esses conceitos conduzem a uma equação diferencial que descreve, de forma precisa, o escoamento de saída e a evolução do nível. De

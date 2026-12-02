@@ -1,0 +1,125 @@
+A compreensão das propriedades termodinâmicas de um sistema magnético requer, antes de tudo, a construção de uma ponte sólida entre a descrição microscópica dos seus constituintes e as grandezas macroscópicas que caracterizam seu comportamento. No caso de um paramagneto uniaxial, tal ponte é estabelecida por meio da função de partição, cuja derivação permite a obtenção da equação de estado que relaciona a magnetização, o campo magnético externo e a temperatura. O presente artigo tem por objetivo expor, de forma detalhada e rigorosa, o procedimento de obtenção da equação de estado a partir da função de partição, enfatizando o cálculo tanto por microestados quanto por macroestados, bem como a conexão entre o calor específico e o espectro de energia do sistema. A abordagem adotada segue os princípios da mecânica estatística clássica, sem prejuízo de considerações quânticas que se mostram indispensáveis para a correta descrição do espectro de energia de um paramagneto uniaxial.
+
+Consideremos um conjunto de \(N\) átomos ou íons, cada um dotado de um momento magnético \(\mu\) que pode assumir orientação ao longo de um eixo privilegiado, definido como o eixo \(z\). A uniaxialidade impõe que o momento magnético seja restrito a duas projeções discretas, \(m = \pm 1\), correspondentes aos estados de energia \(E_{\pm}= -\mu B m\), onde \(B\) representa o campo magnético externo aplicado ao longo do eixo \(z\). Assim, o hamiltoniano do sistema pode ser escrito como  
+
+\[
+\mathcal{H} = -\mu B \sum_{i=1}^{N} \sigma_i ,
+\]
+
+em que \(\sigma_i = \pm 1\) indica a orientação do \(i\)-ésimo momento. Cada configuração de \(\{\sigma_i\}\) constitui um microestado do sistema, e o número total de microestados possíveis é \(2^{N}\). A energia total associada a um dado microestado depende apenas do número de momentos alinhados com o campo, denotado por \(N_{+}\), e do número de momentos anti‑alinhados, \(N_{-}=N-N_{+}\). Dessa forma, a energia macroscópica do microestado pode ser expressa como  
+
+\[
+E(N_{+}) = -\mu B (N_{+} - N_{-}) = -\mu B (2N_{+}-N).
+\]
+
+O cálculo da função de partição pode ser realizado de duas maneiras equivalentes: somando diretamente sobre todos os microestados ou agrupando-os em macroestados caracterizados por um mesmo valor de \(N_{+}\). No método dos microestados, a função de partição é dada por  
+
+\[
+Z = \sum_{\{\sigma_i\}} e^{-\beta \mathcal{H}} = \sum_{\{\sigma_i\}} \exp\!\left[\beta \mu B \sum_{i=1}^{N} \sigma_i\right],
+\]
+
+onde \(\beta = 1/k_{\mathrm{B}}T\) e \(k_{\mathrm{B}}\) é a constante de Boltzmann. Como a soma exponencial se fatoriza em produto de somas independentes, obtém‑se  
+
+\[
+Z = \left(\sum_{\sigma=\pm 1} e^{\beta \mu B \sigma}\right)^{N}
+   = \left(e^{\beta \mu B}+e^{-\beta \mu B}\right)^{N}
+   = \left(2\cosh \beta \mu B\right)^{N}.
+\]
+
+Já no método dos macroestados, reconhece‑se que, para um dado \(N_{+}\), há \(\Omega(N_{+})\) microestados associados, onde  
+
+\[
+\Omega(N_{+}) = \binom{N}{N_{+}} = \frac{N!}{N_{+}!\,(N-N_{+})!}.
+\]
+
+A energia correspondente a esse macroestado é \(E(N_{+})\) acima, e a contribuição de todos os macroestados à função de partição pode ser escrita como  
+
+\[
+Z = \sum_{N_{+}=0}^{N} \Omega(N_{+}) \,
+    \exp\!\bigl[-\beta E(N_{+})\bigr]
+  = \sum_{N_{+}=0}^{N} \binom{N}{N_{+}}
+    \exp\!\bigl[\beta \mu B (2N_{+}-N)\bigr].
+\]
+
+Aplicando a identidade binomial \(\sum_{k=0}^{N}\binom{N}{k}x^{k}= (1+x)^{N}\) com \(x=e^{2\beta\mu B}\) obtém‑se novamente  
+
+\[
+Z = e^{-\beta \mu B N}\,(1+e^{2\beta \mu B})^{N}
+  = \bigl(2\cosh\beta\mu B\bigr)^{N},
+\]
+
+confirmando a equivalência dos dois procedimentos. A função de partição, portanto, encapsula toda a informação estatística do paramagneto uniaxial.
+
+A partir de \(Z\) pode‑se derivar a equação de estado que relaciona a magnetização \(M\) ao campo magnético \(B\) e à temperatura \(T\). A magnetização total é a derivada de \(\ln Z\) em relação ao campo, multiplicada por \(\partial (\beta\mu B)/\partial B = \beta\mu\):  
+
+\[
+M = \frac{1}{\beta}\,\frac{\partial \ln Z}{\partial B}
+  = \frac{1}{\beta}\,\frac{\partial}{\partial B}
+    \bigl[N\ln\bigl(2\cosh\beta\mu B\bigr)\bigr]
+  = N\mu\,\tanh(\beta\mu B).
+\]
+
+Dividindo por \(N\) obtém‑se a magnetização por spin, \(m \equiv M/N\), que satisfaz a famosa relação de Brillouin para o caso de spin‑\(1/2\). Esta expressão constitui a equação de estado do paramagneto uniaxial: a magnetização depende apenas do produto \(\beta\mu B\), ou seja, da razão entre a energia magnética de um spin e a energia térmica disponível. No limite de altas temperaturas (\(\beta\mu B \ll 1\)), a expansão da tangente hiperbólica leva a  
+
+\[
+m \approx \frac{\mu^{2}B}{k_{\mathrm{B}}T},
+\]
+
+o que corresponde à lei de Curie, enquanto no regime de baixas temperaturas (\(\beta\mu B \gg 1\)) a magnetização tende ao valor de saturação \(m\rightarrow \mu\), indicando que todos os spins se alinham ao campo.
+
+A partir da mesma função de partição, pode‑se também acessar a capacidade calorífica a volume constante, \(C_{V}\), que reflete a forma como a energia interna do sistema responde a variações de temperatura. A energia interna média é dada por  
+
+\[
+\langle E\rangle = -\frac{\partial \ln Z}{\partial \beta}
+                = -N\frac{\partial}{\partial \beta}
+                   \ln\bigl(2\cosh\beta\mu B\bigr)
+                = -N\mu B\,\tanh(\beta\mu B).
+\]
+
+A capacidade calorífica segue da derivada da energia interna em relação à temperatura:  
+
+\[
+C_{V}= \frac{\partial \langle E\rangle}{\partial T}
+     = \frac{\partial \langle E\rangle}{\partial \beta}
+       \frac{\partial \beta}{\partial T}
+     = -k_{\mathrm{B}}\beta^{2}
+       \frac{\partial \langle E\rangle}{\partial \beta}.
+\]
+
+Efetuando a derivada, obtém‑se  
+
+\[
+C_{V}= N k_{\mathrm{B}}(\beta\mu B)^{2}
+       \operatorname{sech}^{2}(\beta\mu B),
+\]
+
+onde \(\operatorname{sech}x = 1/\cosh x\). Essa forma evidencia que o calor específico depende do quadrado da energia de Zeeman \(\mu B\) normalizada pela energia térmica \(k_{\mathrm{B}}T\) e do fator \(\operatorname{sech}^{2}\), que controla a variação da ocupação dos níveis de energia. O pico de \(C_{V}\) ocorre quando \(\beta\mu B\approx 1\), ou seja, quando a energia magnética e a energia térmica são comparáveis. Esse comportamento é típico de sistemas com espectro discreto de dois níveis, nos quais a absorção de calor está intimamente ligada à transição entre os estados de energia \(-\mu B\) e \(+\mu B\).
+
+A relação entre o calor específico e o espectro de energia pode ser compreendida de maneira ainda mais profunda ao analisar a densidade de estados e a distribuição de ocupação. No caso em estudo, o espectro consiste em apenas dois níveis, separados por \(\Delta E = 2\mu B\). A probabilidade de ocupação do nível superior, segundo a distribuição de Boltzmann, é \(p_{+}=e^{-\beta\mu B}/(2\cosh\beta\mu B)\), enquanto a do nível inferior é \(p_{-}=e^{\beta\mu B}/(2\cosh\beta\mu B)\). O desvio quadrático da energia, \(\langle (\Delta E)^{2}\rangle = \langle E^{2}\rangle - \langle E\rangle^{2}\), está diretamente ligado ao calor específico por meio da relação geral da mecânica estatística  
+
+\[
+C_{V}= \frac{\langle (\Delta E)^{2}\rangle}{k_{\mathrm{B}}T^{2}}.
+\]
+
+Para o sistema de dois níveis, o cálculo explícito de \(\langle (\Delta E)^{2}\rangle\) conduz a  
+
+\[
+\langle (\Delta E)^{2}\rangle = N (2\mu B)^{2}
+                                 p_{+}p_{-}
+                               = N (2\mu B)^{2}
+                                 \frac{1}{4\cosh^{2}\beta\mu B}
+                               = N (2\mu B)^{2}
+                                 \frac{1}{4}\operatorname{sech}^{2}\beta\mu B,
+\]
+
+de onde se recupera a expressão já obtida para \(C_{V}\). Assim, o pico de calor específico reflete exatamente o ponto em que as probabilidades de ocupação dos dois níveis são comparáveis, gerando a maior flutuação possível da energia total. Essa conexão demonstra que o calor específico não é apenas uma medida macroscópica, mas um indicador direto da estrutura espectral do sistema.
+
+Vale ainda ressaltar que a abordagem por macroestados oferece uma perspectiva mais intuitiva quando se introduz a entropia. A entropia de Boltzmann, \(S = k_{\mathrm{B}}\ln\Omega\), pode ser calculada a partir da contagem de microestados associados a cada macroestado. Utilizando a aproximação de Stirling para grandes \(N\), obtém‑se  
+
+\[
+S(N_{+}) \simeq -k_{\mathrm{B}}N\bigl[x\ln x+(1-x)\ln(1-x)\bigr],
+\]
+
+onde \(x=N_{+}/N\) representa a fração de spins alinhados. A condição de equilíbrio termodinâmico, que maximiza a função de Helmholtz \(F= \langle E\rangle -TS\), conduz novamente à relação \(\tanh(\beta\mu B)=2x-1\), ou seja, à mesma equação de estado derivada a partir da função de partição. Essa consistência demonstra que a mecânica estatística, ao ser aplicada tanto no nível micro quanto no macro, converge para uma descrição unificada do comportamento termodinâmico.
+
+Em síntese, a obtenção da equação de estado de um paramagneto uniaxial a partir da sua função de partição ilustra a elegância da mecânica estatística ao conectar as propriedades microscópicas – os níveis de energia e a contagem de microestados – às grandezas termodinâmicas observáveis, como magnetização e calor específico. O cálculo por microestados, que parte da soma direta sobre todas as configurações possíveis, revela a estrutura exponencial da função de partição e conduz à forma simples \(\bigl(2\cosh\beta\mu B\bigr)^{N}\). O cálculo por macroestados, por sua vez, evidencia o papel da combinatória e da entropia, reforçando a ideia de que diferentes macroconfigurações podem ser equiponderadas mediante a mesma energia total. A relação entre o calor específico e o espectro de energia, manifestada na dependência \(\operatorname{sech}^{2}(\beta\mu B)\), demonstra que a capacidade calorífica atinge seu
