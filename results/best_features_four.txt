@@ -1,4 +1,8 @@
+trigram-logprobs v-div sabia-logprobs v-div trigram-logprobs s-avg
+unigram-logprobs s-avg
+unigram-logprobs v-< trigram-logprobs v-div unigram-logprobs s-avg
 trigram-logprobs v-div sabia-logprobs v-div trigram-logprobs s-avg-top-25
-unigram-logprobs v-< trigram-logprobs v-div sabia-logprobs s-avg
-sabia-logprobs v-div unigram-logprobs v-div sabia-logprobs s-avg
-sabia-logprobs v-div trigram-logprobs v-sub sabia-logprobs s-min
+unigram-logprobs v-< trigram-logprobs v-< sabia-logprobs s-l2
+trigram-logprobs v-div sabia-logprobs v-div trigram-logprobs s-l2
+unigram-logprobs v-div trigram-logprobs v-> sabia-logprobs s-var
+unigram-logprobs v-div trigram-logprobs v-add sabia-logprobs s-avg-top-25

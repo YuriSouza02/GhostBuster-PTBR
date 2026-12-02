@@ -3,6 +3,7 @@ Diretório: utils | Arquivo: load.py
 Propósito: Fornece utilitários de carregamento de dados, incluindo extração de rótulos por caminho de arquivo, leitura de datasets, cache do tokenizador BERTimbau e do modelo de trigramas, e carregamento de features selecionadas.
 """
 
+import csv
 import json
 import os
 import re
@@ -19,6 +20,12 @@ IA_FOLDER_NAMES = {"ia", "ai"}
 HUMAN_FOLDER_NAMES = {"human"}
 
 
+def _has_ignored_dir(file_path: str) -> bool:
+    """Verifica se algum diretório do caminho pertence a DIR_IGNORE."""
+    parts = os.path.normpath(file_path).split(os.sep)[:-1]
+    return any(part in DIR_IGNORE for part in parts)
+
+
 def label_from_path(file_path: str) -> int:
     """
     O que faz: Extrai o rótulo (0 = humano, 1 = IA, -1 = indeterminado) a partir do caminho do arquivo.
@@ -28,7 +35,7 @@ def label_from_path(file_path: str) -> int:
 
     # 1. Checa das pastas mais próximas (imediatamente superiores) até a raiz
     for part in reversed(path_parts[:-1]):
-        subparts = set(re.split(r"[_.-]", part))
+        subparts = set(re.split(r"[_\-.\s]+", part))
         if any(name in subparts or name == part for name in IA_FOLDER_NAMES):
             return 1
         if any(name in subparts or name == part for name in HUMAN_FOLDER_NAMES):
@@ -36,7 +43,7 @@ def label_from_path(file_path: str) -> int:
 
     # 2. Se não encontrou nas pastas, verifica os tokens do nome do arquivo
     filename = os.path.splitext(path_parts[-1])[0]
-    file_subparts = set(re.split(r"[_.-]", filename))
+    file_subparts = set(re.split(r"[_\-.\s]+", filename))
     if any(name in file_subparts or name == filename for name in IA_FOLDER_NAMES):
         return 1
     if any(name in file_subparts or name == filename for name in HUMAN_FOLDER_NAMES):
@@ -62,6 +69,7 @@ def get_generate_dataset_normal(path: str, verbose=False):
     """
     if not os.path.isdir(path):
         return []
+
     files = []
     arquivos_ordenados = sorted(os.listdir(path))
     to_iter = tqdm.tqdm(arquivos_ordenados) if verbose else arquivos_ordenados
@@ -69,7 +77,9 @@ def get_generate_dataset_normal(path: str, verbose=False):
     for file in to_iter:
         if file in DIR_IGNORE or not file.endswith(".txt"):
             continue
-        files.append(f"{path}/{file}")
+        full_path = os.path.join(path, file)
+        if os.path.isfile(full_path):
+            files.append(full_path)
 
     return files
 
@@ -83,23 +93,22 @@ def get_generate_dataset_author(path: str, author: str = None, verbose=False):
         return []
 
     files = []
-
-    if author is None:
-        authors = sorted(os.listdir(path))
-    else:
-        authors = [author]
-
+    authors = sorted(os.listdir(path)) if author is None else [author]
     to_iter = tqdm.tqdm(authors) if verbose else authors
 
     for author_name in to_iter:
-        author_path = f"{path}/{author_name}"
+        if author_name in DIR_IGNORE:
+            continue
+        author_path = os.path.join(path, author_name)
         if not os.path.isdir(author_path):
             continue
-            
+
         for file in sorted(os.listdir(author_path)):
             if file in DIR_IGNORE or not file.endswith(".txt"):
                 continue
-            files.append(f"{path}/{author_name}/{file}")
+            full_path = os.path.join(author_path, file)
+            if os.path.isfile(full_path):
+                files.append(full_path)
 
     return files
 
@@ -116,6 +125,12 @@ def get_generate_dataset(*datasets: Dataset):
                 files += get_generate_dataset_normal(dataset.path, verbose=False)
             elif dataset.type == "author":
                 files += get_generate_dataset_author(dataset.path, author=author, verbose=False)
+            else:
+                raise ValueError(
+                    f"Tipo de dataset não suportado: '{dataset.type}'. Use 'normal' ou 'author'."
+                )
+
+        files = [f for f in files if not _has_ignored_dir(f)]
 
         if split is not None:
             files = np.array(files)[split]
@@ -124,10 +139,8 @@ def get_generate_dataset(*datasets: Dataset):
         files_iter = tqdm.tqdm(files, desc="Featurizando dados") if verbose else files
 
         for file in files_iter:
-            if "logprobs" in file:
-                continue
             data.append(featurize(file))
-            
+
         return np.array(data)
 
     return generate_dataset
@@ -152,6 +165,10 @@ def load_labels_from_file(labels_path: str) -> dict:
     elif ext == ".csv":
         with open(labels_path, "r", encoding="utf-8", newline="") as f:
             reader = csv.DictReader(f)
+            if reader.fieldnames is None or not {"file_path", "label"}.issubset(reader.fieldnames):
+                raise ValueError(
+                    "O arquivo CSV de rótulos deve conter as colunas 'file_path' e 'label'."
+                )
             for row in reader:
                 labels[row["file_path"]] = int(row["label"])
     else:
@@ -171,7 +188,11 @@ def labels_from_path_or_file(
     """
     if labels_file:
         labels_map = load_labels_from_file(labels_file)
-        return [labels_map.get(f, -1) for f in files]
+        norm_map = {os.path.normpath(k): v for k, v in labels_map.items()}
+        return [
+            labels_map.get(f, norm_map.get(os.path.normpath(f), -1))
+            for f in files
+        ]
     return [fallback_fn(f) for f in files]
 
 
@@ -200,7 +221,9 @@ DEFAULT_FEATURE_CANDIDATE_PATHS = [
 ]
 
 
-def load_best_features(candidates: list = None, fallback: list = None, verbose: bool = False) -> list:
+def load_best_features(
+    candidates: list = None, fallback: list = None, verbose: bool = False
+) -> list:
     """
     O que faz: Carrega a lista de características simbólicas selecionadas a partir do primeiro arquivo existente na lista de candidatos.
     Por que faz: Unifica a lógica de carregamento de features que antes se repetia em classify.py, train.py e run.py.
@@ -222,22 +245,24 @@ def load_best_features(candidates: list = None, fallback: list = None, verbose: 
     return list(fallback)
 
 
-_trigram_model_cache = None
+_trigram_model_cache = {}
 
 
 def load_trigram_model(model_path: str = "model/trigram_model_pt.pkl"):
     """
-    O que faz: Carrega o modelo de trigramas com cache em memória, evitando re-leituras do arquivo em chamadas consecutivas.
-    Por que faz: Garante que o modelo de trigramas seja carregado apenas uma vez e reutilizado em todo o pipeline.
+    O que faz: Carrega o modelo de trigramas com cache em memória indexado por caminho, evitando re-leituras em chamadas consecutivas.
+    Por que faz: Garante que cada modelo de trigramas seja carregado apenas uma vez e reutilizado em todo o pipeline.
     """
-    global _trigram_model_cache
-    if _trigram_model_cache is not None:
-        return _trigram_model_cache
+    abs_path = os.path.abspath(model_path)
+    if abs_path in _trigram_model_cache:
+        return _trigram_model_cache[abs_path]
 
-    if os.path.exists(model_path):
+    if os.path.exists(abs_path):
         import joblib
-        _trigram_model_cache = joblib.load(model_path)
-        return _trigram_model_cache
+
+        model = joblib.load(abs_path)
+        _trigram_model_cache[abs_path] = model
+        return model
     return None
 
 
@@ -252,6 +277,7 @@ def get_bert_tokenizer():
     global _bert_tokenizer_cache
     if _bert_tokenizer_cache is None:
         from transformers import AutoTokenizer
+
         try:
             _bert_tokenizer_cache = AutoTokenizer.from_pretrained(
                 "neuralmind/bert-base-portuguese-cased",

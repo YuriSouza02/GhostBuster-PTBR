@@ -3,20 +3,24 @@ Diretório: utils | Arquivo: symbolic.py
 Propósito: Gera características simbólicas e vetores de log-probabilidade para o GhostBuster-PTBR, definindo operações vetoriais e escalares usadas na força bruta de combinações de features e funções para carregar logprobs.
 """
 
+from collections import defaultdict
 import os
 
 import joblib
-from collections import defaultdict
-
 import numpy as np
 import tqdm
 
 from utils.featurize import (
+    convert_file_to_logprob_file,
     get_logprobs,
     score_ngram,
-    convert_file_to_logprob_file,
 )
-from utils.load import get_bert_tokenizer, load_trigram_model, read_text_file
+from utils.load import (
+    DIR_IGNORE,
+    get_bert_tokenizer,
+    load_trigram_model,
+    read_text_file,
+)
 from utils.n_gram import TrigramBackoff
 
 
@@ -25,8 +29,8 @@ def _align_vectors(a, b):
     O que faz: Alinha dois vetores de logprobs truncando-os pelo menor comprimento comum.
     Por que faz: Cada modelo de linguagem (Sabiá, BERTimbau) usa um tokenizador diferente, então os vetores precisam ser alinhados antes de operações elementares.
     """
-    a = np.asarray(a, dtype=np.float64)
-    b = np.asarray(b, dtype=np.float64)
+    a = np.asarray(a, dtype=np.float64).ravel()
+    b = np.asarray(b, dtype=np.float64).ravel()
     if a.size == 0 or b.size == 0:
         return np.zeros(1, dtype=np.float64), np.zeros(1, dtype=np.float64)
     min_len = min(len(a), len(b))
@@ -39,7 +43,7 @@ def _v_div(a, b):
     Por que faz: Fornece a operação de divisão vetorial segura para uso nas expressões simbólicas.
     """
     x, y = _align_vectors(a, b)
-    return np.divide(x, y, out=np.zeros_like(x), where=(y != 0), casting="unsafe")
+    return np.divide(x, y, out=np.zeros_like(x), where=(y != 0))
 
 
 vec_functions = {
@@ -50,6 +54,9 @@ vec_functions = {
     "v->": lambda a, b: np.greater(*_align_vectors(a, b)).astype(float),
     "v-<": lambda a, b: np.less(*_align_vectors(a, b)).astype(float),
 }
+
+COMMUTATIVE_VEC_FUNCS = {"v-add", "v-mul"}
+NON_COMMUTATIVE_VEC_FUNCS = {"v-sub", "v-div", "v->", "v-<"}
 
 scalar_functions = {
     "s-max": lambda x: float(np.max(x)) if len(x) > 0 else 0.0,
@@ -66,16 +73,16 @@ scalar_functions = {
 vectors = ["sabia-logprobs", "trigram-logprobs", "unigram-logprobs"]
 
 vec_combinations = defaultdict(list)
-for vec1 in range(len(vectors)):
-    for vec2 in range(vec1):
-        for func in vec_functions:
-            if func != "v-div":
-                vec_combinations[vectors[vec1]].append(f"{func} {vectors[vec2]}")
+for i in range(len(vectors)):
+    for j in range(i):
+        for func in COMMUTATIVE_VEC_FUNCS:
+            vec_combinations[vectors[i]].append(f"{func} {vectors[j]}")
 
 for vec1 in vectors:
     for vec2 in vectors:
         if vec1 != vec2:
-            vec_combinations[vec1].append(f"v-div {vec2}")
+            for func in NON_COMMUTATIVE_VEC_FUNCS:
+                vec_combinations[vec1].append(f"{func} {vec2}")
 
 
 def get_words(exp):
@@ -83,7 +90,7 @@ def get_words(exp):
     O que faz: Divide uma expressão simbólica em palavras (tokens) separadas por espaço.
     Por que faz: Permite processar cada componente de uma expressão simbólica individualmente.
     """
-    return exp.split(" ")
+    return exp.split()
 
 
 def calc_symbolic_feature(file, exp, vector_map):
@@ -92,17 +99,26 @@ def calc_symbolic_feature(file, exp, vector_map):
     Por que faz: Avalia uma expressão simbólica composta (ex: "sabia-logprobs v-add trigram-logprobs s-avg") para gerar uma característica numérica.
     """
     exp_tokens = get_words(exp)
-    curr = vector_map[exp_tokens[0]](file) if callable(vector_map[exp_tokens[0]]) else vector_map[exp_tokens[0]]
+    if not exp_tokens:
+        return 0.0
 
-    for i in range(1, len(exp_tokens)):
-        if exp_tokens[i] in vec_functions:
+    first_val = vector_map[exp_tokens[0]]
+    curr = first_val(file) if callable(first_val) else first_val
+
+    i = 1
+    while i < len(exp_tokens):
+        token = exp_tokens[i]
+        if token in vec_functions:
             if i + 1 >= len(exp_tokens):
                 break
             next_val = vector_map[exp_tokens[i + 1]]
             next_vec = next_val(file) if callable(next_val) else next_val
-            curr = vec_functions[exp_tokens[i]](curr, next_vec)
-        elif exp_tokens[i] in scalar_functions:
-            return scalar_functions[exp_tokens[i]](curr)
+            curr = vec_functions[token](curr, next_vec)
+            i += 2
+        elif token in scalar_functions:
+            return scalar_functions[token](curr)
+        else:
+            i += 1
     return 0.0
 
 
@@ -115,28 +131,23 @@ def backtrack_functions(
     max_depth=2,
 ):
     """
-    O que faz: Constrói (backtrack) todas as possíveis features simbólicas até a profundidade máxima.
+    O que faz: Constrói (backtrack) todas as possíveis features simbólicas até a profundidade máxima de operações vetoriais.
     Por que faz: Gera o espaço completo de combinações simbólicas para busca exaustiva das melhores características.
     """
 
     def helper(prev, depth):
-        if depth >= max_depth:
-            return []
+        all_funcs = [f"{prev} {func}" for func in scalar_functions]
 
-        all_funcs = []
-        prev_word = get_words(prev)[-1]
-
-        for func in scalar_functions:
-            all_funcs.append(f"{prev} {func}")
-
-        for comb in vec_combinations[prev_word]:
-            all_funcs += helper(f"{prev} {comb}", depth + 1)
+        if depth < max_depth:
+            prev_word = get_words(prev)[-1]
+            for comb in vec_combinations[prev_word]:
+                all_funcs.extend(helper(f"{prev} {comb}", depth + 1))
 
         return all_funcs
 
     ret = []
     for vec in vectors:
-        ret += helper(vec, 0)
+        ret.extend(helper(vec, 0))
     return ret
 
 
@@ -164,7 +175,7 @@ def train_trigram(verbose=True, return_tokenizer=False):
     except LookupError:
         if verbose:
             print("Corpus 'mac_morpho' não encontrado. Baixando...")
-        nltk.download("mac_morpho")
+        nltk.download("mac_morpho", quiet=not verbose)
         from nltk.corpus import mac_morpho
 
         sentences = mac_morpho.sents()
@@ -172,17 +183,17 @@ def train_trigram(verbose=True, return_tokenizer=False):
     if verbose:
         print("Tokenizando corpus...")
     tokenized_corpus = []
-    for sentence in tqdm.tqdm(sentences):
-        tokens = tokenizer(" ".join(sentence))
-        tokenized_corpus += tokens
+    sent_iter = tqdm.tqdm(sentences) if verbose else sentences
+    for sentence in sent_iter:
+        tokenized_corpus.extend(tokenizer(" ".join(sentence)))
 
     if verbose:
         print("\nTreinando modelo n-grama...")
 
+    model = TrigramBackoff(tokenized_corpus)
     if return_tokenizer:
-        return TrigramBackoff(tokenized_corpus), tokenizer
-    else:
-        return TrigramBackoff(tokenized_corpus)
+        return model, tokenizer
+    return model
 
 
 def get_all_logprobs(
@@ -216,21 +227,25 @@ def get_all_logprobs(
     to_iter = tqdm.tqdm(file_names) if verbose else file_names
 
     for file in to_iter:
-        if "logprobs" in file:
+        path_dirs = os.path.normpath(file).split(os.sep)[:-1]
+        if any(d in DIR_IGNORE for d in path_dirs):
             continue
 
         doc = preprocess(read_text_file(file))
+        doc_tokens = tokenizer(doc) if callable(tokenizer) else tokenizer.encode(doc, add_special_tokens=False)
+        if isinstance(doc_tokens, dict) and "input_ids" in doc_tokens:
+            doc_tokens = doc_tokens["input_ids"]
+        doc_tokens = doc_tokens[:num_tokens]
 
-        sabia_data = get_logprobs(convert_file_to_logprob_file(file, "sabia"))[
-            :num_tokens
-        ]
+        sabia_data = get_logprobs(
+            convert_file_to_logprob_file(file, "sabia"),
+            max_tokens=num_tokens,
+        )
 
         sabia_logprobs[file] = sabia_data
         llama3_logprobs[file] = np.zeros(len(sabia_data), dtype=np.float64)
-        trigram_logprobs[file] = score_ngram(doc, trigram, tokenizer, n=3)[:num_tokens]
-        unigram_logprobs[file] = score_ngram(doc, trigram.base, tokenizer, n=1)[
-            :num_tokens
-        ]
+        trigram_logprobs[file] = score_ngram(doc_tokens, trigram, n=3)
+        unigram_logprobs[file] = score_ngram(doc_tokens, trigram.base, n=1)
 
     return llama3_logprobs, sabia_logprobs, trigram_logprobs, unigram_logprobs
 
@@ -266,21 +281,28 @@ def generate_symbolic_data(
 
     if verbose:
         print(f"\nTotal de Features Encontradas: {len(all_funcs)}.")
-        print("Amostrando 5 features aleatórias:")
-        for i in range(5):
-            print(all_funcs[np.random.randint(0, len(all_funcs))])
+        if all_funcs:
+            sample_count = min(5, len(all_funcs))
+            print(f"Amostrando {sample_count} features aleatórias:")
+            for _ in range(sample_count):
+                print(all_funcs[np.random.randint(0, len(all_funcs))])
         print("\nGerando base de dados simbólica...")
 
+    file_list = generate_dataset(lambda file: file, verbose=False)
     exp_to_data = {}
-    for exp in tqdm.tqdm(all_funcs):
-        exp_to_data[exp] = generate_dataset(
-            lambda file, _exp=exp: calc_symbolic_feature(file, _exp, vector_map)
+    funcs_iter = tqdm.tqdm(all_funcs) if verbose else all_funcs
+
+    for exp in funcs_iter:
+        exp_to_data[exp] = np.array(
+            [calc_symbolic_feature(file, exp, vector_map) for file in file_list],
+            dtype=np.float64,
         ).reshape(-1, 1)
 
     out_dir = os.path.dirname(output_file)
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
     joblib.dump(exp_to_data, output_file)
+    return exp_to_data
 
 
 def get_exp_featurize(best_features, vector_map):
@@ -289,6 +311,9 @@ def get_exp_featurize(best_features, vector_map):
     Por que faz: Fornece a função de extração de características usando apenas o subconjunto selecionado de features simbólicas.
     """
     def exp_featurize(file):
-        return np.array([calc_symbolic_feature(file, exp, vector_map) for exp in best_features])
+        return np.array(
+            [calc_symbolic_feature(file, exp, vector_map) for exp in best_features],
+            dtype=np.float64,
+        )
 
     return exp_featurize
