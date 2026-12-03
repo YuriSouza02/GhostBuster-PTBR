@@ -17,8 +17,8 @@ Como Rodar (Ambiente Windows):
 3. Execute o setup para instalar todas as dependências e baixar o GGUF isoladamente:
    py -3.11 setup.py
 
-4. Execute o classificador apontando para o seu arquivo de texto:
-   python classify.py --file "Local do arquivo".txt --allow_local_llm
+4. Execute o laudo apontando para o seu arquivo de texto:
+   python gerar_laudo.py --file caminho/do/arquivo.txt
 
 Observação Importante:
 - Todo texto a ser lido ou processado por este projeto precisa, obrigatoriamente, estar no formato .txt.
